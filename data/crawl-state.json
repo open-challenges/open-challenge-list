@@ -115,11 +115,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-11-29T02:17:26Z",
+    "pushedAt": "2026-11-29T10:04:00Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-29T02:47:04.872Z",
-    "head": "e77d74b65e43efc0434124d75f5265f9b4ea739f",
+    "checkedAt": "2026-11-29T11:09:07.326Z",
+    "head": "91f8e2370406d5ac0007639939737ef3529d9575",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -288,11 +288,11 @@
     "checkedAt": "2026-11-26T05:15:59.525Z"
   },
   "crocswap/integer-mult-bounds": {
-    "pushedAt": "2026-11-10T14:54:58Z",
+    "pushedAt": "2026-11-29T06:37:06Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T05:26:01.072Z",
-    "head": "e54523517d0f03e58352e647c403a5af3e525a57",
+    "checkedAt": "2026-11-29T11:10:59.300Z",
+    "head": "80ed882d2a2352529f5be06672459cedf856c1eb",
     "sources": [
       "README.md",
       "multitape-origin-return/README.md",
@@ -314,7 +314,8 @@
       "docs/research/community-family588-review.md",
       "docs/research/community-family533-review.md",
       "docs/research/community-pr531-review.md"
-    ]
+    ],
+    "live": true
   },
   "cybertronai/sutro-problems": {
     "pushedAt": "2026-11-23T23:28:13Z",
@@ -392,11 +393,11 @@
     ]
   },
   "ecro/embedeval": {
-    "pushedAt": "2026-09-09T04:49:54Z",
+    "pushedAt": "2026-11-29T08:08:04Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T05:33:59.382Z",
-    "head": "fdbcb9b93476149cce2d395532bf5164811fe053",
+    "checkedAt": "2026-11-29T11:09:41.461Z",
+    "head": "b67d20d8dc6efde99d4e40c06580083e53d322ca",
     "sources": [
       "README.md",
       "space/README.md",
@@ -418,7 +419,8 @@
       "docs/CONTRIBUTING.md",
       "docs/HILOOP-HANDOFF.md",
       "results/"
-    ]
+    ],
+    "live": true
   },
   "eeshan-vaghjiani/spendly": {
     "pushedAt": "2026-11-17T13:56:02Z",
@@ -1250,11 +1252,11 @@
     "checkedAt": "2026-10-13T23:10:28.396Z"
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-11-29T01:28:38Z",
+    "pushedAt": "2026-11-29T09:47:01Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-29T02:48:10.403Z",
-    "head": "76266b02e0f4d025030e99aaaa7d55b08ebc1059",
+    "checkedAt": "2026-11-29T11:09:28.924Z",
+    "head": "3248bbdd7e4f092e60534b92ded8087f012bdc31",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
