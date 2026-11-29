@@ -1,5 +1,11 @@
 {
   "boards": {
+    "basicv8vc-modded-supermimic-7f81e99cb9bffec0": [
+      {
+        "label": "AGENTS.md",
+        "url": "https://raw.githubusercontent.com/basicv8vc/modded-supermimic/HEAD/AGENTS.md"
+      }
+    ],
     "bigospeedrun-verifier-d059f6016f1c0796": [
       {
         "label": "AGENTS.md",

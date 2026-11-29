@@ -115,11 +115,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-11-29T10:04:00Z",
+    "pushedAt": "2026-11-29T19:11:43Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-29T11:09:07.326Z",
-    "head": "91f8e2370406d5ac0007639939737ef3529d9575",
+    "checkedAt": "2026-11-29T19:12:23.064Z",
+    "head": "4996e947ea751d8dc302f2e33a3e07831bc6e44f",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -170,11 +170,11 @@
     ]
   },
   "bichengwang/rl-pricing": {
-    "pushedAt": "2026-11-26T13:53:45Z",
+    "pushedAt": "2026-11-29T18:24:29Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T17:54:47.175Z",
-    "head": "da2721eba83f5bd64b392f3ee9525973931ed41f",
+    "checkedAt": "2026-11-29T19:13:43.718Z",
+    "head": "f2f4cb608f0c47721312b3be781b9b61fec4d6f5",
     "sources": [
       "README.md",
       ".plan/README.md",
@@ -203,7 +203,8 @@
       ".plan/v2.md",
       ".plan/paper-v2.md",
       "leaderboard/"
-    ]
+    ],
+    "live": true
   },
   "cdcepi/flusight-forecast-hub": {
     "pushedAt": "2026-11-26T22:31:17Z",
@@ -565,11 +566,11 @@
     ]
   },
   "keyu-wang-2002/depthdash": {
-    "pushedAt": "2026-11-27T16:32:00Z",
+    "pushedAt": "2026-11-29T11:34:55Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-28T04:25:18.327Z",
-    "head": "dbc1752ae841acace6c41b49907222b9f1361fe9",
+    "checkedAt": "2026-11-29T19:13:52.795Z",
+    "head": "488d574ffca1115ce4568680e21d7b1d736e31f8",
     "sources": [
       "README.md"
     ],
@@ -1252,11 +1253,11 @@
     "checkedAt": "2026-10-13T23:10:28.396Z"
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-11-29T09:47:01Z",
+    "pushedAt": "2026-11-29T19:04:28Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-29T11:09:28.924Z",
-    "head": "3248bbdd7e4f092e60534b92ded8087f012bdc31",
+    "checkedAt": "2026-11-29T19:12:44.878Z",
+    "head": "e81712775f5a23d6b07415348f07d3611b2a1f85",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
