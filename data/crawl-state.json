@@ -115,11 +115,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-11-30T13:02:24Z",
+    "pushedAt": "2026-11-30T22:31:30Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-30T14:06:29.742Z",
-    "head": "dcdd7fe710d4ae346f880e5089ee6cbb5a35c830",
+    "checkedAt": "2026-11-30T23:41:36.180Z",
+    "head": "e4e97213f0f0f79462e4d55f3f67488a3c1fb4da",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -135,7 +135,8 @@
       "docs/SOURCES.md",
       "docs/SUBMITTING.md",
       "data/"
-    ]
+    ],
+    "live": true
   },
   "arcelewyn/discord": {
     "pushedAt": "2025-12-02T08:21:37Z",
@@ -379,18 +380,19 @@
     "checkedAt": "2026-11-30T14:04:48.784Z"
   },
   "dronperminov/fastmatrixmultiplication": {
-    "pushedAt": "2026-11-16T15:19:30Z",
+    "pushedAt": "2026-11-30T15:25:30Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-27T00:27:41.108Z",
-    "head": "f70078cd9d1674cbc9c27e71011d4d6dff771d40",
+    "checkedAt": "2026-11-30T23:42:17.691Z",
+    "head": "2cf5f1dd5e77d69f4ee3234116724dfd6a5e117a",
     "sources": [
       "README.md",
       "CHANGELOG.md",
       "docs/results.md",
       "docs/ranks.md",
       "docs/additions.md"
-    ]
+    ],
+    "live": true
   },
   "ecro/embedeval": {
     "pushedAt": "2026-11-29T08:08:04Z",
@@ -586,15 +588,16 @@
     ]
   },
   "layr-labs/ecdsafail-challenge": {
-    "pushedAt": "2026-11-28T00:27:58Z",
+    "pushedAt": "2026-11-30T18:36:42Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-30T14:01:35.360Z",
-    "head": "b4f4db0a76538e25851b771a727bc2b4d2b5919d",
+    "checkedAt": "2026-11-30T23:41:59.391Z",
+    "head": "d7aa3103ae0c207993585f336cbc5b44fb3623ac",
     "sources": [
       "README.md",
       "results.tsv"
-    ]
+    ],
+    "live": true
   },
   "lbx154/argus": {
     "pushedAt": "2026-11-23T11:42:56Z",
@@ -1255,11 +1258,11 @@
     "checkedAt": "2026-10-13T23:10:28.396Z"
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-11-30T13:34:44Z",
+    "pushedAt": "2026-11-30T23:31:54Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-30T14:02:42.243Z",
-    "head": "add4db596158f4e66bb34e43d790ff4d7d7854cb",
+    "checkedAt": "2026-11-30T23:41:12.320Z",
+    "head": "84da1413564413c7f92a24c32b3d35928536768f",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
@@ -1272,7 +1275,8 @@
       "research/AUTORESEARCH.md",
       "beat-the-surface-code.md",
       "notes/TEMPLATE.md"
-    ]
+    ],
+    "live": true
   },
   "vchitect/vbench": {
     "pushedAt": "2026-08-21T15:28:08Z",

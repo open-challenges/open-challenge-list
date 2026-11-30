@@ -1,16 +1,49 @@
 {
-  "fetchedAt": "2026-11-30T10:36:17.617Z",
+  "fetchedAt": "2026-11-30T23:42:36.700Z",
   "totals": {
-    "results": 1813,
-    "projects": 1371
+    "results": 1815,
+    "projects": 1373
   },
   "days": {
-    "2026-11-30": 44,
+    "2026-11-30": 46,
     "2026-11-29": 144,
-    "2026-11-28": 62
+    "2026-11-28": 60
   },
   "partial": true,
   "items": [
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-11-30-000046",
+      "version": 1,
+      "title": "Compact Rank-6 Non-Log-Concave Matroid Z-Polynomial Counterexample (705,931,771 Elements)",
+      "authors": [
+        "Jacob (@Jac0xb)"
+      ],
+      "date": "2026-11-30",
+      "at": "2026-11-30T14:12:32Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-11-30-000046&version=1",
+      "repo": "Jac0xb/matroid-zm-rank6-m163-lean",
+      "subjects": [
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-11-30-000045",
+      "version": 1,
+      "title": "A set of 80 points in the plane with no orthogonal 4-partition",
+      "authors": [
+        "Alexander Wilms"
+      ],
+      "date": "2026-11-30",
+      "at": "2026-11-30T11:13:00Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-11-30-000045&version=1",
+      "repo": "8xp4jtb47i5h/orthpart-lean",
+      "subjects": [
+        "math.CO",
+        "math.MG"
+      ]
+    },
     {
       "source": "palomar",
       "id": "PALOMAR-2026-11-30-000044",
@@ -962,38 +995,6 @@
       "at": "2026-11-29T21:54:54Z",
       "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000131&version=1",
       "repo": "8xp4jtb47i5h/mdim-lean",
-      "subjects": [
-        "math.CO"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-11-29-000130",
-      "version": 1,
-      "title": "Infinite deletion from an additive basis with recurring fixed-gap triples",
-      "authors": [
-        "Tomás Correia"
-      ],
-      "date": "2026-11-29",
-      "at": "2026-11-29T21:33:33Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000130&version=1",
-      "repo": "Toolbloxindex/solved-problems",
-      "subjects": [
-        "math.NT"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-11-29-000129",
-      "version": 1,
-      "title": "Two partial results on the Seacrest–Seacrest graph-grabbing conjecture",
-      "authors": [
-        "Tomás Correia"
-      ],
-      "date": "2026-11-29",
-      "at": "2026-11-29T21:20:44Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000129&version=1",
-      "repo": "Toolbloxindex/solved-problems",
       "subjects": [
         "math.CO"
       ]
