@@ -115,11 +115,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-11-29T19:11:43Z",
+    "pushedAt": "2026-11-30T01:12:59Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-29T19:12:23.064Z",
-    "head": "4996e947ea751d8dc302f2e33a3e07831bc6e44f",
+    "checkedAt": "2026-11-30T01:20:17.276Z",
+    "head": "785974187dbbe0361a3217752d9b8b201129fb43",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -170,11 +170,11 @@
     ]
   },
   "bichengwang/rl-pricing": {
-    "pushedAt": "2026-11-29T18:24:29Z",
+    "pushedAt": "2026-11-30T01:09:38Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-29T19:13:43.718Z",
-    "head": "f2f4cb608f0c47721312b3be781b9b61fec4d6f5",
+    "checkedAt": "2026-11-30T01:20:43.390Z",
+    "head": "ca081092d3a3aa068fe2d7e052295980b27eb150",
     "sources": [
       "README.md",
       ".plan/README.md",
@@ -190,6 +190,7 @@
       "reports/r3-tradingagents-live/addendum-2026-10-29.md",
       "reports/r5-finrl-deepseek/preregistration.md",
       "reports/r6-llm-portfolio-live/preregistration.md",
+      "reports/r7-wang-zhang-retest/preregistration.md",
       "CHANGELOG.md",
       "docs/toolkit.md",
       ".github/pull_request_template.md",
@@ -778,11 +779,11 @@
     ]
   },
   "open-challenges/keller-zero": {
-    "pushedAt": "2026-11-28T02:31:12Z",
+    "pushedAt": "2026-11-29T21:58:29Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-28T04:25:10.782Z",
-    "head": "85cc9989052c030f43eadce8573b5ff30ffa4b07",
+    "checkedAt": "2026-11-30T01:21:17.481Z",
+    "head": "37d3961d40e191f6b5bc9e57e2dfec709c39927b",
     "sources": [
       "PROBLEM.md",
       "submissions/SecurityQQ/SUBMISSION.md",
@@ -1253,11 +1254,11 @@
     "checkedAt": "2026-10-13T23:10:28.396Z"
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-11-29T19:04:28Z",
+    "pushedAt": "2026-11-29T23:38:51Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-29T19:12:44.878Z",
-    "head": "e81712775f5a23d6b07415348f07d3611b2a1f85",
+    "checkedAt": "2026-11-30T01:21:03.265Z",
+    "head": "5ca29c9d4aa355e64f2595e672f536515055fe0f",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
