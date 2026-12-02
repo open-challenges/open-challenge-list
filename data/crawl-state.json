@@ -393,7 +393,8 @@
       "docs/ranks.md",
       "docs/additions.md"
     ],
-    "live": true
+    "live": true,
+    "liveFailedAt": "2026-12-02T11:18:04.655Z"
   },
   "ecro/embedeval": {
     "pushedAt": "2026-11-29T08:08:04Z",
@@ -512,21 +513,22 @@
     "checkedAt": "2026-11-26T05:37:31.090Z"
   },
   "janosh/matbench-discovery": {
-    "pushedAt": "2026-11-30T13:11:33Z",
+    "pushedAt": "2026-12-02T10:43:31Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-30T14:01:06.568Z",
-    "head": "333d7021b12a7847aba940a47b0d76e6bc82f105",
+    "checkedAt": "2026-12-02T11:19:47.605Z",
+    "head": "9eefe6869c6506d942a597a935830d82d4049bb2",
     "sources": [
       "readme.md"
-    ]
+    ],
+    "live": true
   },
   "jlevy/squares": {
-    "pushedAt": "2026-11-25T15:18:50Z",
+    "pushedAt": "2026-12-02T11:15:27Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-27T00:27:02.917Z",
-    "head": "c5775bae40085f67f4c30f8916b0d6e998c304ab",
+    "checkedAt": "2026-12-02T11:19:32.337Z",
+    "head": "ad8e27ac73825e9d4a8f273aeb13f5c08eb9c3a1",
     "sources": [
       "README.md",
       "packing/frontier/n-011.md",
@@ -546,7 +548,8 @@
       "defects.md",
       "packing/campaign/ledger.md",
       "packing/campaign/agenda-map.md"
-    ]
+    ],
+    "live": true
   },
   "jozzdart/track": {
     "pushedAt": "2025-05-27T04:01:51Z",
@@ -1260,11 +1263,11 @@
     "checkedAt": "2026-10-13T23:10:28.396Z"
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-01T11:46:06Z",
+    "pushedAt": "2026-12-02T11:16:24Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-01T12:13:26.167Z",
-    "head": "4da0a78b4d6c5d3f178b4462f9482f46a4482999",
+    "checkedAt": "2026-12-02T11:19:08.993Z",
+    "head": "a03d19d1433f985c628a316901ee97f28ea7e8e7",
     "sources": [
       "README.md",
       "fieldnotes/README.md",

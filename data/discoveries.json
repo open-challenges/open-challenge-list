@@ -1,16 +1,34 @@
 {
-  "fetchedAt": "2026-11-30T23:42:36.700Z",
+  "fetchedAt": "2026-12-02T11:20:25.588Z",
   "totals": {
-    "results": 1815,
-    "projects": 1373
+    "results": 1816,
+    "projects": 1374
   },
   "days": {
+    "2026-12-01": 1,
     "2026-11-30": 46,
     "2026-11-29": 144,
-    "2026-11-28": 60
+    "2026-11-28": 59
   },
   "partial": true,
   "items": [
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-01-000001",
+      "version": 1,
+      "title": "A Lean 4 proof of the Rule 115 period conjecture",
+      "authors": [
+        "Saad Hijazi"
+      ],
+      "date": "2026-12-01",
+      "at": "2026-12-01T23:39:29Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-01-000001&version=1",
+      "repo": "saadhij/rule115-conjecture-proof",
+      "subjects": [
+        "cs.DM",
+        "math.DS"
+      ]
+    },
     {
       "source": "palomar",
       "id": "PALOMAR-2026-11-30-000046",
@@ -979,22 +997,6 @@
       "at": "2026-11-29T21:59:12Z",
       "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000132&version=1",
       "repo": "mikesellitto/peak-set-equidistribution",
-      "subjects": [
-        "math.CO"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-11-29-000131",
-      "version": 1,
-      "title": "Graphs whose multiset dimension equals their order, on 12, 13 and 14 vertices",
-      "authors": [
-        "Alexander Wilms"
-      ],
-      "date": "2026-11-29",
-      "at": "2026-11-29T21:54:54Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000131&version=1",
-      "repo": "8xp4jtb47i5h/mdim-lean",
       "subjects": [
         "math.CO"
       ]
