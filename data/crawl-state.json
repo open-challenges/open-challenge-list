@@ -116,11 +116,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-01T09:56:19Z",
+    "pushedAt": "2026-12-03T13:45:42Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-01T12:13:51.595Z",
-    "head": "3fa4164e691d6afc8ee62f93814cf11131e3e19c",
+    "checkedAt": "2026-12-03T13:51:09.628Z",
+    "head": "9dee43921ae0e69f9a8b2f4b3fe592b337f603f7",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -459,7 +459,8 @@
       "site/README.md",
       "CONTRIBUTING.md",
       "FormalConjecturesTest/../CONTRIBUTING.md"
-    ]
+    ],
+    "liveFailedAt": "2026-12-03T13:50:07.272Z"
   },
   "google-research/weatherbench2": {
     "pushedAt": "2026-11-17T11:47:03Z",
@@ -996,15 +997,16 @@
     "checkedAt": "2026-10-19T09:13:56.124Z"
   },
   "rtl-ai/silicon-arena": {
-    "pushedAt": "2026-11-30T04:08:34Z",
+    "pushedAt": "2026-12-03T13:43:04Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-30T14:06:00.848Z",
-    "head": "ba38db948386d35ab71058ce47107c097a542502",
+    "checkedAt": "2026-12-03T13:51:28.719Z",
+    "head": "fa70239f8316ef4b1e6edd87f8380df67c87125e",
     "sources": [
       "PROBLEM.md",
       "submissions/rtl-ai-baseline/SUBMISSION.md",
       "submissions/rtl-ai-seed-google-gemma-4-31b-it-20261127-1/SUBMISSION.md",
+      "submissions/zcqsaz-compressor/SUBMISSION.md",
       "README.md",
       "LEADERBOARD.md",
       "mcp_bundle/README.md",
@@ -1027,8 +1029,10 @@
       "skills/ai-accelerator-research/SKILL.md",
       "research/discovery.md",
       "research/outreach.md",
+      "research/leaderboard.md",
       "submissions/"
-    ]
+    ],
+    "live": true
   },
   "ryanalberts/best-of-agent-harnesses": {
     "pushedAt": "2026-11-08T18:40:59Z",
@@ -1263,11 +1267,11 @@
     "checkedAt": "2026-10-13T23:10:28.396Z"
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-02T11:16:24Z",
+    "pushedAt": "2026-12-03T13:41:23Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-02T11:19:08.993Z",
-    "head": "a03d19d1433f985c628a316901ee97f28ea7e8e7",
+    "checkedAt": "2026-12-03T13:51:53.522Z",
+    "head": "8a492e3252f26346a996b7d13c186228d0c8504e",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
