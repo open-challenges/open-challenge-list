@@ -116,11 +116,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-05T00:07:25Z",
+    "pushedAt": "2026-12-05T07:35:06Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-05T00:10:34.181Z",
-    "head": "a182cecf04985dba2a3e6430fb1335d0e5e01e37",
+    "checkedAt": "2026-12-05T07:37:03.109Z",
+    "head": "384a722f5ee435a79afe8b1452a32e705885c671",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -526,11 +526,11 @@
     "live": true
   },
   "jlevy/squares": {
-    "pushedAt": "2026-12-02T11:15:27Z",
+    "pushedAt": "2026-12-02T11:58:05Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-02T11:19:32.337Z",
-    "head": "ad8e27ac73825e9d4a8f273aeb13f5c08eb9c3a1",
+    "checkedAt": "2026-12-05T07:37:37.186Z",
+    "head": "da68599e606044f77396d2b26534a6d213e749e5",
     "sources": [
       "README.md",
       "packing/frontier/n-011.md",
@@ -572,11 +572,11 @@
     ]
   },
   "keyu-wang-2002/depthdash": {
-    "pushedAt": "2026-11-30T10:22:39Z",
+    "pushedAt": "2026-12-03T10:25:32Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-30T10:35:25.879Z",
-    "head": "f651d3984cb869507efc17259bb7838376fabec3",
+    "checkedAt": "2026-12-05T07:37:21.690Z",
+    "head": "08fd30a17de3bf5b8f732d548bdea72bb81b44df",
     "sources": [
       "README.md"
     ],
@@ -899,14 +899,13 @@
     ]
   },
   "proximafusion/constellaration": {
-    "pushedAt": "2026-12-04T08:18:17Z",
+    "pushedAt": "2026-12-05T06:42:52Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-04T08:36:42.616Z",
-    "head": "9e02ab5083f27501b96cbd14bdbce87b8d6ce6fe",
+    "checkedAt": "2026-12-05T07:37:10.837Z",
+    "head": "38b853e93463cf2cd15682030d990ac5f1d19058",
     "sources": [
-      "README.md",
-      "hugging_face_competition/README.md"
+      "README.md"
     ],
     "live": true
   },
