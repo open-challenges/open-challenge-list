@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-05T16:33:39Z",
+    "pushedAt": "2026-12-05T22:47:29Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-05T16:35:06.160Z",
-    "head": "529f219e7203ddd2fce01dca0aeff619d587520e",
+    "checkedAt": "2026-12-05T22:50:55.698Z",
+    "head": "a5b53f5f14fec8f23b459b786b631165e8597de6",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -974,7 +974,7 @@
       "results/019dd98c-29c2-7621-98a6-bd6622066879.json",
       "results/"
     ],
-    "liveFailedAt": "2026-11-29T02:46:20.363Z"
+    "liveFailedAt": "2026-12-05T22:50:08.464Z"
   },
   "realchendahuang/before-you-install-t3code": {
     "pushedAt": "2026-11-26T15:08:47Z",
