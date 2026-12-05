@@ -72,16 +72,17 @@
     "checkedAt": "2026-11-26T05:17:05.147Z"
   },
   "ai-sec-lab/patchbench": {
-    "pushedAt": "2026-11-05T17:01:35Z",
+    "pushedAt": "2026-12-02T08:10:30Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T18:33:27.958Z",
-    "head": "a600005a1a9f311f2a12c5f8bd1b7715f256be2b",
+    "checkedAt": "2026-12-05T16:35:16.264Z",
+    "head": "001c89046c7dfa0044c4533476e7d638455f0210",
     "sources": [
       "README.md",
       "data/fuzz_targets.csv",
       "data/"
-    ]
+    ],
+    "live": true
   },
   "alan-turing-institute/ravensport-competition": {
     "pushedAt": "2026-11-14T12:38:10Z",
@@ -116,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-05T07:35:06Z",
+    "pushedAt": "2026-12-05T16:33:39Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-05T07:37:03.109Z",
-    "head": "384a722f5ee435a79afe8b1452a32e705885c671",
+    "checkedAt": "2026-12-05T16:35:06.160Z",
+    "head": "529f219e7203ddd2fce01dca0aeff619d587520e",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -784,15 +785,16 @@
     ]
   },
   "open-challenges/keller-zero": {
-    "pushedAt": "2026-11-30T01:23:36Z",
+    "pushedAt": "2026-12-02T05:59:06Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-30T13:55:28.830Z",
-    "head": "fafc38c4fa6c0dded6add79bf66a6f441a14f0e6",
+    "checkedAt": "2026-12-05T16:35:31.068Z",
+    "head": "f3e359ddb4542632110df522319e3927a2a5968f",
     "sources": [
       "PROBLEM.md",
       "submissions/SecurityQQ/SUBMISSION.md",
       "submissions/alpoge-stambler/SUBMISSION.md",
+      "submissions/chillout222/SUBMISSION.md",
       "submissions/spacerat/SUBMISSION.md",
       "README.md",
       "FINDINGS.md",
@@ -801,7 +803,8 @@
       "submissions/SecurityQQ/../spacerat/SUBMISSION.md",
       "AGENTS.md",
       "submissions/"
-    ]
+    ],
+    "live": true
   },
   "open-challenges/rh-golf": {
     "pushedAt": "2026-11-30T06:31:05Z",
@@ -910,15 +913,16 @@
     "live": true
   },
   "qlabs-eng/noise": {
-    "pushedAt": "2026-11-25T19:45:27Z",
+    "pushedAt": "2026-12-02T01:21:45Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T05:22:10.850Z",
-    "head": "fbd6ed5deac1ce7e88b709c3bd74cfc656cdef0c",
+    "checkedAt": "2026-12-05T16:35:51.134Z",
+    "head": "4ff75316901c3d5c81795b8283b31bcce2bbb2fe",
     "sources": [
       "README.md",
       "archive/10M/README.md"
-    ]
+    ],
+    "live": true
   },
   "quantum-advantage-tracker/quantum-advantage-tracker.github.io": {
     "pushedAt": "2026-11-03T23:23:28Z",
