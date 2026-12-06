@@ -1,16 +1,265 @@
 {
-  "fetchedAt": "2026-12-05T22:51:22.263Z",
+  "fetchedAt": "2026-12-06T03:57:39.076Z",
   "totals": {
-    "results": 2137,
-    "projects": 1612
+    "results": 2152,
+    "projects": 1626
   },
   "days": {
-    "2026-12-05": 93,
+    "2026-12-06": 11,
+    "2026-12-05": 97,
     "2026-12-04": 95,
-    "2026-12-03": 62
+    "2026-12-03": 47
   },
   "partial": true,
   "items": [
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-06-000011",
+      "version": 1,
+      "title": "QuadraticFloorIII: quadratic floor sums at every odd prime",
+      "authors": [
+        "Joseph S. Farland"
+      ],
+      "date": "2026-12-06",
+      "at": "2026-12-06T03:26:05Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000011&version=1",
+      "repo": "jkfarland-bot/QuadraticFloorIII",
+      "subjects": [
+        "math.NT"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-06-000010",
+      "version": 1,
+      "title": "Shortest Shadow Paths and Simultaneous Endpoint Catalogs on Combinatorial Cubes",
+      "authors": [
+        "Toru Tanaka"
+      ],
+      "date": "2026-12-06",
+      "at": "2026-12-06T03:07:30Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000010&version=1",
+      "repo": "truth-mines/shortest-shadow-paths-on-cubes",
+      "subjects": [
+        "math.CO",
+        "math.OC"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-06-000009",
+      "version": 1,
+      "title": "Minimum-Degree Bound and Regular-Graph Dichotomy for Minimally 1-Tough Graphs",
+      "authors": [
+        "Toru Tanaka"
+      ],
+      "date": "2026-12-06",
+      "at": "2026-12-06T02:58:52Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000009&version=1",
+      "repo": "truth-mines/kriesell-minimally-tough",
+      "subjects": [
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-06-000008",
+      "version": 1,
+      "title": "Exact Ear-Intersecting Kalai–Meagher Conjecture for Polygon Triangulations",
+      "authors": [
+        "Toru Tanaka"
+      ],
+      "date": "2026-12-06",
+      "at": "2026-12-06T01:35:03Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000008&version=1",
+      "repo": "truth-mines/ear-intersecting-triangulations",
+      "subjects": [
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-06-000007",
+      "version": 1,
+      "title": "Noncommutative Matrix Multinomial Bounds, Zhang's Majorization Conjectures, and Exact Jordan-Split NC-SOS Inequalities",
+      "authors": [
+        "Yizhe Sun"
+      ],
+      "date": "2026-12-06",
+      "at": "2026-12-06T01:24:48Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000007&version=1",
+      "repo": "syz51/matrix-multinomial-majorization-ncsos-palomar",
+      "subjects": [
+        "math.FA",
+        "math.RA"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-06-000006",
+      "version": 1,
+      "title": "Positions of the records of OEIS A400252 (2-adic valuation of A380459): 1, 2^j (j >= 1), 3^r (r >= 3)",
+      "authors": [
+        "James Campbell Ross Stuart Kerr"
+      ],
+      "date": "2026-12-06",
+      "at": "2026-12-06T00:59:53Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000006&version=1",
+      "repo": "QuantQJ/palomar-oeis-a400252",
+      "subjects": [
+        "math.NT"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-06-000005",
+      "version": 1,
+      "title": "Erdős Problem 482: Stoll's explicit base-g construction",
+      "authors": [
+        "Alp Albayrak"
+      ],
+      "date": "2026-12-06",
+      "at": "2026-12-06T00:45:55Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000005&version=1",
+      "repo": "alpalbayrak91-boop/erdos482-stoll-palomar",
+      "subjects": [
+        "math.NT"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-06-000004",
+      "version": 1,
+      "title": "Fröberg’s conjecture in four variables",
+      "authors": [
+        "Vlado Vojdanovski"
+      ],
+      "date": "2026-12-06",
+      "at": "2026-12-06T00:30:38Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000004&version=1",
+      "repo": "Vlado-V/froberg-four-variables",
+      "subjects": [
+        "math.AC"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-06-000003",
+      "version": 1,
+      "title": "TwistLevelTwo: the Legendre twist of the level-two band sum",
+      "authors": [
+        "Joseph S. Farland"
+      ],
+      "date": "2026-12-06",
+      "at": "2026-12-06T00:25:37Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000003&version=1",
+      "repo": "jkfarland-bot/TwistLevelTwo",
+      "subjects": [
+        "math.NT"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-06-000002",
+      "version": 1,
+      "title": "walsh-integral",
+      "authors": [
+        "Le Chen"
+      ],
+      "date": "2026-12-06",
+      "at": "2026-12-06T00:20:01Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000002&version=1",
+      "repo": "chenle02/walsh-integral-lean",
+      "subjects": [
+        "math.PR"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-06-000001",
+      "version": 1,
+      "title": "Quotient classes in the prime-square interval construction",
+      "authors": [
+        "Nuutti Kuosa"
+      ],
+      "date": "2026-12-06",
+      "at": "2026-12-06T00:13:00Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-06-000001&version=1",
+      "repo": "nuuttikuosa/finite-dynamics-division-lean",
+      "subjects": [
+        "math.DS",
+        "cs.LO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-05-000097",
+      "version": 1,
+      "title": "The general interval realization lemma for permutation division",
+      "authors": [
+        "Nuutti Kuosa"
+      ],
+      "date": "2026-12-05",
+      "at": "2026-12-05T23:57:53Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000097&version=1",
+      "repo": "nuuttikuosa/finite-dynamics-division-lean",
+      "subjects": [
+        "math.DS",
+        "cs.LO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-05-000096",
+      "version": 1,
+      "title": "Higher-Dimensional Erdos-Szekeres and Convex Hole Lower Bounds: g^(5)(9) >= 13 and g^(4)(8) >= 13",
+      "authors": [
+        "Toru Tanaka"
+      ],
+      "date": "2026-12-05",
+      "at": "2026-12-05T23:43:07Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000096&version=1",
+      "repo": "truth-mines/higher-dim-erdos-szekeres",
+      "subjects": [
+        "math.CO",
+        "math.MG",
+        "cs.CG"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-05-000095",
+      "version": 1,
+      "title": "Polytopality of Firsching's Neighborly 3-Sphere F374225 (Lean 4)",
+      "authors": [
+        "Toru Tanaka"
+      ],
+      "date": "2026-12-05",
+      "at": "2026-12-05T23:37:12Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000095&version=1",
+      "repo": "truth-mines/firsching-f374225-polytopality",
+      "subjects": [
+        "math.MG",
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-05-000094",
+      "version": 1,
+      "title": "Every 2-CNF Encoding of AtMostOne Has at Least 2n + 4 sqrt(n) - o(sqrt(n)) Clauses (Krapivin-Przybocki-Subercaseaux 2026)",
+      "authors": [
+        "Linh V. H. Le"
+      ],
+      "date": "2026-12-05",
+      "at": "2026-12-05T23:08:23Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000094&version=1",
+      "repo": "linh-math-proofs/krapivin-2cnf-at-most-one",
+      "subjects": [
+        "cs.LO",
+        "math.CO"
+      ]
+    },
     {
       "source": "palomar",
       "id": "PALOMAR-2026-12-05-000093",
@@ -750,255 +999,6 @@
       "repo": "jtraverso/overfull-criteria",
       "subjects": [
         "math.CO"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-05-000048",
-      "version": 1,
-      "title": "A Sharpened Degree–Size Relation for Resolution over Parities",
-      "authors": [
-        "Attia Ahmed"
-      ],
-      "date": "2026-12-05",
-      "at": "2026-12-05T11:56:55Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000048&version=1",
-      "repo": "Attia-Ahmed/resxor-degree-size",
-      "subjects": [
-        "cs.CC",
-        "cs.LO"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-05-000047",
-      "version": 1,
-      "title": "A Certified Upper Bound of 31/50 = 0.62000 for Erdős Problem #513 (Maximum Term of a Power Series)",
-      "authors": [
-        "Nakamoto Umaru"
-      ],
-      "date": "2026-12-05",
-      "at": "2026-12-05T11:20:17Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000047&version=1",
-      "repo": "hhmm-umr/erdos-513-upper-bound",
-      "subjects": [
-        "math.CV"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-05-000046",
-      "version": 1,
-      "title": "Erdős Problem 1163: the law of uniform subgroup orders",
-      "authors": [
-        "Ryan Pettry"
-      ],
-      "date": "2026-12-05",
-      "at": "2026-12-05T11:00:51Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000046&version=1",
-      "repo": "plasma-ai/erdos-1163",
-      "subjects": [
-        "math.GR",
-        "math.CO",
-        "math.PR"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-05-000045",
-      "version": 1,
-      "title": "Explicit 141/100 Upper Bound for Kuperberg's Planar Quadrilateral Conjecture",
-      "authors": [
-        "Toru Tanaka"
-      ],
-      "date": "2026-12-05",
-      "at": "2026-12-05T10:39:58Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000045&version=1",
-      "repo": "truth-mines/kuperberg-quadrilateral-bound",
-      "subjects": [
-        "math.MG",
-        "math.CO"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-05-000044",
-      "version": 1,
-      "title": "Algebraic Independence of Carlitz Factorial Series and the Carlitz Period",
-      "authors": [
-        "Aleksandar Todorov"
-      ],
-      "date": "2026-12-05",
-      "at": "2026-12-05T10:29:59Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000044&version=1",
-      "repo": "atodorov284/carlitz-independence",
-      "subjects": [
-        "math.NT"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-05-000043",
-      "version": 1,
-      "title": "A Certified Lower Bound of 0.380580 for Erdős's Minimum Overlap Problem (Erdős Problem #36)",
-      "authors": [
-        "Nakamoto Umaru"
-      ],
-      "date": "2026-12-05",
-      "at": "2026-12-05T10:17:28Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000043&version=1",
-      "repo": "hhmm-umr/erdos-36-lower-bound",
-      "subjects": [
-        "math.NT",
-        "math.CO"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-05-000042",
-      "version": 1,
-      "title": "Erdős Problem 210 at seven points: f(7) = 3",
-      "authors": [
-        "Alp Albayrak"
-      ],
-      "date": "2026-12-05",
-      "at": "2026-12-05T10:03:35Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000042&version=1",
-      "repo": "alpalbayrak91-boop/erdos210-seven-palomar",
-      "subjects": [
-        "math.CO",
-        "math.MG"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-05-000041",
-      "version": 1,
-      "title": "erdos688-lean4-proof",
-      "authors": [
-        "İbrahim Açıkgöz"
-      ],
-      "date": "2026-12-05",
-      "at": "2026-12-05T09:58:34Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000041&version=1",
-      "repo": "acikgozibrahim032-hub/erdos688-lean4-proof",
-      "subjects": [
-        "math.NT"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-05-000040",
-      "version": 1,
-      "title": "erdos727-lean4-proof",
-      "authors": [
-        "İbrahim Açıkgöz"
-      ],
-      "date": "2026-12-05",
-      "at": "2026-12-05T09:53:13Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000040&version=1",
-      "repo": "acikgozibrahim032-hub/erdos727-lean4-proof",
-      "subjects": [
-        "math.NT"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-05-000039",
-      "version": 1,
-      "title": "Improved Lower Bounds and Universal Blichfeldt Non-Sharpness for Rado's Covering Problem on Unit Balls",
-      "authors": [
-        "Toru Tanaka"
-      ],
-      "date": "2026-12-05",
-      "at": "2026-12-05T09:46:21Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000039&version=1",
-      "repo": "truth-mines/rado-unit-ball-covering",
-      "subjects": [
-        "math.MG",
-        "math.CO"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-05-000038",
-      "version": 1,
-      "title": "Bergman Kernel Zeros on Bounded Convex and Strongly Convex Real-Analytic Domains in C^2",
-      "authors": [
-        "Toru Tanaka"
-      ],
-      "date": "2026-12-05",
-      "at": "2026-12-05T09:28:40Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000038&version=1",
-      "repo": "truth-mines/lu-qi-keng-bergman-zeros",
-      "subjects": [
-        "math.CV"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-05-000037",
-      "version": 1,
-      "title": "Erdős Problem 1162: counts and orders of subgroups of the symmetric group",
-      "authors": [
-        "Ryan Pettry"
-      ],
-      "date": "2026-12-05",
-      "at": "2026-12-05T09:11:44Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000037&version=1",
-      "repo": "plasma-ai/erdos-1162",
-      "subjects": [
-        "math.GR",
-        "math.CO"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-05-000036",
-      "version": 1,
-      "title": "The sharp block envelope for the Erdős–Surányi interval product problem",
-      "authors": [
-        "John Tripodo"
-      ],
-      "date": "2026-12-05",
-      "at": "2026-12-05T09:02:11Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000036&version=1",
-      "repo": "jjtripodo-lgtm/erdos-708-sharp-blocks",
-      "subjects": [
-        "math.NT",
-        "math.CO"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-05-000035",
-      "version": 1,
-      "title": "Some 2-adic Integers Related to the Odd Part of 2^e!",
-      "authors": [
-        "WenVil"
-      ],
-      "date": "2026-12-05",
-      "at": "2026-12-05T08:57:02Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000035&version=1",
-      "repo": "WenVil/odd-part-two-pow-fact",
-      "subjects": [
-        "math.NT"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-05-000034",
-      "version": 1,
-      "title": "Identification from controlled stationary readings",
-      "authors": [
-        "Mark Gladden"
-      ],
-      "date": "2026-12-05",
-      "at": "2026-12-05T08:40:10Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000034&version=1",
-      "repo": "VanGogh7777/c109-lean",
-      "subjects": [
-        "math.PR"
       ]
     }
   ]

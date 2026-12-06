@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-05T22:47:29Z",
+    "pushedAt": "2026-12-06T03:54:00Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-05T22:50:55.698Z",
-    "head": "a5b53f5f14fec8f23b459b786b631165e8597de6",
+    "checkedAt": "2026-12-06T03:54:55.175Z",
+    "head": "3dde3fc766af7b373d1c19d88cd5c6a89da24985",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -172,11 +172,11 @@
     ]
   },
   "bichengwang/rl-pricing": {
-    "pushedAt": "2026-12-04T04:18:51Z",
+    "pushedAt": "2026-12-06T03:48:23Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-04T08:37:51.161Z",
-    "head": "e1eda7cf0b4356ae3613f5cbc8e1b208a8ce1405",
+    "checkedAt": "2026-12-06T03:55:41.239Z",
+    "head": "95d58d2749ac601a74185e21a8d2bb7da2d1b1d7",
     "sources": [
       "README.md",
       ".plan/README.md",
@@ -383,11 +383,11 @@
     "checkedAt": "2026-11-30T14:04:48.784Z"
   },
   "dronperminov/fastmatrixmultiplication": {
-    "pushedAt": "2026-11-30T15:25:30Z",
+    "pushedAt": "2026-12-04T10:44:58Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-30T23:42:17.691Z",
-    "head": "2cf5f1dd5e77d69f4ee3234116724dfd6a5e117a",
+    "checkedAt": "2026-12-06T03:57:18.759Z",
+    "head": "b9778e84aaeb0e145ad3c873a47235975b3bc52a",
     "sources": [
       "README.md",
       "CHANGELOG.md",
@@ -395,8 +395,7 @@
       "docs/ranks.md",
       "docs/additions.md"
     ],
-    "live": true,
-    "liveFailedAt": "2026-12-05T00:09:41.325Z"
+    "live": true
   },
   "ecro/embedeval": {
     "pushedAt": "2026-11-29T08:08:04Z",
@@ -1227,7 +1226,7 @@
       "README.md",
       "CONTRIBUTING.md"
     ],
-    "liveFailedAt": "2026-12-05T00:09:41.325Z"
+    "liveFailedAt": "2026-12-06T03:54:03.379Z"
   },
   "the-ai-alliance/geo-bench-2-leaderboard": {
     "pushedAt": "2026-01-19T11:41:51Z",
