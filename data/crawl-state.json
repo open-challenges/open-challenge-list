@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-06T13:16:18Z",
+    "pushedAt": "2026-12-06T21:28:01Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-06T13:19:31.593Z",
-    "head": "a3b75458af20dca6c372d7f1e4392addfc85b6b1",
+    "checkedAt": "2026-12-06T21:30:17.898Z",
+    "head": "50a7e1977b3ebe9b55c83ed38fe59e607e730948",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -398,11 +398,11 @@
     "live": true
   },
   "ecro/embedeval": {
-    "pushedAt": "2026-12-06T08:45:18Z",
+    "pushedAt": "2026-12-06T15:45:59Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-06T13:20:13.855Z",
-    "head": "22d3687a55231b78502291dd290511d4d871e6cc",
+    "checkedAt": "2026-12-06T21:30:33.973Z",
+    "head": "f213322105548ae29ffd674a065639fa82d81bc8",
     "sources": [
       "README.md",
       "space/README.md",
@@ -413,7 +413,10 @@
       "results/history.json",
       "results/mock-results.json",
       "results/reference_build_check.json",
-      "results/reference_build_check_native.json",
+      "docs/CHECK-QUALITY-AUDIT-2026-12.md",
+      "docs/BENCHMARK-n3-sonnet55.md",
+      "docs/BENCHMARK-n3-sonnet55-rescored.md",
+      "docs/CHECK-QUALITY-AUDIT-2026-09.md",
       "docs/BENCHMARK-COMPARISON-2026-04-05.md",
       "docs/BENCHMARK-DELTA-sonnet5-vs-sonnet46.md",
       "docs/BENCHMARK-DELTA-opus5-vs-sonnet5.md",
