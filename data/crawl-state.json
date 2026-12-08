@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-07T13:43:43Z",
+    "pushedAt": "2026-12-08T02:56:47Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-07T13:53:44.914Z",
-    "head": "4f912eff4c2d38b66778fd2ee8efb8249d225830",
+    "checkedAt": "2026-12-08T02:57:38.489Z",
+    "head": "23bca0ac2b3c969407b0b1290989a9591ee3754d",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -137,7 +137,8 @@
       "docs/SOURCES.md",
       "docs/SUBMITTING.md",
       "data/"
-    ]
+    ],
+    "live": true
   },
   "arcelewyn/discord": {
     "pushedAt": "2025-12-02T08:21:37Z",
@@ -318,11 +319,11 @@
     "live": true
   },
   "cybertronai/sutro-problems": {
-    "pushedAt": "2026-11-23T23:28:13Z",
+    "pushedAt": "2026-12-08T01:32:29Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T05:33:34.237Z",
-    "head": "2e7514dbf44f3c290f50ca043bc85e8ab117adf8",
+    "checkedAt": "2026-12-08T02:59:13.885Z",
+    "head": "08773c852efafa0834afd02088fb28de86a18c94",
     "sources": [
       "README.md",
       "bill-dally-simplified-tutorial-gemini/README.md",
@@ -339,6 +340,7 @@
       "matmul/submissions/best_681.md",
       "matmul/submissions/best_675.md",
       "matmul/submissions/best_667.md",
+      "matmul/submissions/best_659.md",
       "matmul/submissions/baseline_16x16.md",
       "matmul/submissions/tiled_16x16.md",
       "matmul/submissions/hierarchical_16x16.md",
@@ -350,9 +352,9 @@
       "matmul/submissions/output_repacked_tail_deferred_value_colored_live_b_tiny_a_endpoint_16x16.md",
       "matmul/doc/metaskills/weighted_lifetime_hillclimb_writeup.md",
       "matmul/submissions/macro_b_staging_66633.md",
-      "matmul/submissions/cheap_capture_66524.md",
-      "matmul/submissions/motif_bundle_66400.md"
-    ]
+      "matmul/submissions/cheap_capture_66524.md"
+    ],
+    "live": true
   },
   "darkxex/swanstationps5": {
     "pushedAt": "2026-11-20T18:46:56Z",
@@ -526,11 +528,11 @@
     "live": true
   },
   "jlevy/squares": {
-    "pushedAt": "2026-12-07T11:56:00Z",
+    "pushedAt": "2026-12-07T23:15:28Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-07T13:10:03.539Z",
-    "head": "64a67aab2876e918e4b0afd7bfe437c57ea31df7",
+    "checkedAt": "2026-12-08T02:59:36.531Z",
+    "head": "fee3631cbd4b3e088df2d63729b281846f72171c",
     "sources": [
       "README.md",
       "packing/frontier/n-011.md",
@@ -1272,11 +1274,11 @@
     "checkedAt": "2026-10-13T23:10:28.396Z"
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-07T13:29:49Z",
+    "pushedAt": "2026-12-08T02:13:16Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-07T13:51:12.451Z",
-    "head": "4f5607b82111dddc8d6a88b1e0575a38eb4dfeeb",
+    "checkedAt": "2026-12-08T02:58:06.522Z",
+    "head": "f38b01454ea44e7de54a60e8a410209729020601",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
@@ -1289,7 +1291,8 @@
       "research/AUTORESEARCH.md",
       "beat-the-surface-code.md",
       "notes/TEMPLATE.md"
-    ]
+    ],
+    "live": true
   },
   "vchitect/vbench": {
     "pushedAt": "2026-08-21T15:28:08Z",
