@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-09T00:58:01Z",
+    "pushedAt": "2026-12-09T12:29:24Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-09T00:58:56.053Z",
-    "head": "e0acc7c6415d628774913bf7f3a345fc0b3e539b",
+    "checkedAt": "2026-12-09T12:42:07.605Z",
+    "head": "7653f5917699d25ff6bd54846b3e90276f3ae330",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -530,11 +530,11 @@
     "live": true
   },
   "jlevy/squares": {
-    "pushedAt": "2026-12-09T00:52:20Z",
+    "pushedAt": "2026-12-09T12:29:38Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-09T00:59:37.684Z",
-    "head": "d0fc46e2b840718bf5e6ef01a072c954ae218415",
+    "checkedAt": "2026-12-09T12:41:49.510Z",
+    "head": "06756c7472d4c0552db3acc8fbd60fda79140325",
     "sources": [
       "README.md",
       "packing/frontier/n-011.md",
@@ -844,11 +844,11 @@
     "live": true
   },
   "openai/mle-bench": {
-    "pushedAt": "2026-04-24T17:33:44Z",
+    "pushedAt": "2026-12-09T12:26:56Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T05:20:15.391Z",
-    "head": "507f92e1138bb6e40dac5c6ee7a6758e6424bf97",
+    "checkedAt": "2026-12-09T12:42:42.952Z",
+    "head": "3f3a50b15ed3a7362562dd3153bae373dde8f4d5",
     "sources": [
       "README.md",
       "agents/README.md",
@@ -856,7 +856,8 @@
       "extras/README.md",
       "runs/README.md",
       "experiments/familiarity/README.md"
-    ]
+    ],
+    "live": true
   },
   "opengenerativeai/llm-colosseum": {
     "pushedAt": "2025-03-21T10:35:26Z",
@@ -1276,11 +1277,11 @@
     "checkedAt": "2026-10-13T23:10:28.396Z"
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-09T00:55:25Z",
+    "pushedAt": "2026-12-09T12:40:51Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-09T00:59:17.144Z",
-    "head": "943a53a2bc0650bd7a0ebb6c4866e60309da1218",
+    "checkedAt": "2026-12-09T12:41:32.099Z",
+    "head": "6dd526a42c687b58b6b4bbbc031c46b870cb138f",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
