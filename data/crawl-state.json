@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-10T03:38:39Z",
+    "pushedAt": "2026-12-10T18:49:31Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-10T03:41:15.651Z",
-    "head": "14b95aec5e6ee60b71845b919551bb750a950a8d",
+    "checkedAt": "2026-12-10T18:56:48.873Z",
+    "head": "0276caf2de6474d0f80a344e611e20ba5f983e6b",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -210,11 +210,11 @@
     "live": true
   },
   "cdcepi/flusight-forecast-hub": {
-    "pushedAt": "2026-12-04T18:54:50Z",
+    "pushedAt": "2026-12-10T15:51:04Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-07T13:50:20.501Z",
-    "head": "058fdc9b85cf9adfaf50d34054abfef7d709da6c",
+    "checkedAt": "2026-12-10T18:57:46.998Z",
+    "head": "2eb3924b079a4e4ea2a8efa920c26cce5933a634",
     "sources": [
       "README.md",
       "auxiliary-data/README.md",
@@ -223,7 +223,8 @@
       "model-output/README.md",
       "target-data/README.md",
       "model-output/../target-data/README.md"
-    ]
+    ],
+    "live": true
   },
   "cdcgov/covid19-forecast-hub": {
     "pushedAt": "2026-12-03T19:12:10Z",
@@ -398,11 +399,11 @@
     "liveFailedAt": "2026-12-08T14:14:44.893Z"
   },
   "ecro/embedeval": {
-    "pushedAt": "2026-12-07T12:34:30Z",
+    "pushedAt": "2026-12-10T10:24:41Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-07T13:09:10.866Z",
-    "head": "6876f85849134f820761a3db34dfa986809991bc",
+    "checkedAt": "2026-12-10T18:58:03.951Z",
+    "head": "afc9437cec294675ef50c57af093af3ee61c1476",
     "sources": [
       "README.md",
       "space/README.md",
@@ -413,8 +414,7 @@
       "results/history.json",
       "results/mock-results.json",
       "results/reference_build_check.json",
-      "docs/CHECK-QUALITY-AUDIT-2026-12.md",
-      "plans/PLAN-coverage-bias-audit.md",
+      "docs/GRADER-SENSITIVITY.md",
       "docs/BENCHMARK-n3-sonnet55.md",
       "docs/BENCHMARK-n3-sonnet55-rescored.md",
       "docs/CHECK-QUALITY-AUDIT-2026-09.md",
@@ -1278,11 +1278,11 @@
     "checkedAt": "2026-10-13T23:10:28.396Z"
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-10T03:30:40Z",
+    "pushedAt": "2026-12-10T18:48:22Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-10T03:41:37.388Z",
-    "head": "0661f6d575226844b2986658797474d5a46e6bee",
+    "checkedAt": "2026-12-10T18:57:20.082Z",
+    "head": "2ca469ebbfa21aa2ab8eef8d4fdc8b83fa95d5eb",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
