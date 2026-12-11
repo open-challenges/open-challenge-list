@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-10T18:49:31Z",
+    "pushedAt": "2026-12-11T09:30:57Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-10T18:56:48.873Z",
-    "head": "0276caf2de6474d0f80a344e611e20ba5f983e6b",
+    "checkedAt": "2026-12-11T09:43:35.003Z",
+    "head": "1152ea6470519375d8ac3ae393844dad375a56f2",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -399,11 +399,11 @@
     "liveFailedAt": "2026-12-08T14:14:44.893Z"
   },
   "ecro/embedeval": {
-    "pushedAt": "2026-12-10T10:24:41Z",
+    "pushedAt": "2026-12-11T08:23:06Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-10T18:58:03.951Z",
-    "head": "afc9437cec294675ef50c57af093af3ee61c1476",
+    "checkedAt": "2026-12-11T09:44:30.477Z",
+    "head": "d639c490161d525a24da0a11ae29b9a55bcddacc",
     "sources": [
       "README.md",
       "space/README.md",
@@ -453,11 +453,11 @@
     ]
   },
   "google-deepmind/formal-conjectures": {
-    "pushedAt": "2026-12-04T14:48:11Z",
+    "pushedAt": "2026-12-11T08:16:37Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-04T17:26:21.899Z",
-    "head": "4a79bdd806e91fa43e1c941ed45da245305c145e",
+    "checkedAt": "2026-12-11T09:44:53.794Z",
+    "head": "8a06ed29dd6e7e7fb7e17b28fbd1227607839f42",
     "sources": [
       "README.md",
       "FormalConjecturesTest/README.md",
@@ -465,8 +465,7 @@
       "CONTRIBUTING.md",
       "FormalConjecturesTest/../CONTRIBUTING.md"
     ],
-    "live": true,
-    "liveFailedAt": "2026-12-10T03:40:20.260Z"
+    "live": true
   },
   "google-research/weatherbench2": {
     "pushedAt": "2026-11-17T11:47:03Z",
@@ -1233,7 +1232,7 @@
       "README.md",
       "CONTRIBUTING.md"
     ],
-    "liveFailedAt": "2026-12-08T14:14:44.893Z"
+    "liveFailedAt": "2026-12-11T09:42:39.867Z"
   },
   "the-ai-alliance/geo-bench-2-leaderboard": {
     "pushedAt": "2026-01-19T11:41:51Z",
