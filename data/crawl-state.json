@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-11T09:30:57Z",
+    "pushedAt": "2026-12-12T03:17:04Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-11T09:43:35.003Z",
-    "head": "1152ea6470519375d8ac3ae393844dad375a56f2",
+    "checkedAt": "2026-12-12T03:17:30.191Z",
+    "head": "869b152c81bffcb835b191f0c6c4db894a39ff6f",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -530,11 +530,11 @@
     "live": true
   },
   "jlevy/squares": {
-    "pushedAt": "2026-12-10T03:11:42Z",
+    "pushedAt": "2026-12-12T02:53:00Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-10T03:41:55.764Z",
-    "head": "f3be8fb415cb1d98c188563fb367d1a0c963c2aa",
+    "checkedAt": "2026-12-12T03:18:14.701Z",
+    "head": "336d831e9180ad8daed89ef3907e22fd1cf5cf3a",
     "sources": [
       "README.md",
       "packing/frontier/n-011.md",
@@ -919,11 +919,11 @@
     ]
   },
   "qlabs-eng/noise": {
-    "pushedAt": "2026-12-02T01:21:45Z",
+    "pushedAt": "2026-12-11T21:05:26Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-05T16:35:51.134Z",
-    "head": "4ff75316901c3d5c81795b8283b31bcce2bbb2fe",
+    "checkedAt": "2026-12-12T03:18:32.672Z",
+    "head": "b8d0f86d12ca654a7d40a3aadd8dd2a7d2bfc1d4",
     "sources": [
       "README.md",
       "archive/10M/README.md"
@@ -1277,11 +1277,11 @@
     "checkedAt": "2026-10-13T23:10:28.396Z"
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-10T18:48:22Z",
+    "pushedAt": "2026-12-12T03:13:34Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-10T18:57:20.082Z",
-    "head": "2ca469ebbfa21aa2ab8eef8d4fdc8b83fa95d5eb",
+    "checkedAt": "2026-12-12T03:17:55.294Z",
+    "head": "15ff11acddd578452e9375a4990ccdac35508b60",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
