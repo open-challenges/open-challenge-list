@@ -1252,5 +1252,18 @@
     ],
     "defaultBranch": "main",
     "pushedAt": "2026-11-30T06:31:05Z"
+  },
+  {
+    "owner": "targed",
+    "name": "shape-packing",
+    "url": "https://github.com/targed/shape-packing",
+    "description": "A distributed 2D geometric packing solver, verification pipeline, and benchmark tracker.",
+    "stars": 0,
+    "topics": [
+      "open-challenge-list"
+    ],
+    "defaultBranch": "main",
+    "pushedAt": "2026-12-13T07:56:28Z",
+    "priority": true
   }
 ]

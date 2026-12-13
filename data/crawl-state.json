@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-12T18:52:22Z",
+    "pushedAt": "2026-12-13T07:57:13Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-12T18:55:09.826Z",
-    "head": "57cebc74daafccd15efeb7a8620d71d2656037fc",
+    "checkedAt": "2026-12-13T07:59:07.387Z",
+    "head": "3628feef6b79b29bb60187cad1275ac98d0b407a",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -321,11 +321,11 @@
     "live": true
   },
   "cybertronai/sutro-problems": {
-    "pushedAt": "2026-12-08T01:32:29Z",
+    "pushedAt": "2026-12-13T04:24:47Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-08T02:59:13.885Z",
-    "head": "08773c852efafa0834afd02088fb28de86a18c94",
+    "checkedAt": "2026-12-13T08:01:02.965Z",
+    "head": "c20dbcb7a7bb92850f6934361c5f30a85ebf0a64",
     "sources": [
       "README.md",
       "bill-dally-simplified-tutorial-gemini/README.md",
@@ -530,11 +530,11 @@
     "live": true
   },
   "jlevy/squares": {
-    "pushedAt": "2026-12-12T02:53:00Z",
+    "pushedAt": "2026-12-13T07:54:11Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-12T03:18:14.701Z",
-    "head": "336d831e9180ad8daed89ef3907e22fd1cf5cf3a",
+    "checkedAt": "2026-12-13T07:59:30.308Z",
+    "head": "c2fab6f5b714ffb57598e84aa332594775617271",
     "sources": [
       "README.md",
       "packing/frontier/n-011.md",
@@ -1213,6 +1213,33 @@
     "verdict": "none",
     "checkedAt": "2026-11-25T06:16:20.358Z"
   },
+  "targed/shape-packing": {
+    "pushedAt": "2026-12-13T07:56:28Z",
+    "fingerprint": "a0f0ccb7f37eb7e2",
+    "verdict": "competition",
+    "checkedAt": "2026-12-13T08:02:17.048Z",
+    "head": "555d4776e200b0bd4cc0c3305225a7ba0833eb00",
+    "sources": [
+      "PROBLEM.md",
+      "submissions/TEMPLATE/SUBMISSION.md",
+      "README.md",
+      "docs/README.md",
+      "notes/README.md",
+      "data/priority_queue.json",
+      "docs/02_research_and_geometry.md",
+      "CONTRIBUTING.md",
+      "docs/01_system_architecture.md",
+      "docs/03_benchmarks_and_ranking.md",
+      "docs/04_hpc_and_cluster_execution.md",
+      "docs/05_debugging_and_testing.md",
+      "docs/07_cli_and_commands.md",
+      "docs/08_distributed_system.md",
+      "docs/security/shape-packing-threat-model.md",
+      "docs/06_project_history.md",
+      "submissions/",
+      "data/"
+    ]
+  },
   "tatsu-lab/alpaca_eval": {
     "pushedAt": "2025-08-09T07:23:36Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
@@ -1285,11 +1312,11 @@
     "checkedAt": "2026-10-13T23:10:28.396Z"
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-12T18:38:05Z",
+    "pushedAt": "2026-12-13T01:30:08Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-12T18:56:40.761Z",
-    "head": "51d84cd97a8ad1e042c4547f14d8c26857a7c9ad",
+    "checkedAt": "2026-12-13T08:01:27.786Z",
+    "head": "1bb55bfb58f953770019f626afde8ff22e33054a",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
