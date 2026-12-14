@@ -1,5 +1,18 @@
 [
   {
+    "owner": "targed",
+    "name": "shape-packing",
+    "url": "https://github.com/targed/shape-packing",
+    "description": "A distributed 2D geometric packing solver, verification pipeline, and benchmark tracker.",
+    "stars": 1,
+    "topics": [
+      "open-challenge-list"
+    ],
+    "defaultBranch": "main",
+    "pushedAt": "2026-12-14T18:27:11Z",
+    "priority": true
+  },
+  {
     "owner": "open-challenges",
     "name": "keller-zero",
     "url": "https://github.com/open-challenges/keller-zero",
@@ -61,7 +74,7 @@
     "name": "modded-nanogpt",
     "url": "https://github.com/KellerJordan/modded-nanogpt",
     "description": "NanoGPT (124M) in 90 seconds",
-    "stars": 6087,
+    "stars": 6102,
     "topics": [],
     "defaultBranch": "master",
     "pushedAt": "2026-09-28T21:46:14Z"
@@ -71,7 +84,7 @@
     "name": "audio.cpp",
     "url": "https://github.com/0xShug0/audio.cpp",
     "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
-    "stars": 4629,
+    "stars": 4795,
     "topics": [
       "ai",
       "amd-gpu",
@@ -95,14 +108,14 @@
       "yue2"
     ],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-07T05:43:09Z"
+    "pushedAt": "2026-12-14T19:02:13Z"
   },
   {
     "owner": "starVLA",
     "name": "starVLA",
     "url": "https://github.com/starVLA/starVLA",
     "description": "StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing",
-    "stars": 4017,
+    "stars": 4041,
     "topics": [
       "robotic-foundation-model",
       "robotics",
@@ -110,14 +123,14 @@
       "world-action-model"
     ],
     "defaultBranch": "starVLA_dev",
-    "pushedAt": "2026-12-06T07:12:34Z"
+    "pushedAt": "2026-12-10T14:52:00Z"
   },
   {
     "owner": "IBM",
     "name": "AssetOpsBench",
-    "url": "https://github.com/IBM/AssetOpsBench",
+    "url": "https://github.com/ibm-opensource/AssetOpsBench",
     "description": "AssetOpsBench - Industry 4.0: A unified benchmark and framework for building, orchestrating, and evaluating domain-specific AI agents for Industry 4.0 asset operations and maintenance, with 460+ scenarios, 5 specialist agents (IoT, FMSR, TSFM, Work Order,...), and multi-agent orchestration blueprints (MetaAgent, AgentHive) over MCP.",
-    "stars": 2576,
+    "stars": 2589,
     "topics": [
       "ai-for-physical-assets",
       "condition-based-maintenance",
@@ -129,14 +142,14 @@
       "time-series-forecasting"
     ],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-07T11:31:16Z"
+    "pushedAt": "2026-12-14T13:28:30Z"
   },
   {
     "owner": "mRs-",
     "name": "Black-Friday-Deals",
     "url": "https://github.com/mRs-/Black-Friday-Deals",
     "description": "Black Friday Deals for macOS / iOS Software & Books",
-    "stars": 2373,
+    "stars": 2372,
     "topics": [],
     "defaultBranch": "master",
     "pushedAt": "2026-12-02T10:40:55Z"
@@ -146,7 +159,7 @@
     "name": "LLM-Agents-Papers",
     "url": "https://github.com/AGI-Edgerunners/LLM-Agents-Papers",
     "description": "A repo lists papers related to LLM based agent",
-    "stars": 2358,
+    "stars": 2357,
     "topics": [
       "agents",
       "large-language-models",
@@ -161,7 +174,7 @@
     "name": "EvalAI",
     "url": "https://github.com/Cloud-CV/EvalAI",
     "description": ":cloud: :rocket: :bar_chart: :chart_with_upwards_trend: Evaluating state of the art in AI",
-    "stars": 2052,
+    "stars": 2054,
     "topics": [
       "ai",
       "ai-challenges",
@@ -183,14 +196,14 @@
       "reproducible-research"
     ],
     "defaultBranch": "master",
-    "pushedAt": "2026-12-07T08:33:08Z"
+    "pushedAt": "2026-12-14T19:27:45Z"
   },
   {
     "owner": "tatsu-lab",
     "name": "alpaca_eval",
     "url": "https://github.com/tatsu-lab/alpaca_eval",
     "description": "An automatic evaluator for instruction-following language models. Human-validated, high-quality, cheap, and fast.",
-    "stars": 2029,
+    "stars": 2031,
     "topics": [
       "deep-learning",
       "evaluation",
@@ -228,30 +241,30 @@
     "name": "mle-bench",
     "url": "https://github.com/openai/mle-bench",
     "description": "MLE-bench is a benchmark for measuring how well AI agents perform at machine learning engineering",
-    "stars": 1812,
+    "stars": 1817,
     "topics": [],
     "defaultBranch": "main",
-    "pushedAt": "2026-04-24T17:33:44Z"
+    "pushedAt": "2026-12-09T12:26:56Z"
   },
   {
     "owner": "google-deepmind",
     "name": "formal-conjectures",
     "url": "https://github.com/google-deepmind/formal-conjectures",
     "description": "A collection of formalized statements of conjectures in Lean.",
-    "stars": 1492,
+    "stars": 1534,
     "topics": [
       "formal-mathematics",
       "lean4"
     ],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-07T10:44:41Z"
+    "pushedAt": "2026-12-14T17:30:34Z"
   },
   {
     "owner": "sunblaze-ucb",
     "name": "exploitgym",
     "url": "https://github.com/sunblaze-ucb/exploitgym",
     "description": "ExploitGym is a large-scale, realistic benchmark built from real-world vulnerabilities designed to evaluate AI agents' ability to develop exploits.",
-    "stars": 1341,
+    "stars": 1351,
     "topics": [],
     "defaultBranch": "main",
     "pushedAt": "2026-11-14T04:53:32Z"
@@ -261,10 +274,36 @@
     "name": "cybergym",
     "url": "https://github.com/sunblaze-ucb/cybergym",
     "description": "CyberGym is a large-scale, high-quality cybersecurity evaluation framework designed to rigorously assess the capabilities of AI agents on real-world vulnerability analysis tasks.",
-    "stars": 1074,
+    "stars": 1080,
     "topics": [],
     "defaultBranch": "main",
     "pushedAt": "2026-08-28T04:34:55Z"
+  },
+  {
+    "owner": "lmdk321321",
+    "name": "GPT-Rankings",
+    "url": "https://github.com/lmdk321321/GPT-Rankings",
+    "description": "AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · AI API中",
+    "stars": 894,
+    "topics": [
+      "ai-tools",
+      "api-proxy",
+      "api-relay",
+      "awesome-list",
+      "benchmark",
+      "chatgpt-api",
+      "china",
+      "claude-api",
+      "codex",
+      "leaderboard",
+      "llm-api",
+      "llm-gateway",
+      "openai-api",
+      "ranking",
+      "zhongzhuan"
+    ],
+    "defaultBranch": "main",
+    "pushedAt": "2026-12-14T03:40:55Z"
   },
   {
     "owner": "suyoumo",
@@ -289,7 +328,7 @@
     "name": "level-up",
     "url": "https://github.com/cjmellor/level-up",
     "description": "Level-Up is a Laravel package introducing gamification into your applications. Users earn experience points (XP) and levels through interactions, while also unlocking achievements. It promotes engagement, competition, and fun through its dynamic leaderboard feature. Customisable to fit your specific needs",
-    "stars": 676,
+    "stars": 677,
     "topics": [
       "achievements",
       "engagment",
@@ -300,14 +339,14 @@
       "levelling"
     ],
     "defaultBranch": "3.x",
-    "pushedAt": "2026-12-03T13:39:32Z"
+    "pushedAt": "2026-12-14T16:12:02Z"
   },
   {
     "owner": "google-research",
     "name": "weatherbench2",
     "url": "https://github.com/google-research/weatherbench2",
     "description": "A benchmark for the next generation of data-driven global weather models.",
-    "stars": 651,
+    "stars": 653,
     "topics": [],
     "defaultBranch": "main",
     "pushedAt": "2026-11-17T11:47:03Z"
@@ -317,7 +356,7 @@
     "name": "whiteboard-ai-tutor",
     "url": "https://github.com/molly554/whiteboard-ai-tutor",
     "description": "Open-source whiteboard AI tutor with animated lessons and interactive playback. Compare Claude, Gemini & DeepSeek across 288 generation runs and 64 blind-reviewed boards.",
-    "stars": 593,
+    "stars": 613,
     "topics": [
       "ai-teacher",
       "ai-teaching",
@@ -340,14 +379,14 @@
       "whiteboard-animation"
     ],
     "defaultBranch": "main",
-    "pushedAt": "2026-11-30T03:58:39Z"
+    "pushedAt": "2026-12-14T08:19:28Z"
   },
   {
     "owner": "changwookjun",
     "name": "nlp-paper",
     "url": "https://github.com/changwookjun/nlp-paper",
     "description": "NLP Paper",
-    "stars": 593,
+    "stars": 594,
     "topics": [
       "bert",
       "deeplearning",
@@ -366,7 +405,7 @@
     "name": "ICLR2025-Papers-with-Code",
     "url": "https://github.com/yinizhilian/ICLR2025-Papers-with-Code",
     "description": "历年ICLR论文和开源项目合集，包含ICLR2021、ICLR2022、ICLR2023、ICLR2024、ICLR2025.",
-    "stars": 591,
+    "stars": 590,
     "topics": [
       "deep-learning-paper",
       "gemmini",
@@ -396,7 +435,7 @@
     "name": "SQuAD-explorer",
     "url": "https://github.com/rajpurkar/SQuAD-explorer",
     "description": "Visually Explore the Stanford Question Answering Dataset",
-    "stars": 568,
+    "stars": 567,
     "topics": [
       "dataset",
       "leaderboard",
@@ -406,11 +445,29 @@
     "pushedAt": "2023-10-13T20:58:11Z"
   },
   {
+    "owner": "luohongk",
+    "name": "Embodied-AI-Daily",
+    "url": "https://github.com/luohongk/Embodied-AI-Daily",
+    "description": "📚这个仓库是在arxiv上收集的有关VLN，VLA，World Model，SLAM，Gaussian Splatting,非线性优化等相关论文。每天都会自动更新！issue区域是最新10篇论文",
+    "stars": 522,
+    "topics": [
+      "deep-learning",
+      "gaussian-splatting",
+      "lio",
+      "slam",
+      "vio",
+      "vla",
+      "vln"
+    ],
+    "defaultBranch": "main",
+    "pushedAt": "2026-12-14T07:16:48Z"
+  },
+  {
     "owner": "agent-next",
     "name": "polymarket-paper-trader",
     "url": "https://github.com/agent-next/polymarket-paper-trader",
     "description": "Paper trading simulator for Polymarket",
-    "stars": 507,
+    "stars": 512,
     "topics": [
       "ai-agent",
       "algorithmic-trading",
@@ -435,6 +492,16 @@
     "pushedAt": "2026-12-01T17:44:14Z"
   },
   {
+    "owner": "missuo",
+    "name": "tokens",
+    "url": "https://github.com/missuo/tokens",
+    "description": "Track, visualize, and compete on your AI coding-assistant token usage — CLI + web leaderboard. A fork of junhoyeo/tokscale.",
+    "stars": 503,
+    "topics": [],
+    "defaultBranch": "main",
+    "pushedAt": "2026-12-14T12:19:08Z"
+  },
+  {
     "owner": "qlabs-eng",
     "name": "noise",
     "url": "https://github.com/qlabs-eng/noise",
@@ -442,14 +509,50 @@
     "stars": 477,
     "topics": [],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-02T01:21:45Z"
+    "pushedAt": "2026-12-11T21:05:26Z"
+  },
+  {
+    "owner": "Wendystar0628",
+    "name": "AI-All-Round-Bench",
+    "url": "https://github.com/Wendystar0628/AI-All-Round-Bench",
+    "description": "AI全能测评 | AI All-Round Bench: timed challenge benchmarks for AI coding agents, organized into topics. Live: AI Decathlon — 13 tasks across 10 categories (Lean proofs, competition math, CUDA/CPU optimization, game AI, 3D/web apps, nested OS), 60–100 min each, no human help. Coming: AI Aesthetics.",
+    "stars": 474,
+    "topics": [
+      "agentic-coding",
+      "ai-agents",
+      "ai-benchmark",
+      "benchmark",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "cuda",
+      "leaderboard",
+      "lean4",
+      "llm",
+      "llm-benchmark",
+      "llm-evaluation",
+      "threejs",
+      "webgpu"
+    ],
+    "defaultBranch": "main",
+    "pushedAt": "2026-12-12T18:48:36Z"
+  },
+  {
+    "owner": "open-goat",
+    "name": "pequalnp-proofs",
+    "url": "https://github.com/open-goat/pequalnp-proofs",
+    "description": "Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull requests.",
+    "stars": 423,
+    "topics": [],
+    "defaultBranch": "main",
+    "pushedAt": "2026-12-06T23:00:37Z"
   },
   {
     "owner": "waico",
     "name": "SKAB",
     "url": "https://github.com/waico/SKAB",
     "description": "SKAB - Skoltech Anomaly Benchmark. Time-series data for evaluating Anomaly Detection algorithms.",
-    "stars": 413,
+    "stars": 414,
     "topics": [
       "algorithms-evaluation",
       "anomaly-detection",
@@ -471,47 +574,37 @@
     "name": "optimizationproblems",
     "url": "https://github.com/teorth/optimizationproblems",
     "description": "A collection of optimization problems in mathematics",
-    "stars": 407,
+    "stars": 409,
     "topics": [],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-07T08:59:03Z"
-  },
-  {
-    "owner": "open-goat",
-    "name": "pequalnp-proofs",
-    "url": "https://github.com/open-goat/pequalnp-proofs",
-    "description": "Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull requests.",
-    "stars": 405,
-    "topics": [],
-    "defaultBranch": "main",
-    "pushedAt": "2026-12-06T23:00:37Z"
+    "pushedAt": "2026-12-14T16:21:19Z"
   },
   {
     "owner": "ScrollPrize",
     "name": "villa",
     "url": "https://github.com/ScrollPrize/villa",
     "description": "The Vesuvius Challenge monorepo",
-    "stars": 395,
+    "stars": 396,
     "topics": [],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-07T12:54:14Z"
+    "pushedAt": "2026-12-14T19:24:26Z"
   },
   {
     "owner": "model-checking",
     "name": "verify-rust-std",
     "url": "https://github.com/model-checking/verify-rust-std",
     "description": "Verifying the Rust standard library",
-    "stars": 387,
+    "stars": 392,
     "topics": [],
     "defaultBranch": "main",
-    "pushedAt": "2026-11-26T16:00:11Z"
+    "pushedAt": "2026-12-14T14:17:50Z"
   },
   {
     "owner": "fstandhartinger",
     "name": "jevbench",
     "url": "https://github.com/fstandhartinger/jevbench",
     "description": "JevBench by Benchmark Heaven: benchmark and leaderboard for AI decision models, measuring typed decision accuracy, calibration, latency and cost.",
-    "stars": 365,
+    "stars": 369,
     "topics": [
       "ai-benchmark",
       "benchmark-heaven",
@@ -534,7 +627,7 @@
     "name": "reference-kernels",
     "url": "https://github.com/gpu-mode/reference-kernels",
     "description": "Official Problem Sets / Reference Kernels for the GPU MODE Leaderboard!",
-    "stars": 342,
+    "stars": 345,
     "topics": [
       "cuda",
       "gpu",
@@ -563,42 +656,24 @@
       "reproducibility"
     ],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-07T06:35:56Z"
+    "pushedAt": "2026-12-14T04:18:25Z"
   },
   {
     "owner": "CrocSwap",
     "name": "integer-mult-bounds",
     "url": "https://github.com/CrocSwap/integer-mult-bounds",
     "description": "Conditional integer multiplication: kappa > 2^-15. Community proofs, exact certificates and reproducible audits; assumes the OpenAI #109 framework.",
-    "stars": 324,
+    "stars": 326,
     "topics": [],
     "defaultBranch": "main",
     "pushedAt": "2026-11-29T06:37:06Z"
-  },
-  {
-    "owner": "xcpcio",
-    "name": "xcpcio",
-    "url": "https://github.com/xcpcio/xcpcio",
-    "description": "The ICPC Series Competition Leaderboard Visualization Engine",
-    "stars": 320,
-    "topics": [
-      "board",
-      "icpc",
-      "leaderboard",
-      "rank",
-      "resolver",
-      "standings",
-      "visualization"
-    ],
-    "defaultBranch": "main",
-    "pushedAt": "2026-12-06T07:07:00Z"
   },
   {
     "owner": "medmcqa",
     "name": "medmcqa",
     "url": "https://github.com/medmcqa/medmcqa",
     "description": "A large-scale (194k), Multiple-Choice Question Answering (MCQA) dataset designed to address realworld medical entrance exam questions.",
-    "stars": 309,
+    "stars": 310,
     "topics": [
       "bionlp",
       "dataset",
@@ -637,7 +712,7 @@
     "name": "matbench-discovery",
     "url": "https://github.com/janosh/matbench-discovery",
     "description": "An evaluation framework for machine learning models simulating high-throughput materials discovery.",
-    "stars": 263,
+    "stars": 266,
     "topics": [
       "bayesian-optimization",
       "convex-hull",
@@ -647,14 +722,14 @@
       "materials-discovery"
     ],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-04T13:26:27Z"
+    "pushedAt": "2026-12-14T11:38:12Z"
   },
   {
     "owner": "realchendahuang",
     "name": "temu3code",
     "url": "https://github.com/realchendahuang/temu3code",
     "description": "Temu3 Code (temu3code.com) — Independent 18-language public-record archive, Tmail inbox, original X receipts, and 61-meme arsenal auditing pingdotgg/t3code & @theo.",
-    "stars": 209,
+    "stars": 210,
     "topics": [
       "github-pages",
       "i18n",
@@ -673,7 +748,7 @@
     "name": "lora-speedrun",
     "url": "https://github.com/Saivineeth147/lora-speedrun",
     "description": "Speedrunning LoRA fine-tuning: frozen task, frozen hardware, public wall-clock leaderboard. modded-nanogpt for fine-tuning.",
-    "stars": 153,
+    "stars": 152,
     "topics": [
       "benchmark",
       "fine-tuning",
@@ -692,17 +767,17 @@
     "name": "quantum-advantage-tracker.github.io",
     "url": "https://github.com/quantum-advantage-tracker/quantum-advantage-tracker.github.io",
     "description": "As claims of quantum advantage emerge, this project provides a platform-agnostic framework to collect, validate, and compare experimental results.",
-    "stars": 134,
+    "stars": 137,
     "topics": [],
     "defaultBranch": "main",
-    "pushedAt": "2026-11-03T23:23:28Z"
+    "pushedAt": "2026-12-14T06:31:00Z"
   },
   {
     "owner": "metacognitionai",
     "name": "NavGPT-3",
     "url": "https://github.com/metacognitionai/NavGPT-3",
     "description": "Official implementation of NavGPT-3: Harnessing Context in a Hierarchical Navigation Runtime",
-    "stars": 130,
+    "stars": 132,
     "topics": [],
     "defaultBranch": "main",
     "pushedAt": "2026-10-14T05:05:20Z"
@@ -712,29 +787,29 @@
     "name": "ecdsafail-challenge",
     "url": "https://github.com/Layr-Labs/ecdsafail-challenge",
     "description": "A collaborative effort to build the leanest circuit that breaks ECDSA",
-    "stars": 97,
+    "stars": 98,
     "topics": [],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-07T11:39:37Z"
+    "pushedAt": "2026-12-14T19:13:47Z"
   },
   {
     "owner": "cdcepi",
     "name": "FluSight-forecast-hub",
     "url": "https://github.com/cdcepi/FluSight-forecast-hub",
-    "stars": 74,
+    "stars": 75,
     "topics": [],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-04T18:54:50Z"
+    "pushedAt": "2026-12-14T13:23:41Z"
   },
   {
     "owner": "proximafusion",
     "name": "constellaration",
     "url": "https://github.com/proximafusion/constellaration",
     "description": "Code for analyzing and evaluating stellarator plasma boundaries",
-    "stars": 73,
+    "stars": 74,
     "topics": [],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-07T12:55:29Z"
+    "pushedAt": "2026-12-14T16:45:23Z"
   },
   {
     "owner": "lean-dojo",
@@ -756,20 +831,20 @@
     "name": "squares",
     "url": "https://github.com/jlevy/squares",
     "description": "New results and AI-powered research on the square packing problem",
-    "stars": 56,
+    "stars": 58,
     "topics": [],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-07T13:23:31Z"
+    "pushedAt": "2026-12-14T18:28:23Z"
   },
   {
     "owner": "unitaryfoundation",
     "name": "qldpc-challenge",
     "url": "https://github.com/unitaryfoundation/qldpc-challenge",
     "description": "Public challenge to find optimal qLDPC codes.",
-    "stars": 48,
+    "stars": 51,
     "topics": [],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-07T13:29:49Z"
+    "pushedAt": "2026-12-14T19:20:23Z"
   },
   {
     "owner": "leanprover",
@@ -795,7 +870,7 @@
       "hubverse"
     ],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-03T19:12:10Z"
+    "pushedAt": "2026-12-14T15:37:18Z"
   },
   {
     "owner": "SAIRcompetition",
@@ -811,17 +886,17 @@
     "owner": "harbor-framework",
     "name": "terminal-bench-challenges",
     "url": "https://github.com/harbor-framework/terminal-bench-challenges",
-    "stars": 26,
+    "stars": 27,
     "topics": [],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-04T03:20:07Z"
+    "pushedAt": "2026-12-14T18:05:34Z"
   },
   {
     "owner": "Osgood001",
     "name": "riemann-hypothesis",
     "url": "https://github.com/Osgood001/riemann-hypothesis",
     "description": "Independent Comparator setup for the Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20)",
-    "stars": 24,
+    "stars": 25,
     "topics": [],
     "defaultBranch": "main",
     "pushedAt": "2026-11-23T07:46:03Z"
@@ -836,14 +911,18 @@
     "pushedAt": "2026-08-17T03:33:53Z"
   },
   {
-    "owner": "XueruiSu",
-    "name": "Reproduce-DeepSeek-R1-Survey",
-    "url": "https://github.com/XueruiSu/Reproduce-DeepSeek-R1-Survey",
-    "description": "This repository collects various works that reproduce DeepSeek R1, as well as works related to DeepSeek R1 and the DeepSeek series.",
-    "stars": 20,
-    "topics": [],
+    "owner": "ai-sec-lab",
+    "name": "PatchBench",
+    "url": "https://github.com/ai-sec-lab/PatchBench",
+    "description": "PatchBench: Evaluating AI Agents for Vulnerability Patching https://arxiv.org/pdf/2609.04075",
+    "stars": 17,
+    "topics": [
+      "ai-agents",
+      "benchmark",
+      "vulnerability-patching"
+    ],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-06T04:37:10Z"
+    "pushedAt": "2026-12-12T09:49:51Z"
   },
   {
     "owner": "SAIRcompetition",
@@ -855,20 +934,6 @@
     "pushedAt": "2026-09-17T15:14:22Z"
   },
   {
-    "owner": "ai-sec-lab",
-    "name": "PatchBench",
-    "url": "https://github.com/ai-sec-lab/PatchBench",
-    "description": "PatchBench: Evaluating AI Agents for Vulnerability Patching https://arxiv.org/pdf/2609.04075",
-    "stars": 16,
-    "topics": [
-      "ai-agents",
-      "benchmark",
-      "vulnerability-patching"
-    ],
-    "defaultBranch": "main",
-    "pushedAt": "2026-12-02T08:10:30Z"
-  },
-  {
     "owner": "dronperminov",
     "name": "FastMatrixMultiplication",
     "url": "https://github.com/dronperminov/FastMatrixMultiplication",
@@ -876,7 +941,7 @@
     "stars": 15,
     "topics": [],
     "defaultBranch": "master",
-    "pushedAt": "2026-12-04T10:44:58Z"
+    "pushedAt": "2026-12-14T05:37:28Z"
   },
   {
     "owner": "cybertronai",
@@ -886,7 +951,7 @@
     "stars": 14,
     "topics": [],
     "defaultBranch": "main",
-    "pushedAt": "2026-11-23T23:28:13Z"
+    "pushedAt": "2026-12-14T05:17:24Z"
   },
   {
     "owner": "ndif-team",
@@ -900,24 +965,24 @@
       "nnsight"
     ],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-04T22:22:43Z"
+    "pushedAt": "2026-12-09T17:38:36Z"
   },
   {
     "owner": "Ecro",
     "name": "embedeval",
     "url": "https://github.com/Ecro/embedeval",
     "description": "LLM benchmark for embedded firmware development",
-    "stars": 13,
+    "stars": 14,
     "topics": [],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-07T12:34:30Z"
+    "pushedAt": "2026-12-11T10:06:00Z"
   },
   {
     "owner": "Dicklesworthstone",
     "name": "rust_scriptbots",
     "url": "https://github.com/Dicklesworthstone/rust_scriptbots",
     "description": "Deterministic artificial-life simulator in Rust: agent-based evolution with pluggable brain implementations, GPU-accelerated UI, DuckDB analytics, and LLM-in-the-loop experimentation",
-    "stars": 13,
+    "stars": 14,
     "topics": [
       "artificial-life",
       "evolution",
@@ -926,7 +991,17 @@
       "simulation"
     ],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-07T05:59:03Z"
+    "pushedAt": "2026-12-14T19:15:11Z"
+  },
+  {
+    "owner": "david-courtis",
+    "name": "opine-world",
+    "url": "https://github.com/david-courtis/opine-world",
+    "description": "We maintain an abstracted representation in which provisional explanations can exist in a Bayesian, exploration-centric hypothesis space.  Exploration and program revision share this evolving abstraction, allowing new evidence to revise both the hypothesized mechanics and their implementation in tandem at test time. ",
+    "stars": 11,
+    "topics": [],
+    "defaultBranch": "main",
+    "pushedAt": "2026-10-22T19:29:08Z"
   },
   {
     "owner": "leanprover",
@@ -952,16 +1027,6 @@
     ],
     "defaultBranch": "main",
     "pushedAt": "2026-10-22T15:18:02Z"
-  },
-  {
-    "owner": "david-courtis",
-    "name": "opine-world",
-    "url": "https://github.com/david-courtis/opine-world",
-    "description": "We maintain an abstracted representation in which provisional explanations can exist in a Bayesian, exploration-centric hypothesis space.  Exploration and program revision share this evolving abstraction, allowing new evidence to revise both the hypothesized mechanics and their implementation in tandem at test time. ",
-    "stars": 10,
-    "topics": [],
-    "defaultBranch": "main",
-    "pushedAt": "2026-10-22T19:29:08Z"
   },
   {
     "owner": "alan-turing-institute",
@@ -1005,7 +1070,17 @@
       "respiratory-syncytial-virus"
     ],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-03T19:23:23Z"
+    "pushedAt": "2026-12-14T19:00:48Z"
+  },
+  {
+    "owner": "kings-crown",
+    "name": "s2n-bignum-bench",
+    "url": "https://github.com/kings-crown/s2n-bignum-bench",
+    "description": "The is the official implementation of \"s2n-bignum-bench: A practical benchmark for evaluating low-level code reasoning of LLMs\"",
+    "stars": 6,
+    "topics": [],
+    "defaultBranch": "main",
+    "pushedAt": "2026-11-22T15:44:31Z"
   },
   {
     "owner": "programbench",
@@ -1028,7 +1103,7 @@
       "research-software"
     ],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-07T13:17:29Z"
+    "pushedAt": "2026-12-14T19:17:31Z"
   },
   {
     "owner": "IdentityNulll",
@@ -1046,16 +1121,6 @@
     ],
     "defaultBranch": "main",
     "pushedAt": "2026-05-26T09:27:32Z"
-  },
-  {
-    "owner": "kings-crown",
-    "name": "s2n-bignum-bench",
-    "url": "https://github.com/kings-crown/s2n-bignum-bench",
-    "description": "The is the official implementation of \"s2n-bignum-bench: A practical benchmark for evaluating low-level code reasoning of LLMs\"",
-    "stars": 5,
-    "topics": [],
-    "defaultBranch": "main",
-    "pushedAt": "2026-11-22T15:44:31Z"
   },
   {
     "owner": "agent-axiom",
@@ -1089,7 +1154,7 @@
     "stars": 4,
     "topics": [],
     "defaultBranch": "main",
-    "pushedAt": "2026-01-19T11:41:51Z"
+    "pushedAt": "2026-12-08T00:33:34Z"
   },
   {
     "owner": "tony-montemuro",
@@ -1108,7 +1173,7 @@
     "stars": 4,
     "topics": [],
     "defaultBranch": "master",
-    "pushedAt": "2026-10-12T04:57:42Z"
+    "pushedAt": "2026-12-12T12:44:30Z"
   },
   {
     "owner": "actava-ai",
@@ -1143,14 +1208,24 @@
     "pushedAt": "2026-08-18T13:42:00Z"
   },
   {
-    "owner": "Kaihui-AMD",
-    "name": "modelbot-cli",
-    "url": "https://github.com/Kaihui-AMD/modelbot-cli",
-    "description": "Contestant CLI for the ROCm llama.cpp challenge (rocm-challenge.amddev.ai): register with GitHub, submit patches, follow results and the leaderboard",
-    "stars": 2,
+    "owner": "peva3",
+    "name": "Crowd-v1.5",
+    "url": "https://github.com/peva3/Crowd-v1.5",
+    "description": "Crowd-v1.5: DUST (activation-perturbation) pretraining client + coordinator, separate dust/backprop routes",
+    "stars": 3,
     "topics": [],
     "defaultBranch": "main",
-    "pushedAt": "2026-11-26T09:05:18Z"
+    "pushedAt": "2026-11-17T17:43:14Z"
+  },
+  {
+    "owner": "Eeshan-Vaghjiani",
+    "name": "Spendly",
+    "url": "https://github.com/Eeshan-Vaghjiani/Spendly",
+    "description": "Spendly is a personal finance management app for Kenyan young adults, featuring expense tracking, budgeting, spending forecasts, anomaly detection, and personalized financial recommendations.",
+    "stars": 3,
+    "topics": [],
+    "defaultBranch": "main",
+    "pushedAt": "2026-11-17T13:56:02Z"
   },
   {
     "owner": "keyu-wang-2002",
@@ -1170,7 +1245,7 @@
     "stars": 2,
     "topics": [],
     "defaultBranch": "main",
-    "pushedAt": "2026-11-29T15:18:59Z"
+    "pushedAt": "2026-12-09T01:23:33Z"
   },
   {
     "owner": "RDI-Foundation",
@@ -1210,7 +1285,7 @@
       "yosys"
     ],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-06T16:32:52Z"
+    "pushedAt": "2026-12-13T23:04:54Z"
   },
   {
     "owner": "andrewnakas",
@@ -1233,7 +1308,7 @@
       "weather-forecasting"
     ],
     "defaultBranch": "main",
-    "pushedAt": "2026-12-07T13:43:43Z"
+    "pushedAt": "2026-12-14T19:29:03Z"
   },
   {
     "owner": "open-challenges",
@@ -1252,18 +1327,5 @@
     ],
     "defaultBranch": "main",
     "pushedAt": "2026-11-30T06:31:05Z"
-  },
-  {
-    "owner": "targed",
-    "name": "shape-packing",
-    "url": "https://github.com/targed/shape-packing",
-    "description": "A distributed 2D geometric packing solver, verification pipeline, and benchmark tracker.",
-    "stars": 0,
-    "topics": [
-      "open-challenge-list"
-    ],
-    "defaultBranch": "main",
-    "pushedAt": "2026-12-13T07:56:28Z",
-    "priority": true
   }
 ]

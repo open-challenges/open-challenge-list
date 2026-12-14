@@ -1,9 +1,9 @@
 {
   "0xshug0/audio.cpp": {
-    "pushedAt": "2026-12-07T05:43:09Z",
+    "pushedAt": "2026-12-14T19:02:13Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "none",
-    "checkedAt": "2026-12-07T13:44:34.614Z"
+    "checkedAt": "2026-12-14T19:32:58.974Z"
   },
   "1105216375-alt/resimind": {
     "pushedAt": "2026-10-15T15:00:55Z",
@@ -72,17 +72,16 @@
     "checkedAt": "2026-11-26T05:17:05.147Z"
   },
   "ai-sec-lab/patchbench": {
-    "pushedAt": "2026-12-02T08:10:30Z",
+    "pushedAt": "2026-12-12T09:49:51Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-05T16:35:16.264Z",
-    "head": "001c89046c7dfa0044c4533476e7d638455f0210",
+    "checkedAt": "2026-12-14T19:40:46.830Z",
+    "head": "c72e6c588c5cd56f26eba6f947e1446c7a8516a3",
     "sources": [
       "README.md",
       "data/fuzz_targets.csv",
       "data/"
-    ],
-    "live": true
+    ]
   },
   "alan-turing-institute/ravensport-competition": {
     "pushedAt": "2026-11-14T12:38:10Z",
@@ -117,11 +116,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-14T13:53:49Z",
+    "pushedAt": "2026-12-14T19:29:03Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-14T13:56:41.769Z",
-    "head": "55c5cb433e2a2f3aa9eeea668995e0846455f73c",
+    "checkedAt": "2026-12-14T19:45:36.385Z",
+    "head": "06c3c2da65cc4f15e7044014462e1007fc70b307",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -137,8 +136,7 @@
       "docs/SOURCES.md",
       "docs/SUBMITTING.md",
       "data/"
-    ],
-    "live": true
+    ]
   },
   "arcelewyn/discord": {
     "pushedAt": "2025-12-02T08:21:37Z",
@@ -153,15 +151,16 @@
     "checkedAt": "2026-11-23T13:08:52.106Z"
   },
   "basicv8vc/modded-supermimic": {
-    "pushedAt": "2026-11-29T15:18:59Z",
+    "pushedAt": "2026-12-09T01:23:33Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-30T14:05:34.733Z",
-    "head": "9e8541eec57bd22cbea72af374ee496fe1db4f6b",
+    "checkedAt": "2026-12-14T19:44:40.950Z",
+    "head": "be1e0c95ae1be7cce08bf3dbb5b94166f356dbad",
     "sources": [
       "README.md",
       "baselines/README.md",
       "records/README.md",
+      "records/v2/004_instanttrack_speedrun/README.md",
       "records/v2/003_instanttrack_v14/README.md",
       "records/v2/002_nablamimic_nablaengine/README.md",
       "records/v2/001_supermimic_official_mjlab/README.md",
@@ -172,11 +171,11 @@
     ]
   },
   "bichengwang/rl-pricing": {
-    "pushedAt": "2026-12-08T04:18:25Z",
+    "pushedAt": "2026-12-14T04:18:25Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-09T01:00:10.206Z",
-    "head": "8c6e78e1191ea317a68bb6c46bef09d569d52583",
+    "checkedAt": "2026-12-14T19:38:06.356Z",
+    "head": "0e8a9eea87ce89925befc4dc7a8ca63edf861e72",
     "sources": [
       "README.md",
       ".plan/README.md",
@@ -206,15 +205,14 @@
       ".plan/v2.md",
       ".plan/paper-v2.md",
       "leaderboard/"
-    ],
-    "live": true
+    ]
   },
   "cdcepi/flusight-forecast-hub": {
-    "pushedAt": "2026-12-10T15:51:04Z",
+    "pushedAt": "2026-12-14T13:23:41Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-10T18:57:46.998Z",
-    "head": "2eb3924b079a4e4ea2a8efa920c26cce5933a634",
+    "checkedAt": "2026-12-14T19:38:58.703Z",
+    "head": "6b60e9795e8a1a2d923ddfd05deb3b6c8c1fdb66",
     "sources": [
       "README.md",
       "auxiliary-data/README.md",
@@ -223,15 +221,14 @@
       "model-output/README.md",
       "target-data/README.md",
       "model-output/../target-data/README.md"
-    ],
-    "live": true
+    ]
   },
   "cdcgov/covid19-forecast-hub": {
-    "pushedAt": "2026-12-03T19:12:10Z",
+    "pushedAt": "2026-12-14T15:37:18Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-07T13:51:38.323Z",
-    "head": "dce0ddc215fa5165886d0ec66bafd59a694a6b2c",
+    "checkedAt": "2026-12-14T19:40:25.215Z",
+    "head": "b92121f8973e9246cc4d115d016f0ad43a6bd22a",
     "sources": [
       "README.md",
       "hub-config/README.md",
@@ -246,11 +243,11 @@
     ]
   },
   "cdcgov/rsv-forecast-hub": {
-    "pushedAt": "2026-12-03T19:23:23Z",
+    "pushedAt": "2026-12-14T19:00:48Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-07T13:52:38.432Z",
-    "head": "6c262b218240b8fb9a2d985e3aec3622d422afe4",
+    "checkedAt": "2026-12-14T19:43:19.880Z",
+    "head": "f90a7c9b7c7ae6febdc92399d2500f049df51a97",
     "sources": [
       "README.md",
       "hub-config/README.md",
@@ -273,16 +270,16 @@
     "checkedAt": "2026-11-26T05:21:16.449Z"
   },
   "cjmellor/level-up": {
-    "pushedAt": "2026-12-03T13:39:32Z",
+    "pushedAt": "2026-12-14T16:12:02Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "none",
-    "checkedAt": "2026-12-07T13:46:26.142Z"
+    "checkedAt": "2026-12-14T19:34:58.850Z"
   },
   "cloud-cv/evalai": {
-    "pushedAt": "2026-12-07T08:33:08Z",
+    "pushedAt": "2026-12-14T19:27:45Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "none",
-    "checkedAt": "2026-12-07T13:45:55.867Z"
+    "checkedAt": "2026-12-14T19:33:49.404Z"
   },
   "cporter202/scraping-apis-for-devs": {
     "pushedAt": "2026-10-20T04:13:01Z",
@@ -321,11 +318,11 @@
     "live": true
   },
   "cybertronai/sutro-problems": {
-    "pushedAt": "2026-12-13T04:24:47Z",
+    "pushedAt": "2026-12-14T05:17:24Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-13T08:01:02.965Z",
-    "head": "c20dbcb7a7bb92850f6934361c5f30a85ebf0a64",
+    "checkedAt": "2026-12-14T19:42:16.225Z",
+    "head": "166268348f366cdeaa23b0c71f4a1004f6ada3b9",
     "sources": [
       "README.md",
       "bill-dally-simplified-tutorial-gemini/README.md",
@@ -355,8 +352,7 @@
       "matmul/doc/metaskills/weighted_lifetime_hillclimb_writeup.md",
       "matmul/submissions/macro_b_staging_66633.md",
       "matmul/submissions/cheap_capture_66524.md"
-    ],
-    "live": true
+    ]
   },
   "darkxex/swanstationps5": {
     "pushedAt": "2026-11-20T18:46:56Z",
@@ -377,10 +373,10 @@
     "checkedAt": "2026-11-26T05:34:48.294Z"
   },
   "dicklesworthstone/rust_scriptbots": {
-    "pushedAt": "2026-12-07T05:59:03Z",
+    "pushedAt": "2026-12-14T19:15:11Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "none",
-    "checkedAt": "2026-12-07T13:52:07.445Z"
+    "checkedAt": "2026-12-14T19:42:45.485Z"
   },
   "dronperminov/fastmatrixmultiplication": {
     "pushedAt": "2026-12-04T10:44:58Z",
@@ -399,11 +395,11 @@
     "liveFailedAt": "2026-12-08T14:14:44.893Z"
   },
   "ecro/embedeval": {
-    "pushedAt": "2026-12-11T08:23:06Z",
+    "pushedAt": "2026-12-11T10:06:00Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-11T09:44:30.477Z",
-    "head": "d639c490161d525a24da0a11ae29b9a55bcddacc",
+    "checkedAt": "2026-12-14T19:42:35.033Z",
+    "head": "d375efe69b76f7bbd928ec2e06314e6fb60a1c95",
     "sources": [
       "README.md",
       "space/README.md",
@@ -428,8 +424,7 @@
       "docs/CONTRIBUTING.md",
       "docs/HILOOP-HANDOFF.md",
       "results/"
-    ],
-    "live": true
+    ]
   },
   "eeshan-vaghjiani/spendly": {
     "pushedAt": "2026-11-17T13:56:02Z",
@@ -494,11 +489,11 @@
     "checkedAt": "2026-10-13T23:17:25.948Z"
   },
   "ibm/assetopsbench": {
-    "pushedAt": "2026-12-07T11:31:16Z",
+    "pushedAt": "2026-12-14T13:28:30Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-07T13:45:08.568Z",
-    "head": "7f1c092f533c23bab6dc60cfefc2681ae70534cd",
+    "checkedAt": "2026-12-14T19:33:31.987Z",
+    "head": "513d31a507eebe0c6f5fc8c37679fd47734899b1",
     "sources": [
       "README.md",
       "METRICS.md",
@@ -599,11 +594,11 @@
     ]
   },
   "layr-labs/ecdsafail-challenge": {
-    "pushedAt": "2026-12-07T11:39:37Z",
+    "pushedAt": "2026-12-14T19:13:47Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-07T13:49:50.387Z",
-    "head": "84383526a76aff840772311ea398224a5eeac414",
+    "checkedAt": "2026-12-14T19:38:31.925Z",
+    "head": "50481ef5c5c5cbb1e4356048e136f853a9ed09d5",
     "sources": [
       "README.md",
       "results.tsv"
@@ -652,6 +647,12 @@
     "verdict": "none",
     "checkedAt": "2026-11-16T11:46:49.960Z"
   },
+  "lmdk321321/gpt-rankings": {
+    "pushedAt": "2026-12-14T03:40:55Z",
+    "fingerprint": "a0f0ccb7f37eb7e2",
+    "verdict": "none",
+    "checkedAt": "2026-12-14T19:34:48.886Z"
+  },
   "ludwigstumpp/llm-leaderboard": {
     "pushedAt": "2024-08-23T20:09:41Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
@@ -661,6 +662,12 @@
     "sources": [
       "README.md"
     ]
+  },
+  "luohongk/embodied-ai-daily": {
+    "pushedAt": "2026-12-14T07:16:48Z",
+    "fingerprint": "a0f0ccb7f37eb7e2",
+    "verdict": "none",
+    "checkedAt": "2026-12-14T19:35:30.862Z"
   },
   "macrocosm-os/apex-competition-humanoid-parkour": {
     "pushedAt": "2026-08-18T13:42:00Z",
@@ -713,6 +720,18 @@
     "verdict": "none",
     "checkedAt": "2026-11-25T06:18:36.331Z"
   },
+  "missuo/tokens": {
+    "pushedAt": "2026-12-14T12:19:08Z",
+    "fingerprint": "a0f0ccb7f37eb7e2",
+    "verdict": "competition",
+    "checkedAt": "2026-12-14T19:35:43.597Z",
+    "head": "6c4a191966479ff89ab31620d9ec3845ec941f6e",
+    "sources": [
+      "README.md",
+      "docs/qoder.md",
+      "docs/cloud-sessions.md"
+    ]
+  },
   "mlgroupjlu/llm-eval-survey": {
     "pushedAt": "2026-09-13T02:09:22Z",
     "fingerprint": "81e7e9bf9471aa91",
@@ -720,10 +739,10 @@
     "checkedAt": "2026-10-13T23:04:09.588Z"
   },
   "model-checking/verify-rust-std": {
-    "pushedAt": "2026-11-26T16:00:11Z",
+    "pushedAt": "2026-12-14T14:17:50Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T17:54:13.372Z",
+    "checkedAt": "2026-12-14T19:37:26.062Z",
     "head": "f94155ef2983580c9c012740b75793df2922d2e5",
     "sources": [
       "README.md",
@@ -735,11 +754,11 @@
     ]
   },
   "molly554/whiteboard-ai-tutor": {
-    "pushedAt": "2026-11-30T03:58:39Z",
+    "pushedAt": "2026-12-14T08:19:28Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-30T13:57:50.421Z",
-    "head": "cfc65a86cce9add1a16d58d0a1a6a5e3ff0f190e",
+    "checkedAt": "2026-12-14T19:35:19.936Z",
+    "head": "6a13622c65425073e86faf1f149e09ab3864b5c7",
     "sources": [
       "README.md",
       "results/leaderboard.json",
@@ -910,13 +929,16 @@
     ]
   },
   "proximafusion/constellaration": {
-    "pushedAt": "2026-12-07T12:55:29Z",
+    "pushedAt": "2026-12-14T16:45:23Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-07T13:50:29.869Z",
-    "head": "c9c0a687adc3e02cc4d769095452c3904add70da",
+    "checkedAt": "2026-12-14T19:39:10.053Z",
+    "head": "501dc75ba4d69bf50d26cb7a3c14fd7fa8662e26",
     "sources": [
-      "README.md"
+      "README.md",
+      "leaderboard/space.evaluator.md",
+      "leaderboard/space.leaderboard.md",
+      "leaderboard/"
     ]
   },
   "qlabs-eng/noise": {
@@ -1127,10 +1149,10 @@
     ]
   },
   "scrollprize/villa": {
-    "pushedAt": "2026-12-07T12:54:14Z",
+    "pushedAt": "2026-12-14T19:24:26Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "none",
-    "checkedAt": "2026-12-07T13:48:20.990Z"
+    "checkedAt": "2026-12-14T19:36:58.437Z"
   },
   "seblague/chess-challenge": {
     "pushedAt": "2024-05-23T05:47:00Z",
@@ -1215,14 +1237,15 @@
     "checkedAt": "2026-11-25T06:16:20.358Z"
   },
   "targed/shape-packing": {
-    "pushedAt": "2026-12-13T20:35:52Z",
+    "pushedAt": "2026-12-14T18:27:11Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-13T23:45:27.581Z",
-    "head": "5ef19d765009426b17c1c63b4971e1c3c6670b98",
+    "checkedAt": "2026-12-14T19:32:35.821Z",
+    "head": "57e45989b2a3882eb3319d024c456181c967d6db",
     "sources": [
       "PROBLEM.md",
       "submissions/TEMPLATE/SUBMISSION.md",
+      "submissions/xgbtxy_15_7_in_4/SUBMISSION.md",
       "README.md",
       "docs/README.md",
       "notes/README.md",
@@ -1239,8 +1262,7 @@
       "docs/06_project_history.md",
       "submissions/",
       "data/"
-    ],
-    "live": true
+    ]
   },
   "tatsu-lab/alpaca_eval": {
     "pushedAt": "2025-08-09T07:23:36Z",
@@ -1272,11 +1294,11 @@
     "live": true
   },
   "the-ai-alliance/geo-bench-2-leaderboard": {
-    "pushedAt": "2026-01-19T11:41:51Z",
+    "pushedAt": "2026-12-08T00:33:34Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T05:35:44.082Z",
-    "head": "1659ccf54c89678ac940b26ace873f53b24ca00f",
+    "checkedAt": "2026-12-14T19:43:32.882Z",
+    "head": "4455b464dcce2b887bb7caec6c2c2d36df0cdae1",
     "sources": [
       "README.md"
     ]
@@ -1314,11 +1336,11 @@
     "checkedAt": "2026-10-13T23:10:28.396Z"
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-14T13:53:16Z",
+    "pushedAt": "2026-12-14T19:20:23Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-14T13:57:06.099Z",
-    "head": "0121b1236c89e8fa24dcb1d6d09853a2bd9a0fd9",
+    "checkedAt": "2026-12-14T19:39:57.712Z",
+    "head": "13dc0893ea821f34e74928d4c0596bb410034097",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
@@ -1331,8 +1353,7 @@
       "research/AUTORESEARCH.md",
       "beat-the-surface-code.md",
       "notes/TEMPLATE.md"
-    ],
-    "live": true
+    ]
   },
   "vchitect/vbench": {
     "pushedAt": "2026-08-21T15:28:08Z",
@@ -1356,6 +1377,35 @@
       "README.md",
       "data/README.md",
       "notebooks/README.md"
+    ]
+  },
+  "wendystar0628/ai-all-round-bench": {
+    "pushedAt": "2026-12-12T18:48:36Z",
+    "fingerprint": "a0f0ccb7f37eb7e2",
+    "verdict": "competition",
+    "checkedAt": "2026-12-14T19:35:56.565Z",
+    "head": "b8cc8992d56be24970c0c6211eefebf72ca52fa8",
+    "sources": [
+      "README.md",
+      "archives/README.md",
+      "website/README.md",
+      "topics/十项全能/题面/数学推理/形式化证明题.md",
+      "topics/十项全能/题面/数学推理/数学竞赛原创试题.md",
+      "topics/十项全能/题面/性能优化/性能工程/光线追踪渲染加速.md",
+      "topics/十项全能/题面/性能优化/性能工程/数字电路仿真器加速.md",
+      "topics/十项全能/题面/算法对抗/攻城略地.md",
+      "topics/十项全能/题面/空间推理/鲁班锁拆解.md",
+      "topics/十项全能/题面/几何建模/机械结构重建.md",
+      "topics/十项全能/题面/复杂交互应用/AE风味动效设计编辑器.md",
+      "topics/十项全能/题面/游戏设计与开发/动态路由塔防.md",
+      "topics/十项全能/题面/物理模拟/果冻冲击与造浪水槽.md",
+      "topics/十项全能/题面/视觉设计与渲染/太阳雨渔港3D渲染.md",
+      "topics/十项全能/题面/视觉设计与渲染/星际战舰编队.md",
+      "topics/十项全能/题面/系统架构与实现/操作系统嵌套.md",
+      "topics/十项全能/README.md",
+      "topics/审美全能/题面/MV设计/ヒバナ-Reloaded-MV.md",
+      "topics/审美全能/题面/卡通渲染/秋庭观星画室.md",
+      "topics/审美全能/题面/白模渲染/玻璃温室与花艺工作室.md"
     ]
   },
   "wonguo199-stack/one-does-not-simply-speedrun": {
@@ -1383,11 +1433,11 @@
     "checkedAt": "2026-11-26T05:21:19.874Z"
   },
   "zhaoyiyidan/modded-nanogpt-npu": {
-    "pushedAt": "2026-10-12T04:57:42Z",
+    "pushedAt": "2026-12-12T12:44:30Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T05:36:42.041Z",
-    "head": "2a69b9fa658ebb6fac63470c0693d3b14bf94058",
+    "checkedAt": "2026-12-14T19:44:21.379Z",
+    "head": "c0b19218f6cea1b179a82985f3a91f608e4d69a0",
     "sources": [
       "README.md"
     ]
