@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-13T23:34:39Z",
+    "pushedAt": "2026-12-14T13:53:49Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-13T23:44:35.079Z",
-    "head": "4805dc9757225a2b7f92b98e2406c2cdc0b39c5e",
+    "checkedAt": "2026-12-14T13:56:41.769Z",
+    "head": "55c5cb433e2a2f3aa9eeea668995e0846455f73c",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -465,7 +465,8 @@
       "CONTRIBUTING.md",
       "FormalConjecturesTest/../CONTRIBUTING.md"
     ],
-    "live": true
+    "live": true,
+    "liveFailedAt": "2026-12-14T13:55:18.555Z"
   },
   "google-research/weatherbench2": {
     "pushedAt": "2026-11-17T11:47:03Z",
@@ -519,11 +520,11 @@
     "checkedAt": "2026-11-26T05:37:31.090Z"
   },
   "janosh/matbench-discovery": {
-    "pushedAt": "2026-12-04T13:26:27Z",
+    "pushedAt": "2026-12-14T11:38:12Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-04T17:26:36.575Z",
-    "head": "2ec7b713e9b3a9ecb65def69860864f6929e54ff",
+    "checkedAt": "2026-12-14T13:57:21.036Z",
+    "head": "e9db78457169a5274140fbb59d47416624a2d79b",
     "sources": [
       "readme.md"
     ],
@@ -1313,11 +1314,11 @@
     "checkedAt": "2026-10-13T23:10:28.396Z"
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-13T01:30:08Z",
+    "pushedAt": "2026-12-14T13:53:16Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-13T08:01:27.786Z",
-    "head": "1bb55bfb58f953770019f626afde8ff22e33054a",
+    "checkedAt": "2026-12-14T13:57:06.099Z",
+    "head": "0121b1236c89e8fa24dcb1d6d09853a2bd9a0fd9",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
