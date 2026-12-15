@@ -116,11 +116,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-14T19:29:03Z",
+    "pushedAt": "2026-12-15T11:22:30Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-14T19:45:36.385Z",
-    "head": "06c3c2da65cc4f15e7044014462e1007fc70b307",
+    "checkedAt": "2026-12-15T11:24:47.049Z",
+    "head": "9d17ef9c7a9a327a4c6e4ce91a5d22319693e91b",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -136,7 +136,8 @@
       "docs/SOURCES.md",
       "docs/SUBMITTING.md",
       "data/"
-    ]
+    ],
+    "live": true
   },
   "arcelewyn/discord": {
     "pushedAt": "2025-12-02T08:21:37Z",
@@ -379,11 +380,11 @@
     "checkedAt": "2026-12-14T19:42:45.485Z"
   },
   "dronperminov/fastmatrixmultiplication": {
-    "pushedAt": "2026-12-04T10:44:58Z",
+    "pushedAt": "2026-12-15T09:37:30Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-06T03:57:18.759Z",
-    "head": "b9778e84aaeb0e145ad3c873a47235975b3bc52a",
+    "checkedAt": "2026-12-15T11:25:16.162Z",
+    "head": "b764e5cabd3f215af00368b3f06a16319b82cae9",
     "sources": [
       "README.md",
       "CHANGELOG.md",
@@ -391,8 +392,7 @@
       "docs/ranks.md",
       "docs/additions.md"
     ],
-    "live": true,
-    "liveFailedAt": "2026-12-08T14:14:44.893Z"
+    "live": true
   },
   "ecro/embedeval": {
     "pushedAt": "2026-12-11T10:06:00Z",
@@ -526,11 +526,11 @@
     "live": true
   },
   "jlevy/squares": {
-    "pushedAt": "2026-12-13T22:22:23Z",
+    "pushedAt": "2026-12-15T11:23:32Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-13T23:45:13.142Z",
-    "head": "30d54c2f91d4452d144f503821e79a949d58f183",
+    "checkedAt": "2026-12-15T11:24:26.090Z",
+    "head": "b3170e9098e6be3476b63a858ed59abcd59b553f",
     "sources": [
       "README.md",
       "packing/frontier/n-011.md",
@@ -721,16 +721,17 @@
     "checkedAt": "2026-11-25T06:18:36.331Z"
   },
   "missuo/tokens": {
-    "pushedAt": "2026-12-14T12:19:08Z",
+    "pushedAt": "2026-12-15T10:51:22Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-14T19:35:43.597Z",
-    "head": "6c4a191966479ff89ab31620d9ec3845ec941f6e",
+    "checkedAt": "2026-12-15T11:24:56.592Z",
+    "head": "9146b60dc0384d49796142f1b3d2673ba49569ca",
     "sources": [
       "README.md",
       "docs/qoder.md",
       "docs/cloud-sessions.md"
-    ]
+    ],
+    "live": true
   },
   "mlgroupjlu/llm-eval-survey": {
     "pushedAt": "2026-09-13T02:09:22Z",
