@@ -16,6 +16,12 @@
         "url": "https://bigospeedrun.com/llms.txt"
       }
     ],
+    "celery-web-leaf-lab-1ab39d210bfdf75b": [
+      {
+        "label": "llms.txt",
+        "url": "https://raw.githubusercontent.com/celery-web/leaf-lab/HEAD/llms.txt"
+      }
+    ],
     "chi-bench": [
       {
         "label": "CLAUDE.md",

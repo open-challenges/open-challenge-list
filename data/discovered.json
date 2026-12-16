@@ -1327,5 +1327,29 @@
     ],
     "defaultBranch": "main",
     "pushedAt": "2026-11-30T06:31:05Z"
+  },
+  {
+    "owner": "celery-web",
+    "name": "leaf-lab",
+    "url": "https://github.com/celery-web/leaf-lab",
+    "description": "Celery Leaf Lab · Can you collect all 8 pieces in 14 packs? Play a free pixel card puzzle with your AI agent in a browser or chat. Compare picks and replay the same hands. No wallet or login. 免费集卡挑战，和你的 Agent 比比谁先集齐 8 个部位。",
+    "stars": 0,
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "bnb-chain",
+      "browser-game",
+      "card-game",
+      "card-puzzle",
+      "html5-game",
+      "offline-game",
+      "open-challenge-list",
+      "pixel-art",
+      "puzzle-game",
+      "webmcp"
+    ],
+    "defaultBranch": "main",
+    "pushedAt": "2026-12-16T22:41:29Z",
+    "priority": true
   }
 ]

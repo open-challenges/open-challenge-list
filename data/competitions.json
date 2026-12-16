@@ -1,5 +1,5 @@
 {
-  "crawledAt": "2026-12-16T16:20:23.144Z",
+  "crawledAt": "2026-12-16T23:17:51.562Z",
   "competitions": [
     {
       "id": "open-challenges-keller-zero-a5e3b6508081e209",
@@ -366,7 +366,7 @@
         "recordsLast30d": 6,
         "recordsLast90d": 6
       },
-      "lastUpdated": "2026-12-16T16:17:49.605Z"
+      "lastUpdated": "2026-12-16T23:14:28.984Z"
     },
     {
       "id": "open-challenges-shortest-riemann-hypothesis-proof-fad76d46f55ca517",
@@ -610,7 +610,7 @@
         "recordsLast30d": 4,
         "recordsLast90d": 4
       },
-      "lastUpdated": "2026-12-16T16:17:49.606Z"
+      "lastUpdated": "2026-12-16T23:14:28.984Z"
     },
     {
       "id": "open-challenges-fastest-lean-compiler-0273cfe4ff66c741",
@@ -756,7 +756,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 1
       },
-      "lastUpdated": "2026-12-16T16:17:49.606Z"
+      "lastUpdated": "2026-12-16T23:14:28.984Z"
     },
     {
       "id": "kellerjordan-modded-nanogpt-b334f62b98ac328d",
@@ -2578,7 +2578,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.613Z"
+      "lastUpdated": "2026-12-16T23:14:28.987Z"
     },
     {
       "id": "assetopsbench",
@@ -2678,7 +2678,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.613Z"
+      "lastUpdated": "2026-12-16T23:14:28.987Z"
     },
     {
       "id": "alpaca-eval",
@@ -3078,7 +3078,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.613Z"
+      "lastUpdated": "2026-12-16T23:14:28.988Z"
     },
     {
       "id": "cogdl",
@@ -5170,7 +5170,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.614Z"
+      "lastUpdated": "2026-12-16T23:14:28.989Z"
     },
     {
       "id": "mle-bench",
@@ -6848,7 +6848,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.615Z"
+      "lastUpdated": "2026-12-16T23:14:28.994Z"
     },
     {
       "id": "sunblaze-ucb-cybergym-7da380811009b536",
@@ -6942,7 +6942,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.615Z"
+      "lastUpdated": "2026-12-16T23:14:28.994Z"
     },
     {
       "id": "clawprobench",
@@ -7084,7 +7084,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.615Z"
+      "lastUpdated": "2026-12-16T23:14:28.994Z"
     },
     {
       "id": "squad-explorer",
@@ -7167,7 +7167,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.615Z"
+      "lastUpdated": "2026-12-16T23:14:28.994Z"
     },
     {
       "id": "polymarket-paper-trader",
@@ -7274,7 +7274,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.615Z"
+      "lastUpdated": "2026-12-16T23:14:28.994Z"
     },
     {
       "id": "qlabs-eng-noise-986ea7c101c066c6",
@@ -7862,7 +7862,7 @@
         "recordsLast30d": 4,
         "recordsLast90d": 19
       },
-      "lastUpdated": "2026-12-16T16:17:49.616Z"
+      "lastUpdated": "2026-12-16T23:14:28.995Z"
     },
     {
       "id": "wendystar0628-ai-all-round-bench-8970c07e2a3ba667",
@@ -7978,7 +7978,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.616Z"
+      "lastUpdated": "2026-12-16T23:14:28.995Z"
     },
     {
       "id": "skab",
@@ -8225,7 +8225,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.616Z"
+      "lastUpdated": "2026-12-16T23:14:28.995Z"
     },
     {
       "id": "teorth-optimizationproblems-c73e6b86a3a6d494",
@@ -12098,7 +12098,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.618Z"
+      "lastUpdated": "2026-12-16T23:14:28.998Z"
     },
     {
       "id": "model-checking-verify-rust-std-fc1c70a47712029e",
@@ -12742,7 +12742,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.619Z"
+      "lastUpdated": "2026-12-16T23:14:28.998Z"
     },
     {
       "id": "fstandhartinger-jevbench-2acd10345790c8d1",
@@ -14139,7 +14139,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.619Z"
+      "lastUpdated": "2026-12-16T23:14:28.999Z"
     },
     {
       "id": "bichengwang-rl-pricing-767e169a4d55ab74",
@@ -15867,7 +15867,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 39
       },
-      "lastUpdated": "2026-12-16T16:17:49.620Z"
+      "lastUpdated": "2026-12-16T23:14:29.000Z"
     },
     {
       "id": "crocswap-integer-mult-bounds-33a6ab842bf8f8e0",
@@ -17336,7 +17336,7 @@
         "recordsLast30d": 46,
         "recordsLast90d": 63
       },
-      "lastUpdated": "2026-12-16T16:17:49.621Z"
+      "lastUpdated": "2026-12-16T23:14:29.001Z"
     },
     {
       "id": "medmcqa-medmcqa-15f02dd926c2f116",
@@ -17427,7 +17427,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.621Z"
+      "lastUpdated": "2026-12-16T23:14:29.001Z"
     },
     {
       "id": "llm-leaderboard",
@@ -19455,7 +19455,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.621Z"
+      "lastUpdated": "2026-12-16T23:14:29.001Z"
     },
     {
       "id": "janosh-matbench-discovery-c92970f85167ceb2",
@@ -19600,7 +19600,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.621Z"
+      "lastUpdated": "2026-12-16T23:14:29.001Z"
     },
     {
       "id": "saivineeth147-lora-speedrun-a7a730c9d43bbbbc",
@@ -19922,7 +19922,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.622Z"
+      "lastUpdated": "2026-12-16T23:14:29.002Z"
     },
     {
       "id": "metacognitionai-navgpt-3-5b9a0bda12fb75be",
@@ -20159,7 +20159,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.622Z"
+      "lastUpdated": "2026-12-16T23:14:29.002Z"
     },
     {
       "id": "layr-labs-ecdsafail-challenge-f28541809c8aa2a4",
@@ -20305,7 +20305,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.622Z"
+      "lastUpdated": "2026-12-16T23:14:29.002Z"
     },
     {
       "id": "cdcepi-flusight-forecast-hub-a5cf2bf0ddd4b3ea",
@@ -20436,7 +20436,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.622Z"
+      "lastUpdated": "2026-12-16T23:14:29.002Z"
     },
     {
       "id": "cdcgov-covid19-forecast-hub-19ca6a18d0b65744",
@@ -20541,7 +20541,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.622Z"
+      "lastUpdated": "2026-12-16T23:14:29.002Z"
     },
     {
       "id": "equational-theories-lean-stage2",
@@ -20643,7 +20643,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.622Z"
+      "lastUpdated": "2026-12-16T23:14:29.002Z"
     },
     {
       "id": "ai-sec-lab-patchbench-c7930aa755d0d303",
@@ -20730,7 +20730,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.622Z"
+      "lastUpdated": "2026-12-16T23:14:29.002Z"
     },
     {
       "id": "saircompetition-lean-kernel-challenge-d09e1d4be0a1fb34",
@@ -20906,7 +20906,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.622Z"
+      "lastUpdated": "2026-12-16T23:14:29.002Z"
     },
     {
       "id": "sutro-problems",
@@ -24084,7 +24084,7 @@
         "recordsLast30d": 18,
         "recordsLast90d": 75
       },
-      "lastUpdated": "2026-12-16T16:17:49.624Z"
+      "lastUpdated": "2026-12-16T23:14:29.005Z"
     },
     {
       "id": "ecro-embedeval-e8fdc6b54762f789",
@@ -24385,7 +24385,7 @@
         "recordsLast30d": 4,
         "recordsLast90d": 4
       },
-      "lastUpdated": "2026-12-16T16:17:49.625Z"
+      "lastUpdated": "2026-12-16T23:14:29.005Z"
     },
     {
       "id": "leansolving-squeezebench-04bec82398b15ff6",
@@ -25108,7 +25108,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.625Z"
+      "lastUpdated": "2026-12-16T23:14:29.005Z"
     },
     {
       "id": "alan-turing-institute-ravensport-competition-78654e7ec6b6e7e4",
@@ -25206,7 +25206,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.625Z"
+      "lastUpdated": "2026-12-16T23:14:29.005Z"
     },
     {
       "id": "cdcgov-rsv-forecast-hub-5eaa3b3e4b32caea",
@@ -25310,7 +25310,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.625Z"
+      "lastUpdated": "2026-12-16T23:14:29.005Z"
     },
     {
       "id": "s2n-bignum-bench",
@@ -25408,7 +25408,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.625Z"
+      "lastUpdated": "2026-12-16T23:14:29.005Z"
     },
     {
       "id": "programbench",
@@ -25960,7 +25960,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 5
       },
-      "lastUpdated": "2026-12-16T16:17:49.626Z"
+      "lastUpdated": "2026-12-16T23:14:29.006Z"
     },
     {
       "id": "agent-anvil-leaderboard",
@@ -26076,7 +26076,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.626Z"
+      "lastUpdated": "2026-12-16T23:14:29.006Z"
     },
     {
       "id": "geo-bench-2-leaderboard",
@@ -26197,7 +26197,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.626Z"
+      "lastUpdated": "2026-12-16T23:14:29.006Z"
     },
     {
       "id": "modded-nanogpt-npu",
@@ -28076,7 +28076,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.627Z"
+      "lastUpdated": "2026-12-16T23:14:29.007Z"
     },
     {
       "id": "chi-bench",
@@ -29462,7 +29462,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 14
       },
-      "lastUpdated": "2026-12-16T16:17:49.628Z"
+      "lastUpdated": "2026-12-16T23:14:29.008Z"
     },
     {
       "id": "apex-humanoid-parkour",
@@ -29554,7 +29554,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.628Z"
+      "lastUpdated": "2026-12-16T23:14:29.008Z"
     },
     {
       "id": "keyu-wang-2002-depthdash-3d9f7411623b2df2",
@@ -29806,7 +29806,7 @@
         "recordsLast30d": 5,
         "recordsLast90d": 5
       },
-      "lastUpdated": "2026-12-16T16:17:49.628Z"
+      "lastUpdated": "2026-12-16T23:14:29.008Z"
     },
     {
       "id": "basicv8vc-modded-supermimic-7f81e99cb9bffec0",
@@ -29953,7 +29953,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.628Z"
+      "lastUpdated": "2026-12-16T23:14:29.009Z"
     },
     {
       "id": "swe-bench-pro-leaderboard",
@@ -30156,7 +30156,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.628Z"
+      "lastUpdated": "2026-12-16T23:14:29.009Z"
     },
     {
       "id": "rtl-ai-silicon-arena-d20cfa656a05f7ad",
@@ -30652,7 +30652,7 @@
         "recordsLast30d": 13,
         "recordsLast90d": 13
       },
-      "lastUpdated": "2026-12-16T16:17:49.629Z"
+      "lastUpdated": "2026-12-16T23:14:29.009Z"
     },
     {
       "id": "open-challenges-rh-golf-6f5da8d7767c2065",
@@ -30894,7 +30894,7 @@
         "recordsLast30d": 4,
         "recordsLast90d": 4
       },
-      "lastUpdated": "2026-12-16T16:17:49.629Z"
+      "lastUpdated": "2026-12-16T23:14:29.009Z"
     },
     {
       "id": "open-discovery-challenge",
@@ -32690,7 +32690,7 @@
         "recordsLast30d": 14,
         "recordsLast90d": 26
       },
-      "lastUpdated": "2026-12-16T16:17:49.630Z"
+      "lastUpdated": "2026-12-16T23:14:29.010Z"
     },
     {
       "id": "starvla-starvla-0f3b6fdaa7e288ea",
@@ -32780,7 +32780,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.630Z"
+      "lastUpdated": "2026-12-16T23:14:29.010Z"
     },
     {
       "id": "google-deepmind-formal-conjectures-26b7f8cc558bf9b7",
@@ -32861,7 +32861,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.630Z"
+      "lastUpdated": "2026-12-16T23:14:29.011Z"
     },
     {
       "id": "open-goat-pequalnp-proofs-529cfdd011232bcc",
@@ -67506,7 +67506,7 @@
         "recordsLast30d": 1665,
         "recordsLast90d": 1665
       },
-      "lastUpdated": "2026-12-16T16:17:49.647Z"
+      "lastUpdated": "2026-12-16T23:14:29.024Z"
     },
     {
       "id": "harbor-framework-terminal-bench-challenges-3adcf27679c7b565",
@@ -67615,7 +67615,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.648Z"
+      "lastUpdated": "2026-12-16T23:14:29.025Z"
     },
     {
       "id": "terminal-bench-leaderboard",
@@ -67692,7 +67692,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.648Z"
+      "lastUpdated": "2026-12-16T23:14:29.025Z"
     },
     {
       "id": "missuo-tokens-01fd67fc3e94c296",
@@ -67773,7 +67773,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.648Z"
+      "lastUpdated": "2026-12-16T23:14:29.025Z"
     },
     {
       "id": "dronperminov-fastmatrixmultiplication-4d5281f8ef73e8de",
@@ -68344,7 +68344,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.648Z"
+      "lastUpdated": "2026-12-16T23:14:29.025Z"
     },
     {
       "id": "molly554-whiteboard-ai-tutor-42f8192edec654f3",
@@ -68859,7 +68859,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:49.689Z"
+      "lastUpdated": "2026-12-16T23:14:29.025Z"
     },
     {
       "id": "targed-shape-packing-9540c1baf8daa134",
@@ -69151,7 +69151,117 @@
         "recordsLast30d": 5,
         "recordsLast90d": 5
       },
-      "lastUpdated": "2026-12-16T16:17:49.689Z"
+      "lastUpdated": "2026-12-16T23:14:29.025Z"
+    },
+    {
+      "id": "proximafusion-constellaration-f56ac3da72a27be6",
+      "name": "ConStellaration",
+      "tagline": "Design stellarator plasma boundaries that minimize a multi-objective score across geometry, buildability and MHD stability.",
+      "description": "ConStellaration is a dataset of QI-like stellarator plasma boundary shapes paired with ideal-MHD equilibria and performance metrics, plus optimization benchmarks. Participants submit a Design (a boundary and optional pressure profile) which is scored by the pinned benchmark version (constellaration==0.2.6) on three problems: geometrical, simple-to-build QI and MHD-stable QI. Submissions are queued and evaluated by a Hugging Face Space runner, and results appear on the public leaderboard. It matters because it turns stellarator optimization into a reproducible, comparable benchmark for the fusion community.",
+      "url": "https://github.com/proximafusion/constellaration",
+      "host": "github",
+      "status": "active",
+      "domain": "ml-research",
+      "tags": [
+        "stellarator",
+        "fusion",
+        "optimization",
+        "plasma-physics",
+        "benchmark",
+        "qi"
+      ],
+      "images": [],
+      "participation": {
+        "howToSubmit": "Submit a Design through the ConStellaration leaderboard Space (https://huggingface.co/spaces/proxima-fusion/constellaration-bench); submissions are queued and scored by the evaluator Space.",
+        "submissionFormat": "A constellaration.problems.Design (a boundary and an optional pressure profile).",
+        "computeDetails": "Scoring runs the VMEC++ forward model; local optimization may benefit from more compute but the benchmark itself is CPU-based.",
+        "deadline": "rolling",
+        "prizes": "recognition only",
+        "verification": "Automated evaluation by the evaluator Space using constellaration==0.2.6; results are written to the results dataset.",
+        "requirements": [
+          "Python 3.10",
+          "constellaration==0.2.6",
+          "libnetcdf-dev"
+        ],
+        "compute": "cpu"
+      },
+      "links": [
+        {
+          "label": "Leaderboard",
+          "url": "https://huggingface.co/spaces/proxima-fusion/constellaration-bench"
+        },
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/proxima-fusion/constellaration"
+        },
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2506.19583"
+        },
+        {
+          "label": "NeurIPS 2025",
+          "url": "https://openreview.net/forum?id=NQSbGKlCpx"
+        },
+        {
+          "label": "Boundary Explorer Notebook",
+          "url": "https://github.com/proximafusion/constellaration/blob/main/notebooks/boundary_explorer.ipynb"
+        }
+      ],
+      "organizer": {
+        "name": "Proxima Fusion",
+        "url": "https://www.proximafusion.com/",
+        "type": "company"
+      },
+      "venue": {
+        "type": "online"
+      },
+      "quickstart": "pip install constellaration==0.2.6\n# or from source:\ngit clone --branch v0.2.6 https://github.com/proximafusion/constellaration.git\ncd constellaration\npip install .",
+      "problems": [
+        {
+          "description": "Optimize the plasma boundary geometry against the geometrical objective.",
+          "id": "geometrical",
+          "name": "Geometrical",
+          "metricName": "score",
+          "metricDirection": "minimize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        },
+        {
+          "description": "Optimize a quasi-isodynamic boundary subject to MHD stability constraints.",
+          "id": "mhd-stable",
+          "name": "MHD-stable QI",
+          "metricName": "score",
+          "metricDirection": "minimize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        },
+        {
+          "description": "Optimize a quasi-isodynamic boundary that is simple to build.",
+          "id": "simple-to-build",
+          "name": "Simple-to-build QI",
+          "metricName": "score",
+          "metricDirection": "minimize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        }
+      ],
+      "agentStats": [],
+      "repo": {
+        "owner": "proximafusion",
+        "name": "constellaration",
+        "branch": "main"
+      },
+      "participants": [],
+      "stats": {
+        "totalRecords": 0,
+        "uniqueParticipants": 0,
+        "recordsLast30d": 0,
+        "recordsLast90d": 0
+      },
+      "lastUpdated": "2026-12-16T23:14:29.067Z"
     },
     {
       "id": "reference-kernels",
@@ -85724,7 +85834,7 @@
             },
             {
               "contributor": "BareLoop | Creatify Lab",
-              "description": "rank 2 on B200 · 63 submissions",
+              "description": "rank 2 on B200 · 82 submissions",
               "date": "2026-12-16",
               "value": 36.875,
               "contributorKind": "person",
@@ -85733,7 +85843,7 @@
             },
             {
               "contributor": "Nebius Applied AI Team",
-              "description": "rank 3 on B200 · 16 submissions",
+              "description": "rank 3 on B200 · 17 submissions",
               "date": "2026-12-14",
               "value": 36.924,
               "contributorKind": "person",
@@ -85917,7 +86027,7 @@
             },
             {
               "contributor": "BareLoop | Creatify Lab",
-              "description": "rank 3 on B200 · 46 submissions",
+              "description": "rank 3 on B200 · 59 submissions",
               "date": "2026-12-14",
               "value": 225.453,
               "contributorKind": "person",
@@ -85944,7 +86054,7 @@
             },
             {
               "contributor": "Nebius Applied AI Team",
-              "description": "rank 6 on B200 · 392 submissions",
+              "description": "rank 6 on B200 · 393 submissions",
               "date": "2026-12-08",
               "value": 226.347,
               "contributorKind": "person",
@@ -85998,7 +86108,7 @@
             },
             {
               "contributor": "zabr_",
-              "description": "rank 12 on B200 · 73 submissions",
+              "description": "rank 12 on B200 · 74 submissions",
               "date": "2026-12-15",
               "value": 234.463,
               "contributorKind": "person",
@@ -86025,7 +86135,7 @@
             },
             {
               "contributor": "ashwanth8585",
-              "description": "rank 15 on B200 · 3 submissions",
+              "description": "rank 15 on B200 · 13 submissions",
               "date": "2026-12-14",
               "value": 239.676,
               "contributorKind": "person",
@@ -86065,7 +86175,7 @@
             },
             {
               "contributor": "Nebius Applied AI Team",
-              "description": "rank 2 on B200 · 4 submissions",
+              "description": "rank 2 on B200 · 6 submissions",
               "date": "2026-12-07",
               "value": 437.751,
               "contributorKind": "person",
@@ -86204,7 +86314,7 @@
             },
             {
               "contributor": "Nebius Applied AI Team",
-              "description": "rank 2 on B200 · 14 submissions",
+              "description": "rank 2 on B200 · 16 submissions",
               "date": "2026-12-08",
               "value": 309.755,
               "contributorKind": "person",
@@ -86240,7 +86350,7 @@
             },
             {
               "contributor": "zabr_",
-              "description": "rank 6 on B200 · 13 submissions",
+              "description": "rank 6 on B200 · 14 submissions",
               "date": "2026-12-12",
               "value": 319.613,
               "contributorKind": "person",
@@ -86324,17 +86434,26 @@
           "isOpen": false,
           "records": [
             {
-              "contributor": "yuyblip",
-              "description": "rank 1 on B200 · 38 submissions",
-              "date": "2026-12-01",
-              "value": 91.633,
+              "contributor": "BareLoop | Creatify Lab",
+              "description": "rank 1 on B200 · 75 submissions",
+              "date": "2026-12-16",
+              "value": 91.254,
               "contributorKind": "person",
               "contributorUrl": "https://www.gpumode.com/leaderboard/780",
               "isCurrentBest": true
             },
             {
+              "contributor": "yuyblip",
+              "description": "rank 2 on B200 · 38 submissions",
+              "date": "2026-12-01",
+              "value": 91.633,
+              "contributorKind": "person",
+              "contributorUrl": "https://www.gpumode.com/leaderboard/780",
+              "isCurrentBest": false
+            },
+            {
               "contributor": "Nebius Applied AI Team",
-              "description": "rank 2 on B200 · 41 submissions",
+              "description": "rank 3 on B200 · 41 submissions",
               "date": "2026-12-08",
               "value": 92.414,
               "contributorKind": "person",
@@ -86343,18 +86462,9 @@
             },
             {
               "contributor": "A",
-              "description": "rank 3 on B200 · 839 submissions",
+              "description": "rank 4 on B200 · 839 submissions",
               "date": "2026-12-08",
               "value": 93.384,
-              "contributorKind": "person",
-              "contributorUrl": "https://www.gpumode.com/leaderboard/780",
-              "isCurrentBest": false
-            },
-            {
-              "contributor": "BareLoop | Creatify Lab",
-              "description": "rank 4 on B200 · 63 submissions",
-              "date": "2026-12-15",
-              "value": 93.439,
               "contributorKind": "person",
               "contributorUrl": "https://www.gpumode.com/leaderboard/780",
               "isCurrentBest": false
@@ -86370,7 +86480,7 @@
             },
             {
               "contributor": "amocualg",
-              "description": "rank 6 on B200 · 267 submissions",
+              "description": "rank 6 on B200 · 287 submissions",
               "date": "2026-12-14",
               "value": 97.507,
               "contributorKind": "person",
@@ -86517,19 +86627,19 @@
           "isOpen": false,
           "records": [
             {
-              "contributor": "BareLoop | Creatify Lab",
-              "description": "rank 1 on B200 · 12 submissions",
-              "date": "2026-12-15",
-              "value": 9.747,
+              "contributor": "Nebius Applied AI Team",
+              "description": "rank 1 on B200 · 4 submissions",
+              "date": "2026-12-16",
+              "value": 9.508,
               "contributorKind": "person",
               "contributorUrl": "https://www.gpumode.com/leaderboard/779",
               "isCurrentBest": true
             },
             {
-              "contributor": "Nebius Applied AI Team",
-              "description": "rank 2 on B200 · 3 submissions",
-              "date": "2026-12-16",
-              "value": 10.206,
+              "contributor": "BareLoop | Creatify Lab",
+              "description": "rank 2 on B200 · 12 submissions",
+              "date": "2026-12-15",
+              "value": 9.747,
               "contributorKind": "person",
               "contributorUrl": "https://www.gpumode.com/leaderboard/779",
               "isCurrentBest": false
@@ -86545,7 +86655,7 @@
             },
             {
               "contributor": "zabr_",
-              "description": "rank 4 on B200 · 62 submissions",
+              "description": "rank 4 on B200 · 63 submissions",
               "date": "2026-12-15",
               "value": 10.235,
               "contributorKind": "person",
@@ -86617,9 +86727,9 @@
             },
             {
               "contributor": "jasonzhl",
-              "description": "rank 12 on B200 · 11 submissions",
+              "description": "rank 12 on B200 · 16 submissions",
               "date": "2026-12-16",
-              "value": 13.74,
+              "value": 12.873,
               "contributorKind": "person",
               "contributorUrl": "https://www.gpumode.com/leaderboard/779",
               "isCurrentBest": false
@@ -86657,7 +86767,7 @@
             },
             {
               "contributor": "Nebius Applied AI Team",
-              "description": "rank 2 on B200 · 6 submissions",
+              "description": "rank 2 on B200 · 7 submissions",
               "date": "2026-12-08",
               "value": 589.06,
               "contributorKind": "person",
@@ -86702,7 +86812,7 @@
             },
             {
               "contributor": "haitian_up",
-              "description": "rank 7 on B200 · 181 submissions",
+              "description": "rank 7 on B200 · 238 submissions",
               "date": "2026-12-11",
               "value": 595.925,
               "contributorKind": "person",
@@ -86711,7 +86821,7 @@
             },
             {
               "contributor": "zabr_",
-              "description": "rank 8 on B200 · 18 submissions",
+              "description": "rank 8 on B200 · 19 submissions",
               "date": "2026-12-12",
               "value": 596.064,
               "contributorKind": "person",
@@ -86832,9 +86942,9 @@
             },
             {
               "contributor": "amocualg",
-              "description": "rank 5 on B200 · 52 submissions",
+              "description": "rank 5 on B200 · 66 submissions",
               "date": "2026-12-16",
-              "value": 4543.84,
+              "value": 4484.605,
               "contributorKind": "person",
               "contributorUrl": "https://www.gpumode.com/leaderboard/777",
               "isCurrentBest": false
@@ -100108,19 +100218,6 @@
           "bestRank": 1
         },
         {
-          "name": "yuyblip",
-          "url": "https://www.gpumode.com/leaderboard/783",
-          "submissions": 4,
-          "problems": [
-            "vectoradd-v3",
-            "matmul-v3",
-            "vectoradd-v2",
-            "matmul-v2"
-          ],
-          "lastActive": "2026-12-02",
-          "bestRank": 1
-        },
-        {
           "name": "zhubenzhu",
           "url": "https://www.gpumode.com/leaderboard/565",
           "submissions": 4,
@@ -101649,6 +101746,18 @@
             "grayscale-v2"
           ],
           "lastActive": "2026-12-01"
+        },
+        {
+          "name": "yuyblip",
+          "url": "https://www.gpumode.com/leaderboard/783",
+          "submissions": 4,
+          "problems": [
+            "vectoradd-v3",
+            "matmul-v3",
+            "vectoradd-v2",
+            "matmul-v2"
+          ],
+          "lastActive": "2026-12-02"
         },
         {
           "name": "amocualg",
@@ -116324,7 +116433,7 @@
         "recordsLast30d": 150,
         "recordsLast90d": 249
       },
-      "lastUpdated": "2026-12-16T16:17:57.414Z"
+      "lastUpdated": "2026-12-16T23:14:36.652Z"
     },
     {
       "id": "quantum-advantage-tracker-quantum-advantage-tracker-github-io-0184f4f5119c07a6",
@@ -116857,7 +116966,7 @@
         "recordsLast30d": 2,
         "recordsLast90d": 3
       },
-      "lastUpdated": "2026-12-16T16:17:57.960Z"
+      "lastUpdated": "2026-12-16T23:14:37.239Z"
     },
     {
       "id": "lean-dojo-leanmillenniumprizeproblems-e4f5a223cc810838",
@@ -117004,7 +117113,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:17:58.383Z"
+      "lastUpdated": "2026-12-16T23:14:37.703Z"
     },
     {
       "id": "osgood001-riemann-hypothesis-27b8a22da0a4924e",
@@ -128082,7 +128191,7 @@
         "recordsLast30d": 523,
         "recordsLast90d": 523
       },
-      "lastUpdated": "2026-12-16T16:17:59.703Z"
+      "lastUpdated": "2026-12-16T23:14:38.696Z"
     },
     {
       "id": "first-proof",
@@ -129293,13 +129402,13 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:18:02.265Z"
+      "lastUpdated": "2026-12-16T23:14:40.733Z"
     },
     {
       "id": "ndif-team-looped-lens-challenge-760f0dba003c4c92",
       "name": "The Looped Lens Challenge",
       "tagline": "Build an nnsight lens that reads what the looped model Inkling 2 Mini computes but never writes; NDIF runs it and a judge model scores it on hidden questions, ranked by pass rate.",
-      "description": "NDIF's challenge for lenses on Inkling 2 Mini, a looped model: of its 24 layers, 6 to 17 run three times, so a token passes through 48 layer visits. A lens reads the model's internal state at up to 10 visits per question and returns up to 10 tokens per readout; a judge model checks which of five options (the intermediate the model works out but never writes, and four distractors) each layer names, and a question passes when the intermediate gets more layer votes than any other option. Lenses run on NDIF, which hosts the model, so entrants need no GPU; phases add harder questions, and the final ranking mixes early and later ones. Phase 2: 69 teams and 534 scored submissions so far; the organizers' reference lens (Starter logit lens (Phase 2)) passes 38.68%. Tracks here are the leaderboard's phases; each lists every team's best submission not under review, over the organizers' reference lens. The leaderboard records no model or agent, so entries carry no attribution.",
+      "description": "NDIF's challenge for lenses on Inkling 2 Mini, a looped model: of its 24 layers, 6 to 17 run three times, so a token passes through 48 layer visits. A lens reads the model's internal state at up to 10 visits per question and returns up to 10 tokens per readout; a judge model checks which of five options (the intermediate the model works out but never writes, and four distractors) each layer names, and a question passes when the intermediate gets more layer votes than any other option. Lenses run on NDIF, which hosts the model, so entrants need no GPU; phases add harder questions, and the final ranking mixes early and later ones. Phase 2: 69 teams and 555 scored submissions so far; the organizers' reference lens (Starter logit lens (Phase 2)) passes 38.68%. Tracks here are the leaderboard's phases; each lists every team's best submission not under review, over the organizers' reference lens. The leaderboard records no model or agent, so entries carry no attribution.",
       "url": "https://github.com/ndif-team/looped-lens-challenge",
       "host": "huggingface",
       "status": "active",
@@ -129374,7 +129483,7 @@
       "quickstart": "git clone https://github.com/ndif-team/looped-lens-challenge && cd looped-lens-challenge\nuv sync && source .venv/bin/activate\nexport NDIF_API_KEY=...                   # from login.ndif.us; register with the challenge's form first\npython submit.py --local                  # score submission/ on the practice questions\npython submit.py --team \"My Team\" --wait  # submit; the team name is needed the first time only",
       "problems": [
         {
-          "description": "The current phase. A lens answers the hidden questions in 5 datasets (Dataset A, Dataset B, Dataset C, Dataset D, Dataset E); a question passes when the judge model finds the intermediate named on more of the lens's layer readouts than any of the four distractors, and a tie fails. Pass rate is the mean of the datasets' shares of questions passed, higher is better. 69 teams, 534 scored submissions.",
+          "description": "The current phase. A lens answers the hidden questions in 5 datasets (Dataset A, Dataset B, Dataset C, Dataset D, Dataset E); a question passes when the judge model finds the intermediate named on more of the lens's layer readouts than any of the four distractors, and a tie fails. Pass rate is the mean of the datasets' shares of questions passed, higher is better. 69 teams, 555 scored submissions.",
           "metricUnit": "%",
           "id": "phase-2",
           "name": "Phase 2",
@@ -129405,7 +129514,7 @@
             },
             {
               "contributor": "umdnn",
-              "description": "rank 3 on the board · Dataset A 96%, Dataset B 92%, Dataset C 35%, Dataset D 95%, Dataset E 2% · best of the team's 17 scored submissions",
+              "description": "rank 3 on the board · Dataset A 96%, Dataset B 92%, Dataset C 35%, Dataset D 95%, Dataset E 2% · best of the team's 18 scored submissions",
               "date": "2026-12-15",
               "value": 64,
               "contributorKind": "team",
@@ -129415,7 +129524,7 @@
             },
             {
               "contributor": "Team Lumi",
-              "description": "rank 4 on the board · Dataset A 98%, Dataset B 88%, Dataset C 43%, Dataset D 88%, Dataset E 0% · best of the team's 19 scored submissions",
+              "description": "rank 4 on the board · Dataset A 98%, Dataset B 88%, Dataset C 43%, Dataset D 88%, Dataset E 0% · best of the team's 20 scored submissions",
               "date": "2026-12-16",
               "value": 63.4,
               "contributorKind": "team",
@@ -129435,7 +129544,7 @@
             },
             {
               "contributor": "Razor R",
-              "description": "rank 6 on the board · Dataset A 81.11%, Dataset B 89%, Dataset C 52%, Dataset D 87%, Dataset E 0% · best of the team's 15 scored submissions",
+              "description": "rank 6 on the board · Dataset A 81.11%, Dataset B 89%, Dataset C 52%, Dataset D 87%, Dataset E 0% · best of the team's 16 scored submissions",
               "date": "2026-12-14",
               "value": 61.82,
               "contributorKind": "team",
@@ -129455,7 +129564,27 @@
             },
             {
               "contributor": "lcb0b",
-              "description": "rank 8 on the board · Dataset A 86%, Dataset B 88%, Dataset C 51%, Dataset D 75%, Dataset E 0% · best of the team's 16 scored submissions",
+              "description": "rank 8 on the board · Dataset A 96%, Dataset B 88%, Dataset C 44%, Dataset D 79%, Dataset E 0% · best of the team's 17 scored submissions",
+              "date": "2026-12-16",
+              "value": 61.4,
+              "contributorKind": "team",
+              "contributorUrl": "https://ndif-looped-lens-challenge.hf.space/",
+              "isBaseline": false,
+              "isCurrentBest": false
+            },
+            {
+              "contributor": "interpretune",
+              "description": "rank 9 on the board · Dataset A 86%, Dataset B 89%, Dataset C 35%, Dataset D 91%, Dataset E 0% · best of the team's 19 scored submissions",
+              "date": "2026-12-16",
+              "value": 60.2,
+              "contributorKind": "team",
+              "contributorUrl": "https://ndif-looped-lens-challenge.hf.space/",
+              "isBaseline": false,
+              "isCurrentBest": false
+            },
+            {
+              "contributor": "janinja82",
+              "description": "rank 10 on the board · Dataset A 86%, Dataset B 88%, Dataset C 38%, Dataset D 88%, Dataset E 0% · best of the team's 6 scored submissions",
               "date": "2026-12-16",
               "value": 60,
               "contributorKind": "team",
@@ -129464,8 +129593,18 @@
               "isCurrentBest": false
             },
             {
+              "contributor": "rohanjsheth",
+              "description": "rank 11 on the board · Dataset A 89.2%, Dataset B 90%, Dataset C 35%, Dataset D 83%, Dataset E 2% · best of the team's 7 scored submissions",
+              "date": "2026-12-16",
+              "value": 59.84,
+              "contributorKind": "team",
+              "contributorUrl": "https://ndif-looped-lens-challenge.hf.space/",
+              "isBaseline": false,
+              "isCurrentBest": false
+            },
+            {
               "contributor": "brotherbears",
-              "description": "rank 9 on the board · Dataset A 83.33%, Dataset B 91%, Dataset C 46%, Dataset D 76%, Dataset E 2% · best of the team's 10 scored submissions",
+              "description": "rank 12 on the board · Dataset A 83.33%, Dataset B 91%, Dataset C 46%, Dataset D 76%, Dataset E 2% · best of the team's 10 scored submissions",
               "date": "2026-12-16",
               "value": 59.67,
               "contributorKind": "team",
@@ -129474,18 +129613,8 @@
               "isCurrentBest": false
             },
             {
-              "contributor": "rohanjsheth",
-              "description": "rank 10 on the board · Dataset A 88%, Dataset B 91%, Dataset C 33%, Dataset D 84%, Dataset E 2% · best of the team's 6 scored submissions",
-              "date": "2026-12-16",
-              "value": 59.6,
-              "contributorKind": "team",
-              "contributorUrl": "https://ndif-looped-lens-challenge.hf.space/",
-              "isBaseline": false,
-              "isCurrentBest": false
-            },
-            {
               "contributor": "Chili",
-              "description": "rank 11 on the board · Dataset A 89.5%, Dataset B 89%, Dataset C 37%, Dataset D 81%, Dataset E 0% · best of the team's 16 scored submissions",
+              "description": "rank 13 on the board · Dataset A 89.5%, Dataset B 89%, Dataset C 37%, Dataset D 81%, Dataset E 0% · best of the team's 16 scored submissions",
               "date": "2026-12-14",
               "value": 59.3,
               "contributorKind": "team",
@@ -129495,7 +129624,7 @@
             },
             {
               "contributor": "Yelarys Yertaiuly",
-              "description": "rank 12 on the board · Dataset A 63.14%, Dataset B 94%, Dataset C 58%, Dataset D 77%, Dataset E 2% · best of the team's 11 scored submissions",
+              "description": "rank 14 on the board · Dataset A 63.14%, Dataset B 94%, Dataset C 58%, Dataset D 77%, Dataset E 2% · best of the team's 11 scored submissions",
               "date": "2026-12-16",
               "value": 58.83,
               "contributorKind": "team",
@@ -129505,7 +129634,7 @@
             },
             {
               "contributor": "waka.mx",
-              "description": "rank 13 on the board · Dataset A 94%, Dataset B 89%, Dataset C 43%, Dataset D 66%, Dataset E 0% · best of the team's 17 scored submissions",
+              "description": "rank 15 on the board · Dataset A 94%, Dataset B 89%, Dataset C 43%, Dataset D 66%, Dataset E 0% · best of the team's 17 scored submissions",
               "date": "2026-12-16",
               "value": 58.4,
               "contributorKind": "team",
@@ -129515,7 +129644,7 @@
             },
             {
               "contributor": "defiance",
-              "description": "rank 14 on the board · Dataset A 88.5%, Dataset B 87%, Dataset C 36%, Dataset D 71%, Dataset E 8% · best of the team's 18 scored submissions",
+              "description": "rank 16 on the board · Dataset A 88.5%, Dataset B 87%, Dataset C 36%, Dataset D 71%, Dataset E 8% · best of the team's 18 scored submissions",
               "date": "2026-12-15",
               "value": 58.1,
               "contributorKind": "team",
@@ -129525,7 +129654,7 @@
             },
             {
               "contributor": "Victor Godet",
-              "description": "rank 15 on the board · Dataset A 87.4%, Dataset B 89%, Dataset C 39%, Dataset D 75%, Dataset E 0% · best of the team's 13 scored submissions",
+              "description": "rank 17 on the board · Dataset A 87.4%, Dataset B 89%, Dataset C 39%, Dataset D 75%, Dataset E 0% · best of the team's 13 scored submissions",
               "date": "2026-12-14",
               "value": 58.08,
               "contributorKind": "team",
@@ -129535,7 +129664,7 @@
             },
             {
               "contributor": "aashray-n",
-              "description": "rank 16 on the board · Dataset A 84.75%, Dataset B 91%, Dataset C 28%, Dataset D 82%, Dataset E 4% · best of the team's 2 scored submissions",
+              "description": "rank 18 on the board · Dataset A 84.75%, Dataset B 91%, Dataset C 28%, Dataset D 82%, Dataset E 4% · best of the team's 2 scored submissions",
               "date": "2026-12-15",
               "value": 57.95,
               "contributorKind": "team",
@@ -129545,7 +129674,7 @@
             },
             {
               "contributor": "Luis M. Montoya",
-              "description": "rank 17 on the board · Dataset A 93.67%, Dataset B 86%, Dataset C 33%, Dataset D 72%, Dataset E 2% · best of the team's 10 scored submissions",
+              "description": "rank 19 on the board · Dataset A 93.67%, Dataset B 86%, Dataset C 33%, Dataset D 72%, Dataset E 2% · best of the team's 10 scored submissions",
               "date": "2026-12-16",
               "value": 57.33,
               "contributorKind": "team",
@@ -129555,7 +129684,7 @@
             },
             {
               "contributor": "Daria Kryvosheieva",
-              "description": "rank 18 on the board · Dataset A 88%, Dataset B 86%, Dataset C 39%, Dataset D 72%, Dataset E 0% · best of the team's 3 scored submissions",
+              "description": "rank 20 on the board · Dataset A 88%, Dataset B 86%, Dataset C 39%, Dataset D 72%, Dataset E 0% · best of the team's 4 scored submissions",
               "date": "2026-12-16",
               "value": 57,
               "contributorKind": "team",
@@ -129565,7 +129694,7 @@
             },
             {
               "contributor": "prismane16",
-              "description": "rank 19 on the board · Dataset A 86%, Dataset B 86%, Dataset C 27%, Dataset D 83%, Dataset E 0% · best of the team's 8 scored submissions",
+              "description": "rank 21 on the board · Dataset A 86%, Dataset B 86%, Dataset C 27%, Dataset D 83%, Dataset E 0% · best of the team's 8 scored submissions",
               "date": "2026-12-16",
               "value": 56.4,
               "contributorKind": "team",
@@ -129574,18 +129703,8 @@
               "isCurrentBest": false
             },
             {
-              "contributor": "interpretune",
-              "description": "rank 20 on the board · Dataset A 86%, Dataset B 91%, Dataset C 34%, Dataset D 70%, Dataset E 0% · best of the team's 17 scored submissions",
-              "date": "2026-12-16",
-              "value": 56.2,
-              "contributorKind": "team",
-              "contributorUrl": "https://ndif-looped-lens-challenge.hf.space/",
-              "isBaseline": false,
-              "isCurrentBest": false
-            },
-            {
               "contributor": "skeleton crew",
-              "description": "rank 21 on the board · Dataset A 89%, Dataset B 83%, Dataset C 30%, Dataset D 77%, Dataset E 0% · best of the team's 9 scored submissions",
+              "description": "rank 22 on the board · Dataset A 89%, Dataset B 83%, Dataset C 30%, Dataset D 77%, Dataset E 0% · best of the team's 9 scored submissions",
               "date": "2026-12-14",
               "value": 55.8,
               "contributorKind": "team",
@@ -129595,7 +129714,7 @@
             },
             {
               "contributor": "David Vodopija",
-              "description": "rank 22 on the board · Dataset A 76.8%, Dataset B 90%, Dataset C 28%, Dataset D 79%, Dataset E 4% · best of the team's 8 scored submissions",
+              "description": "rank 23 on the board · Dataset A 76.8%, Dataset B 90%, Dataset C 28%, Dataset D 79%, Dataset E 4% · best of the team's 9 scored submissions",
               "date": "2026-12-14",
               "value": 55.56,
               "contributorKind": "team",
@@ -129605,7 +129724,7 @@
             },
             {
               "contributor": "faith",
-              "description": "rank 23 on the board · Dataset A 73.8%, Dataset B 86%, Dataset C 30%, Dataset D 85%, Dataset E 2% · best of the team's 6 scored submissions",
+              "description": "rank 24 on the board · Dataset A 73.8%, Dataset B 86%, Dataset C 30%, Dataset D 85%, Dataset E 2% · best of the team's 6 scored submissions",
               "date": "2026-12-14",
               "value": 55.36,
               "contributorKind": "team",
@@ -129614,8 +129733,18 @@
               "isCurrentBest": false
             },
             {
+              "contributor": "ekhadley",
+              "description": "rank 25 on the board · Dataset A 57.33%, Dataset B 82%, Dataset C 43%, Dataset D 91%, Dataset E 2% · best of the team's 5 scored submissions",
+              "date": "2026-12-16",
+              "value": 55.07,
+              "contributorKind": "team",
+              "contributorUrl": "https://ndif-looped-lens-challenge.hf.space/",
+              "isBaseline": false,
+              "isCurrentBest": false
+            },
+            {
               "contributor": "orange_cat",
-              "description": "rank 24 on the board · Dataset A 94%, Dataset B 77%, Dataset C 31%, Dataset D 71%, Dataset E 2% · best of the team's 3 scored submissions",
+              "description": "rank 26 on the board · Dataset A 94%, Dataset B 77%, Dataset C 31%, Dataset D 71%, Dataset E 2% · best of the team's 4 scored submissions",
               "date": "2026-12-16",
               "value": 55,
               "contributorKind": "team",
@@ -129625,7 +129754,7 @@
             },
             {
               "contributor": "loop-cartography",
-              "description": "rank 25 on the board · Dataset A 89.4%, Dataset B 79%, Dataset C 30%, Dataset D 74%, Dataset E 2% · best of the team's 10 scored submissions",
+              "description": "rank 27 on the board · Dataset A 89.4%, Dataset B 79%, Dataset C 30%, Dataset D 74%, Dataset E 2% · best of the team's 10 scored submissions",
               "date": "2026-12-16",
               "value": 54.88,
               "contributorKind": "team",
@@ -129634,18 +129763,8 @@
               "isCurrentBest": false
             },
             {
-              "contributor": "janinja82",
-              "description": "rank 26 on the board · Dataset A 86%, Dataset B 84%, Dataset C 37%, Dataset D 67%, Dataset E 0% · best of the team's 5 scored submissions",
-              "date": "2026-12-15",
-              "value": 54.8,
-              "contributorKind": "team",
-              "contributorUrl": "https://ndif-looped-lens-challenge.hf.space/",
-              "isBaseline": false,
-              "isCurrentBest": false
-            },
-            {
               "contributor": "Andrew L",
-              "description": "rank 27 on the board · Dataset A 81.75%, Dataset B 88%, Dataset C 26%, Dataset D 75%, Dataset E 2% · best of the team's 14 scored submissions",
+              "description": "rank 28 on the board · Dataset A 81.75%, Dataset B 88%, Dataset C 26%, Dataset D 75%, Dataset E 2% · best of the team's 14 scored submissions",
               "date": "2026-12-12",
               "value": 54.55,
               "contributorKind": "team",
@@ -129655,7 +129774,7 @@
             },
             {
               "contributor": "Bleep",
-              "description": "rank 28 on the board · Dataset A 77.2%, Dataset B 76%, Dataset C 36%, Dataset D 81%, Dataset E 2% · best of the team's 6 scored submissions",
+              "description": "rank 29 on the board · Dataset A 77.2%, Dataset B 76%, Dataset C 36%, Dataset D 81%, Dataset E 2% · best of the team's 7 scored submissions",
               "date": "2026-12-16",
               "value": 54.44,
               "contributorKind": "team",
@@ -129664,9 +129783,9 @@
               "isCurrentBest": false
             },
             {
-              "contributor": "ekhadley",
-              "description": "rank 29 on the board · Dataset A 58%, Dataset B 85%, Dataset C 39%, Dataset D 86%, Dataset E 2% · best of the team's 4 scored submissions",
-              "date": "2026-12-15",
+              "contributor": "sapient-sapiens",
+              "description": "rank 30 on the board · Dataset A 55%, Dataset B 89%, Dataset C 44%, Dataset D 76%, Dataset E 6% · best of the team's 6 scored submissions",
+              "date": "2026-12-16",
               "value": 54,
               "contributorKind": "team",
               "contributorUrl": "https://ndif-looped-lens-challenge.hf.space/",
@@ -129675,9 +129794,9 @@
             },
             {
               "contributor": "enjalot",
-              "description": "rank 30 on the board · Dataset A 80%, Dataset B 87%, Dataset C 31%, Dataset D 67%, Dataset E 4% · best of the team's 23 scored submissions",
-              "date": "2026-12-15",
-              "value": 53.8,
+              "description": "rank 31 on the board · Dataset A 81.2%, Dataset B 86%, Dataset C 31%, Dataset D 67%, Dataset E 4% · best of the team's 24 scored submissions",
+              "date": "2026-12-16",
+              "value": 53.84,
               "contributorKind": "team",
               "contributorUrl": "https://ndif-looped-lens-challenge.hf.space/",
               "isBaseline": false,
@@ -129685,7 +129804,7 @@
             },
             {
               "contributor": "syedraza",
-              "description": "rank 31 on the board · Dataset A 88.22%, Dataset B 77%, Dataset C 32%, Dataset D 66%, Dataset E 4% · best of the team's 12 scored submissions",
+              "description": "rank 32 on the board · Dataset A 88.22%, Dataset B 77%, Dataset C 32%, Dataset D 66%, Dataset E 4% · best of the team's 12 scored submissions",
               "date": "2026-12-15",
               "value": 53.44,
               "contributorKind": "team",
@@ -129695,7 +129814,7 @@
             },
             {
               "contributor": "null-space",
-              "description": "rank 32 on the board · Dataset A 66.8%, Dataset B 85%, Dataset C 27%, Dataset D 84%, Dataset E 2% · best of the team's 4 scored submissions",
+              "description": "rank 33 on the board · Dataset A 66.8%, Dataset B 85%, Dataset C 27%, Dataset D 84%, Dataset E 2% · best of the team's 5 scored submissions",
               "date": "2026-12-13",
               "value": 52.96,
               "contributorKind": "team",
@@ -129705,19 +129824,9 @@
             },
             {
               "contributor": "arihantbansal",
-              "description": "rank 33 on the board · Dataset A 81.14%, Dataset B 83%, Dataset C 27%, Dataset D 71%, Dataset E 0% · best of the team's 9 scored submissions",
+              "description": "rank 34 on the board · Dataset A 81.14%, Dataset B 83%, Dataset C 27%, Dataset D 71%, Dataset E 0% · best of the team's 10 scored submissions",
               "date": "2026-12-14",
               "value": 52.43,
-              "contributorKind": "team",
-              "contributorUrl": "https://ndif-looped-lens-challenge.hf.space/",
-              "isBaseline": false,
-              "isCurrentBest": false
-            },
-            {
-              "contributor": "sapient-sapiens",
-              "description": "rank 34 on the board · Dataset A 53.8%, Dataset B 86%, Dataset C 43%, Dataset D 67%, Dataset E 12% · best of the team's 5 scored submissions",
-              "date": "2026-12-16",
-              "value": 52.36,
               "contributorKind": "team",
               "contributorUrl": "https://ndif-looped-lens-challenge.hf.space/",
               "isBaseline": false,
@@ -129745,9 +129854,9 @@
             },
             {
               "contributor": "Pup N Suds",
-              "description": "rank 37 on the board · Dataset A 74.2%, Dataset B 83%, Dataset C 27%, Dataset D 67%, Dataset E 2% · best of the team's 6 scored submissions",
+              "description": "rank 37 on the board · Dataset A 74.6%, Dataset B 82%, Dataset C 27%, Dataset D 68%, Dataset E 2% · best of the team's 7 scored submissions",
               "date": "2026-12-16",
-              "value": 50.64,
+              "value": 50.72,
               "contributorKind": "team",
               "contributorUrl": "https://ndif-looped-lens-challenge.hf.space/",
               "isBaseline": false,
@@ -129815,7 +129924,7 @@
             },
             {
               "contributor": "gzli929",
-              "description": "rank 44 on the board · Dataset A 53%, Dataset B 79%, Dataset C 25%, Dataset D 74%, Dataset E 2% · best of the team's 3 scored submissions",
+              "description": "rank 44 on the board · Dataset A 53%, Dataset B 79%, Dataset C 25%, Dataset D 74%, Dataset E 2% · best of the team's 4 scored submissions",
               "date": "2026-12-16",
               "value": 46.6,
               "contributorKind": "team",
@@ -129914,8 +130023,18 @@
               "isCurrentBest": false
             },
             {
+              "contributor": "carc.ai",
+              "description": "rank 54 on the board · Dataset A 50.67%, Dataset B 78%, Dataset C 22%, Dataset D 71%, Dataset E 2% · best of the team's 9 scored submissions",
+              "date": "2026-12-16",
+              "value": 44.73,
+              "contributorKind": "team",
+              "contributorUrl": "https://ndif-looped-lens-challenge.hf.space/",
+              "isBaseline": false,
+              "isCurrentBest": false
+            },
+            {
               "contributor": "bulletchess",
-              "description": "rank 54 on the board · Dataset A 53.8%, Dataset B 79%, Dataset C 22%, Dataset D 66%, Dataset E 2% · best of the team's 9 scored submissions",
+              "description": "rank 55 on the board · Dataset A 53.8%, Dataset B 79%, Dataset C 22%, Dataset D 66%, Dataset E 2% · best of the team's 10 scored submissions",
               "date": "2026-12-13",
               "value": 44.56,
               "contributorKind": "team",
@@ -129925,19 +130044,9 @@
             },
             {
               "contributor": "Miss Chanandler Bong",
-              "description": "rank 55 on the board · Dataset A 58.2%, Dataset B 77%, Dataset C 30%, Dataset D 49%, Dataset E 2% · best of the team's 3 scored submissions",
+              "description": "rank 56 on the board · Dataset A 58.2%, Dataset B 77%, Dataset C 30%, Dataset D 49%, Dataset E 2% · best of the team's 3 scored submissions",
               "date": "2026-12-14",
               "value": 43.24,
-              "contributorKind": "team",
-              "contributorUrl": "https://ndif-looped-lens-challenge.hf.space/",
-              "isBaseline": false,
-              "isCurrentBest": false
-            },
-            {
-              "contributor": "carc.ai",
-              "description": "rank 56 on the board · Dataset A 46.67%, Dataset B 77%, Dataset C 25%, Dataset D 64%, Dataset E 2% · best of the team's 8 scored submissions",
-              "date": "2026-12-14",
-              "value": 42.93,
               "contributorKind": "team",
               "contributorUrl": "https://ndif-looped-lens-challenge.hf.space/",
               "isBaseline": false,
@@ -132123,7 +132232,17 @@
           "lastActive": "2026-12-16"
         },
         {
-          "name": "brotherbears",
+          "name": "interpretune",
+          "url": "https://ndif-looped-lens-challenge.hf.space/",
+          "submissions": 2,
+          "problems": [
+            "phase-2",
+            "phase-1"
+          ],
+          "lastActive": "2026-12-16"
+        },
+        {
+          "name": "janinja82",
           "url": "https://ndif-looped-lens-challenge.hf.space/",
           "submissions": 2,
           "problems": [
@@ -132134,6 +132253,16 @@
         },
         {
           "name": "rohanjsheth",
+          "url": "https://ndif-looped-lens-challenge.hf.space/",
+          "submissions": 2,
+          "problems": [
+            "phase-2",
+            "phase-1"
+          ],
+          "lastActive": "2026-12-16"
+        },
+        {
+          "name": "brotherbears",
           "url": "https://ndif-looped-lens-challenge.hf.space/",
           "submissions": 2,
           "problems": [
@@ -132233,16 +132362,6 @@
           "lastActive": "2026-12-16"
         },
         {
-          "name": "interpretune",
-          "url": "https://ndif-looped-lens-challenge.hf.space/",
-          "submissions": 2,
-          "problems": [
-            "phase-2",
-            "phase-1"
-          ],
-          "lastActive": "2026-12-16"
-        },
-        {
           "name": "skeleton crew",
           "url": "https://ndif-looped-lens-challenge.hf.space/",
           "submissions": 2,
@@ -132273,6 +132392,16 @@
           "lastActive": "2026-12-14"
         },
         {
+          "name": "ekhadley",
+          "url": "https://ndif-looped-lens-challenge.hf.space/",
+          "submissions": 2,
+          "problems": [
+            "phase-2",
+            "phase-1"
+          ],
+          "lastActive": "2026-12-16"
+        },
+        {
           "name": "orange_cat",
           "url": "https://ndif-looped-lens-challenge.hf.space/",
           "submissions": 2,
@@ -132291,16 +132420,6 @@
             "phase-1"
           ],
           "lastActive": "2026-12-16"
-        },
-        {
-          "name": "janinja82",
-          "url": "https://ndif-looped-lens-challenge.hf.space/",
-          "submissions": 2,
-          "problems": [
-            "phase-2",
-            "phase-1"
-          ],
-          "lastActive": "2026-12-15"
         },
         {
           "name": "Andrew L",
@@ -132323,14 +132442,14 @@
           "lastActive": "2026-12-16"
         },
         {
-          "name": "ekhadley",
+          "name": "sapient-sapiens",
           "url": "https://ndif-looped-lens-challenge.hf.space/",
           "submissions": 2,
           "problems": [
             "phase-2",
             "phase-1"
           ],
-          "lastActive": "2026-12-15"
+          "lastActive": "2026-12-16"
         },
         {
           "name": "enjalot",
@@ -132340,7 +132459,7 @@
             "phase-2",
             "phase-1"
           ],
-          "lastActive": "2026-12-15"
+          "lastActive": "2026-12-16"
         },
         {
           "name": "syedraza",
@@ -132371,16 +132490,6 @@
             "phase-1"
           ],
           "lastActive": "2026-12-14"
-        },
-        {
-          "name": "sapient-sapiens",
-          "url": "https://ndif-looped-lens-challenge.hf.space/",
-          "submissions": 2,
-          "problems": [
-            "phase-2",
-            "phase-1"
-          ],
-          "lastActive": "2026-12-16"
         },
         {
           "name": "vtjeng",
@@ -132553,6 +132662,16 @@
           "lastActive": "2026-12-09"
         },
         {
+          "name": "carc.ai",
+          "url": "https://ndif-looped-lens-challenge.hf.space/",
+          "submissions": 2,
+          "problems": [
+            "phase-2",
+            "phase-1"
+          ],
+          "lastActive": "2026-12-16"
+        },
+        {
           "name": "bulletchess",
           "url": "https://ndif-looped-lens-challenge.hf.space/",
           "submissions": 2,
@@ -132564,16 +132683,6 @@
         },
         {
           "name": "Miss Chanandler Bong",
-          "url": "https://ndif-looped-lens-challenge.hf.space/",
-          "submissions": 2,
-          "problems": [
-            "phase-2",
-            "phase-1"
-          ],
-          "lastActive": "2026-12-14"
-        },
-        {
-          "name": "carc.ai",
           "url": "https://ndif-looped-lens-challenge.hf.space/",
           "submissions": 2,
           "problems": [
@@ -133873,7 +133982,7 @@
         "recordsLast30d": 262,
         "recordsLast90d": 262
       },
-      "lastUpdated": "2026-12-16T16:18:02.767Z"
+      "lastUpdated": "2026-12-16T23:14:41.592Z"
     },
     {
       "id": "lean-eval",
@@ -138106,7 +138215,7 @@
         "recordsLast30d": 13,
         "recordsLast90d": 42
       },
-      "lastUpdated": "2026-12-16T16:18:07.733Z"
+      "lastUpdated": "2026-12-16T23:14:52.378Z"
     },
     {
       "id": "bigospeedrun-verifier-d059f6016f1c0796",
@@ -138383,18 +138492,24 @@
           "isOpen": false,
           "records": [
             {
-              "contributor": "HtBest",
-              "description": "Claimed · O(n^{1.818989654436173611}) · exact score 5910643642189701387655904663837742746551/3249410257927940024502834842568520812309",
-              "date": "2026-12-16",
-              "value": 1.81898965443617,
+              "contributor": "icekylinx",
+              "description": "Claimed · O(n^{1.834}) · exact score 917/500 · 2 stated assumptions · Agent-assisted: Yilin Liu, with GPT-6.3 Astra, which the paper credits with developing and reviewing the proofs. Deposited 2026-12-14. The exponent falls to 1.8340, from the Lean Verified 1.9197829 (xgbtxy, verifier PR 361): the algorithm…",
+              "date": "2026-12-14",
+              "value": 1.834,
               "contributorKind": "person",
-              "contributorUrl": "https://github.com/HtBest",
+              "contributorUrl": "https://github.com/icekylinx",
               "submissionUrls": [
-                "https://github.com/HtBest/3sum-bound/tree/8144b0aeac4dea3aa125d0b77d3ba909468d9392",
-                "https://github.com/bigospeedrun/verifier/issues/384"
+                "https://github.com/icekylinx/math-research/blob/96d8506e49b6f2d78ed1f645b22881a5b89b39fa/preprints/3sum-min-plus-convolution/v1/paper.pdf"
               ],
               "isBaseline": false,
-              "isCurrentBest": true
+              "isCurrentBest": true,
+              "agent": {
+                "model": "GPT-6.3 Astra",
+                "evidence": "bigospeedrun.com credit: \"Agent-assisted: Yilin Liu, with GPT-6.3 Astra, which the paper credits with developing and revi…\"",
+                "family": "openai",
+                "confidence": "medium",
+                "role": "author"
+              }
             },
             {
               "contributor": "pompompur-in",
@@ -138965,7 +139080,7 @@
         },
         {
           "group": "Other bounds",
-          "description": "The quantity is the guaranteed fraction of expected offline optimum, with one sample per element of an arbitrary finite matroid and the same almighty full-seed arrival-order adversary. A higher fraction is better. Computation can take exponential time. OpenAI baseline: E[R]≥ 2^{-310}E[OPT]. A higher value is better. A result is Claimed unless the row names a review repository. 18 claims tracked on the site; this track shows the current leader.",
+          "description": "The quantity is the guaranteed fraction of expected offline optimum, with one sample per element of an arbitrary finite matroid and the same almighty full-seed arrival-order adversary. A higher fraction is better. Computation can take exponential time. OpenAI baseline: E[R]≥ 2^{-310}E[OPT]. A higher value is better. A result is Claimed unless the row names a review repository. 19 claims tracked on the site; this track shows the current leader.",
           "id": "other-matroid-prophet",
           "name": "One-sample matroid prophet inequality",
           "metricName": "C in E[R]≥ CE[OPT]",
@@ -138973,16 +139088,23 @@
           "isOpen": false,
           "records": [
             {
-              "contributor": "Max Petersen",
-              "description": "Lean Verified · E[R]≥ 2·10^{-5}E[OPT] · exact value 1/50000 · Max Petersen's Lean proof at 1/50000, about 19,000 times Alex Lipkinz's Lean Verified 1.0327·10^{-9} (verifier issue 337). It is a new route: the analysis compares the policy with a trimmed benchmark that need not be independent, with a ge…",
-              "date": "2026-12-12",
-              "value": 0.00002,
+              "contributor": "Alex Lipkinz",
+              "description": "Lean Verified · E[R]≥ 2.6235·10^{-5}E[OPT] · exact value 1/38117 · Alex Lipkinz's Lean proof at 1/38117, 31% above Max Petersen's Lean Verified 1/50000 (verifier issue 341). It extends Max Petersen's proof and keeps his candidate benchmark, geometric decay, change of measure and rank transfer. New: the ra…",
+              "date": "2026-12-16",
+              "value": 0.0000262350132486817,
               "contributorKind": "person",
               "submissionUrls": [
-                "https://github.com/bigospeedrun/verifier/issues/341"
+                "https://github.com/bigospeedrun/verifier/issues/388"
               ],
               "isBaseline": false,
-              "isCurrentBest": true
+              "isCurrentBest": true,
+              "agent": {
+                "tool": "Codex",
+                "evidence": "bigospeedrun.com conditions: \"…s smaller, and the trimming loss is charged to the candidate surplus. OpenAI Codex assisted.\"",
+                "family": "openai",
+                "confidence": "high",
+                "role": "author"
+              }
             }
           ],
           "contested": false
@@ -139212,7 +139334,7 @@
         },
         {
           "group": "Other bounds",
-          "description": "The quantity is the saving η in Δ(n)≥ cn^{-2+η}. A higher saving is better. The baseline is η=2/(45435k+16), where k=T^2+1 and T=binom{binom{163}{41}}{3}; the displayed approximation comes from the follow-up. Each claim assumes estimates from the manuscript and states them, with its proof scope. OpenAI baseline: η>3.17·10^{-236}. A higher value is better. A result is Claimed unless the row names a review repository. 21 claims tracked on the site; this track shows the current leader.",
+          "description": "The quantity is the saving η in Δ(n)≥ cn^{-2+η}. A higher saving is better. The baseline is η=2/(45435k+16), where k=T^2+1 and T=binom{binom{163}{41}}{3}; the displayed approximation comes from the follow-up. Each claim assumes estimates from the manuscript and states them, with its proof scope. OpenAI baseline: η>3.17·10^{-236}. A higher value is better. A result is Claimed unless the row names a review repository. 22 claims tracked on the site; this track shows the current leader.",
           "id": "other-heilbronn-triangle",
           "name": "Heilbronn triangle",
           "metricName": "η in Δ(n)≥ cn^{-2+η}",
@@ -139221,23 +139343,23 @@
           "isOpen": false,
           "records": [
             {
-              "contributor": "4latte",
-              "description": "Lean Verified · η≥ 1.85908·10^{-4} · exact value 1/5379 · 4latte's Lean proof of the saving 1/5379, about 1.85908·10^{-4}, above Max Petersen's Lean Verified 1.53397·10^{-4} (verifier issue 366). New: the degree-zero control term goes, so the digit window of David Niedbala Giraudin's construction…",
-              "date": "2026-12-15",
-              "value": 0.000185908161368284,
+              "contributor": "Alex Lipkinz",
+              "description": "Lean Verified · η≥ 1.52963·10^{-3} · exact value 4000000000000/2615000000000001 · Alex Lipkinz's Lean proof of the saving ηapprox1.52963·10^{-3}, about 8.2 times 4latte's Lean Verified 1.85908·10^{-4} (verifier issue 374). It builds on Max Petersen's formalization (verifier issue 323) of David Niedbala Giraudin's constr…",
+              "date": "2026-12-16",
+              "value": 0.00152963671128107,
               "contributorKind": "person",
               "submissionUrls": [
-                "https://github.com/bigospeedrun/verifier/issues/374"
+                "https://github.com/bigospeedrun/verifier/issues/387"
               ],
               "isBaseline": false,
               "isCurrentBest": true,
               "agent": {
-                "evidence": "bigospeedrun.com conditions: \"…s parts of OpenAI's Heilbronn development and a lemma by Ivan Blinov. Claude assisted.\"",
-                "family": "anthropic",
-                "confidence": "medium",
+                "tool": "Codex",
+                "evidence": "bigospeedrun.com conditions: \"…ual labels are treated apart, and the row length falls from 70 to 68. OpenAI Codex assisted.\"",
+                "family": "openai",
+                "confidence": "high",
                 "role": "author"
-              },
-              "contributorUrl": "https://github.com/4latte"
+              }
             }
           ],
           "contested": false
@@ -139450,8 +139572,8 @@
       "agentStats": [
         {
           "family": "openai",
-          "records": 13,
-          "currentBests": 3,
+          "records": 16,
+          "currentBests": 4,
           "models": [
             "GPT-6.3 Astra",
             "GPT-6 Luna",
@@ -139463,19 +139585,19 @@
             "icekylinx",
             "yoits9090",
             "Adam4224",
+            "Alex Lipkinz",
             "Luka Spinoti",
             "Nick Lebedev",
             "Max Petersen",
-            "Alex Lipkinz",
             "amachino",
             "GPT-6 Astra (OpenAI), prompted by Romyar Sharifi",
             "James Chang"
           ],
-          "uncontestedBests": 9
+          "uncontestedBests": 11
         },
         {
           "family": "anthropic",
-          "records": 8,
+          "records": 7,
           "currentBests": 1,
           "models": [
             "Claude Opus 5.5"
@@ -139486,10 +139608,9 @@
             "josephbebel",
             "openai",
             "Vals AI",
-            "Levent Alpöge",
-            "4latte"
+            "Levent Alpöge"
           ],
-          "uncontestedBests": 3
+          "uncontestedBests": 2
         },
         {
           "family": "google",
@@ -139536,13 +139657,14 @@
         {
           "name": "icekylinx",
           "url": "https://github.com/icekylinx",
-          "submissions": 2,
+          "submissions": 3,
           "problems": [
+            "3sum",
             "apsp",
             "apsp-randomized-word-ram"
           ],
           "bestRank": 1,
-          "lastActive": "2026-12-13"
+          "lastActive": "2026-12-14"
         },
         {
           "name": "darkhipo",
@@ -139553,16 +139675,6 @@
           ],
           "bestRank": 1,
           "lastActive": "2026-11-04"
-        },
-        {
-          "name": "HtBest",
-          "url": "https://github.com/HtBest",
-          "submissions": 1,
-          "problems": [
-            "3sum"
-          ],
-          "bestRank": 1,
-          "lastActive": "2026-12-16"
         },
         {
           "name": "yoits9090",
@@ -139624,15 +139736,24 @@
         },
         {
           "name": "Max Petersen",
-          "submissions": 5,
+          "submissions": 4,
           "problems": [
             "other-catalan",
-            "other-matroid-prophet",
             "other-van-der-waerden",
             "other-sidorenko",
             "other-unit-distance-grid"
           ],
           "lastActive": "2026-12-14"
+        },
+        {
+          "name": "Alex Lipkinz",
+          "submissions": 3,
+          "problems": [
+            "other-matroid-prophet",
+            "other-snaky",
+            "other-heilbronn-triangle"
+          ],
+          "lastActive": "2026-12-16"
         },
         {
           "name": "HalitZiyaKARTAL",
@@ -139750,29 +139871,12 @@
           "lastActive": "2026-11-29"
         },
         {
-          "name": "Alex Lipkinz",
-          "submissions": 1,
-          "problems": [
-            "other-snaky"
-          ],
-          "lastActive": "2026-12-10"
-        },
-        {
           "name": "Ryan Shea",
           "submissions": 1,
           "problems": [
             "other-ordered-matrix-removal"
           ],
           "lastActive": "2026-10-12"
-        },
-        {
-          "name": "4latte",
-          "url": "https://github.com/4latte",
-          "submissions": 1,
-          "problems": [
-            "other-heilbronn-triangle"
-          ],
-          "lastActive": "2026-12-15"
         },
         {
           "name": "amachino",
@@ -139826,13 +139930,13 @@
       ],
       "stats": {
         "totalRecords": 52,
-        "uniqueParticipants": 34,
+        "uniqueParticipants": 32,
         "firstSubmission": "2026-09-07",
         "lastSubmission": "2026-12-16",
         "recordsLast30d": 37,
         "recordsLast90d": 51
       },
-      "lastUpdated": "2026-12-16T16:18:08.500Z"
+      "lastUpdated": "2026-12-16T23:14:53.123Z"
     },
     {
       "id": "kaggle-squares-in-squares",
@@ -139904,9 +140008,21 @@
               "contributorKind": "team"
             },
             {
+              "contributor": "Max Gridnev",
+              "date": "2026-12-16",
+              "value": 22.0379851837,
+              "contributorKind": "team"
+            },
+            {
               "contributor": "Sunstone North Lab",
               "date": "2026-12-16",
               "value": 22.0381958921,
+              "contributorKind": "team"
+            },
+            {
+              "contributor": "inversion",
+              "date": "2026-12-16",
+              "value": 22.0396247495,
               "contributorKind": "team"
             },
             {
@@ -139916,27 +140032,15 @@
               "contributorKind": "team"
             },
             {
+              "contributor": "whoami",
+              "date": "2026-12-16",
+              "value": 22.0402982666,
+              "contributorKind": "team"
+            },
+            {
               "contributor": "occhan",
               "date": "2026-12-16",
               "value": 22.0408798236,
-              "contributorKind": "team"
-            },
-            {
-              "contributor": "inversion",
-              "date": "2026-12-15",
-              "value": 22.0409707501,
-              "contributorKind": "team"
-            },
-            {
-              "contributor": "Max Gridnev",
-              "date": "2026-12-14",
-              "value": 22.0410229712,
-              "contributorKind": "team"
-            },
-            {
-              "contributor": "whoami",
-              "date": "2026-12-16",
-              "value": 22.0412984345,
               "contributorKind": "team"
             },
             {
@@ -139955,6 +140059,12 @@
               "contributor": "VitalyR",
               "date": "2026-11-14",
               "value": 22.0479990757,
+              "contributorKind": "team"
+            },
+            {
+              "contributor": "Valentin Nikotin",
+              "date": "2026-12-16",
+              "value": 22.0480348746,
               "contributorKind": "team"
             },
             {
@@ -139991,12 +140101,6 @@
               "contributor": "JeongHun Lee",
               "date": "2026-12-15",
               "value": 22.051984194,
-              "contributorKind": "team"
-            },
-            {
-              "contributor": "Haus399",
-              "date": "2026-12-10",
-              "value": 22.0532077611,
               "contributorKind": "team"
             }
           ],
@@ -140039,7 +140143,23 @@
           "lastActive": "2026-12-16"
         },
         {
+          "name": "Max Gridnev",
+          "submissions": 1,
+          "problems": [
+            "public-leaderboard"
+          ],
+          "lastActive": "2026-12-16"
+        },
+        {
           "name": "Sunstone North Lab",
+          "submissions": 1,
+          "problems": [
+            "public-leaderboard"
+          ],
+          "lastActive": "2026-12-16"
+        },
+        {
+          "name": "inversion",
           "submissions": 1,
           "problems": [
             "public-leaderboard"
@@ -140055,7 +140175,7 @@
           "lastActive": "2026-12-16"
         },
         {
-          "name": "occhan",
+          "name": "whoami",
           "submissions": 1,
           "problems": [
             "public-leaderboard"
@@ -140063,23 +140183,7 @@
           "lastActive": "2026-12-16"
         },
         {
-          "name": "inversion",
-          "submissions": 1,
-          "problems": [
-            "public-leaderboard"
-          ],
-          "lastActive": "2026-12-15"
-        },
-        {
-          "name": "Max Gridnev",
-          "submissions": 1,
-          "problems": [
-            "public-leaderboard"
-          ],
-          "lastActive": "2026-12-14"
-        },
-        {
-          "name": "whoami",
+          "name": "occhan",
           "submissions": 1,
           "problems": [
             "public-leaderboard"
@@ -140109,6 +140213,14 @@
             "public-leaderboard"
           ],
           "lastActive": "2026-11-14"
+        },
+        {
+          "name": "Valentin Nikotin",
+          "submissions": 1,
+          "problems": [
+            "public-leaderboard"
+          ],
+          "lastActive": "2026-12-16"
         },
         {
           "name": "mambo",
@@ -140157,14 +140269,6 @@
             "public-leaderboard"
           ],
           "lastActive": "2026-12-15"
-        },
-        {
-          "name": "Haus399",
-          "submissions": 1,
-          "problems": [
-            "public-leaderboard"
-          ],
-          "lastActive": "2026-12-10"
         }
       ],
       "stats": {
@@ -140175,7 +140279,7 @@
         "recordsLast30d": 19,
         "recordsLast90d": 20
       },
-      "lastUpdated": "2026-12-16T16:18:08.500Z"
+      "lastUpdated": "2026-12-16T23:14:53.124Z"
     },
     {
       "id": "kaggle-google-verifiable-quantum-circuit-compilation",
@@ -140300,6 +140404,12 @@
               "contributorKind": "team"
             },
             {
+              "contributor": "Maher el Ouahabi",
+              "date": "2026-12-16",
+              "value": 34.75557,
+              "contributorKind": "team"
+            },
+            {
               "contributor": "ThemBones",
               "date": "2026-12-16",
               "value": 34.74765,
@@ -140312,9 +140422,9 @@
               "contributorKind": "team"
             },
             {
-              "contributor": "Maher el Ouahabi",
+              "contributor": "insane in the m-brane",
               "date": "2026-12-16",
-              "value": 34.6486,
+              "value": 34.56533,
               "contributorKind": "team"
             },
             {
@@ -140333,12 +140443,6 @@
               "contributor": "codebeforework",
               "date": "2026-12-14",
               "value": 34.53968,
-              "contributorKind": "team"
-            },
-            {
-              "contributor": "Strusia",
-              "date": "2026-12-11",
-              "value": 34.50623,
               "contributorKind": "team"
             }
           ],
@@ -140453,6 +140557,14 @@
           "lastActive": "2026-12-14"
         },
         {
+          "name": "Maher el Ouahabi",
+          "submissions": 1,
+          "problems": [
+            "public-leaderboard"
+          ],
+          "lastActive": "2026-12-16"
+        },
+        {
           "name": "ThemBones",
           "submissions": 1,
           "problems": [
@@ -140469,7 +140581,7 @@
           "lastActive": "2026-12-14"
         },
         {
-          "name": "Maher el Ouahabi",
+          "name": "insane in the m-brane",
           "submissions": 1,
           "problems": [
             "public-leaderboard"
@@ -140499,14 +140611,6 @@
             "public-leaderboard"
           ],
           "lastActive": "2026-12-14"
-        },
-        {
-          "name": "Strusia",
-          "submissions": 1,
-          "problems": [
-            "public-leaderboard"
-          ],
-          "lastActive": "2026-12-11"
         }
       ],
       "stats": {
@@ -140517,7 +140621,7 @@
         "recordsLast30d": 20,
         "recordsLast90d": 20
       },
-      "lastUpdated": "2026-12-16T16:18:08.501Z"
+      "lastUpdated": "2026-12-16T23:14:53.124Z"
     },
     {
       "id": "duckbench",
@@ -140596,13 +140700,13 @@
           "name": "Wobbly Raft",
           "metricName": "rating",
           "metricDirection": "maximize",
-          "baseline": 1356,
+          "baseline": 1355,
           "isOpen": false,
           "records": [
             {
               "contributor": "topprism",
-              "description": "rank 1 · 13–0–2 (W–L–D) in 15 matches · ±90 · trained · 1 h 2 min · M1 Max MacBook Pro (self-reported)",
-              "value": 1916,
+              "description": "rank 1 · 19–0–3 (W–L–D) in 22 matches · ±70 · trained · 1 h 2 min · M1 Max MacBook Pro (self-reported)",
+              "value": 1939,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@topprism",
               "isBaseline": false,
@@ -140610,8 +140714,8 @@
             },
             {
               "contributor": "quacker-yyc",
-              "description": "rank 2 · 180–20–17 (W–L–D) in 217 matches · ±20 · trained by Qwen-3.8-27B-oQ4e-mtp (self-reported)",
-              "value": 1903,
+              "description": "rank 2 · 182–21–19 (W–L–D) in 222 matches · ±20 · trained by Qwen-3.8-27B-oQ4e-mtp (self-reported)",
+              "value": 1901,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@quacker-yyc",
               "isBaseline": false,
@@ -140627,8 +140731,8 @@
             },
             {
               "contributor": "raft-captain",
-              "description": "rank 3 · 222–194–56 (W–L–D) in 472 matches · ±10 · trained by Opus 5.5 (self-reported)",
-              "value": 1747,
+              "description": "rank 3 · 225–197–56 (W–L–D) in 478 matches · ±10 · trained by Opus 5.5 (self-reported)",
+              "value": 1748,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@raft-captain",
               "isBaseline": false,
@@ -140644,7 +140748,7 @@
             },
             {
               "contributor": "scrooge",
-              "description": "rank 4 · 298–247–95 (W–L–D) in 640 matches · ±10 · trained by Opus 5.5 (self-reported)",
+              "description": "rank 4 · 301–250–96 (W–L–D) in 647 matches · ±10 · trained by Opus 5.5 (self-reported)",
               "value": 1624,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@scrooge",
@@ -140661,7 +140765,7 @@
             },
             {
               "contributor": "emil-lio",
-              "description": "rank 5 · 257–218–134 (W–L–D) in 609 matches · ±10 · trained by GPT-6.1 Sol (self-reported)",
+              "description": "rank 5 · 259–221–134 (W–L–D) in 614 matches · ±10 · trained by GPT-6.1 Sol (self-reported)",
               "value": 1547,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@emil-lio",
@@ -140678,8 +140782,8 @@
             },
             {
               "contributor": "emillio",
-              "description": "rank 6 · 394–278–129 (W–L–D) in 801 matches · ±10 · trained by Opus 5.5 (self-reported)",
-              "value": 1512,
+              "description": "rank 6 · 397–281–129 (W–L–D) in 807 matches · ±10 · trained by Opus 5.5 (self-reported)",
+              "value": 1513,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@emillio",
               "isBaseline": false,
@@ -140695,8 +140799,8 @@
             },
             {
               "contributor": "donald",
-              "description": "rank 7 · 73–540–162 (W–L–D) in 775 matches · ±10 · trained by GPT-6.1 Sol (self-reported)",
-              "value": 1386,
+              "description": "rank 7 · 73–546–162 (W–L–D) in 781 matches · ±10 · trained by GPT-6.1 Sol (self-reported)",
+              "value": 1385,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@donald",
               "isBaseline": false,
@@ -140713,7 +140817,7 @@
             {
               "contributor": "Arena bot (hard)",
               "description": "DuckBench's house bot · 0–6–1 (W–L–D) in 7 matches",
-              "value": 1356,
+              "value": 1355,
               "contributorKind": "method",
               "isBaseline": true
             },
@@ -140742,13 +140846,13 @@
           "name": "Sumo",
           "metricName": "rating",
           "metricDirection": "maximize",
-          "baseline": 1438,
+          "baseline": 1439,
           "isOpen": false,
           "records": [
             {
               "contributor": "rosclaw",
-              "description": "rank 1 · 148–33–25 (W–L–D) in 206 matches · ±20 · trained by GPT-6.2 Sol (self-reported)",
-              "value": 1796,
+              "description": "rank 1 · 150–33–29 (W–L–D) in 212 matches · ±20 · trained by GPT-6.2 Sol (self-reported)",
+              "value": 1794,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@rosclaw",
               "isBaseline": false,
@@ -140764,7 +140868,7 @@
             },
             {
               "contributor": "quacker-yyc",
-              "description": "rank 2 · 110–44–25 (W–L–D) in 179 matches · ±20 · trained by qwen4-35B-A3B-oQ4e-mtp · 57 min · M3 MacBook Air (self-reported)",
+              "description": "rank 2 · 113–45–27 (W–L–D) in 185 matches · ±20 · trained by qwen4-35B-A3B-oQ4e-mtp · 57 min · M3 MacBook Air (self-reported)",
               "value": 1773,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@quacker-yyc",
@@ -140781,8 +140885,8 @@
             },
             {
               "contributor": "lenant",
-              "description": "rank 3 · 571–266–79 (W–L–D) in 916 matches · ±10 · trained by GPT-6 Astra · 1 h 2 min · M5 Pro MacBook Pro (self-reported)",
-              "value": 1691,
+              "description": "rank 3 · 573–268–81 (W–L–D) in 922 matches · ±10 · trained by GPT-6 Astra · 1 h 2 min · M5 Pro MacBook Pro (self-reported)",
+              "value": 1692,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@lenant",
               "isBaseline": false,
@@ -140798,8 +140902,8 @@
             },
             {
               "contributor": "shpq",
-              "description": "rank 4 · 368–278–56 (W–L–D) in 702 matches · ±10 · trained by Opus 5.5 (self-reported)",
-              "value": 1643,
+              "description": "rank 4 · 371–280–58 (W–L–D) in 709 matches · ±10 · trained by Opus 5.5 (self-reported)",
+              "value": 1644,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@shpq",
               "isBaseline": false,
@@ -140815,8 +140919,8 @@
             },
             {
               "contributor": "topprism",
-              "description": "rank 5 · 6–5–3 (W–L–D) in 14 matches · ±80 · trained · 1 h 2 min · M1 Max MacBook Pro (self-reported)",
-              "value": 1567,
+              "description": "rank 5 · 10–8–3 (W–L–D) in 21 matches · ±60 · trained · 1 h 2 min · M1 Max MacBook Pro (self-reported)",
+              "value": 1550,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@topprism",
               "isBaseline": false,
@@ -140824,8 +140928,8 @@
             },
             {
               "contributor": "motherducker",
-              "description": "rank 6 · 447–531–117 (W–L–D) in 1095 matches · ±10 · trained by GPT-6.1 Sol · 16 min · M2 Max MacBook Pro (self-reported)",
-              "value": 1522,
+              "description": "rank 6 · 450–534–117 (W–L–D) in 1101 matches · ±10 · trained by GPT-6.1 Sol · 16 min · M2 Max MacBook Pro (self-reported)",
+              "value": 1521,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@motherducker",
               "isBaseline": false,
@@ -140840,25 +140944,8 @@
               }
             },
             {
-              "contributor": "deepsolution-robotics",
-              "description": "rank 7 · 154–178–49 (W–L–D) in 381 matches · ±10 · trained by GPT-6.2 Astra (self-reported)",
-              "value": 1490,
-              "contributorKind": "person",
-              "contributorUrl": "https://duckbench.app/@deepsolution-robotics",
-              "isBaseline": false,
-              "isCurrentBest": false,
-              "agent": {
-                "model": "GPT-6.2 Astra",
-                "tool": "Codex",
-                "evidence": "duckbench.app Sumo ladder: entry agent model \"gpt-6.2-astra\", harness \"codex\" (self-reported by the duckbench CLI)",
-                "family": "openai",
-                "confidence": "high",
-                "role": "author"
-              }
-            },
-            {
               "contributor": "emillio",
-              "description": "rank 8 · 586–426–83 (W–L–D) in 1095 matches · ±10 · trained by Opus 5.5 · 1 h 42 min · Mac (self-reported)",
+              "description": "rank 7 · 587–431–83 (W–L–D) in 1101 matches · ±10 · trained by Opus 5.5 · 1 h 42 min · Mac (self-reported)",
               "value": 1490,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@emillio",
@@ -140874,16 +140961,33 @@
               }
             },
             {
+              "contributor": "deepsolution-robotics",
+              "description": "rank 8 · 159–180–49 (W–L–D) in 388 matches · ±10 · trained by GPT-6.2 Astra (self-reported)",
+              "value": 1489,
+              "contributorKind": "person",
+              "contributorUrl": "https://duckbench.app/@deepsolution-robotics",
+              "isBaseline": false,
+              "isCurrentBest": false,
+              "agent": {
+                "model": "GPT-6.2 Astra",
+                "tool": "Codex",
+                "evidence": "duckbench.app Sumo ladder: entry agent model \"gpt-6.2-astra\", harness \"codex\" (self-reported by the duckbench CLI)",
+                "family": "openai",
+                "confidence": "high",
+                "role": "author"
+              }
+            },
+            {
               "contributor": "Arena bot (hard)",
               "description": "DuckBench's house bot · 2–3–1 (W–L–D) in 6 matches",
-              "value": 1438,
+              "value": 1439,
               "contributorKind": "method",
               "isBaseline": true
             },
             {
               "contributor": "romashio",
-              "description": "rank 9 · 542–535–60 (W–L–D) in 1137 matches · ±10 · trained by Opus 5.5 (self-reported)",
-              "value": 1218,
+              "description": "rank 9 · 547–536–60 (W–L–D) in 1143 matches · ±10 · trained by Opus 5.5 (self-reported)",
+              "value": 1219,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@romashio",
               "isBaseline": false,
@@ -140906,8 +141010,8 @@
             },
             {
               "contributor": "scrooge",
-              "description": "rank 10 · 262–631–100 (W–L–D) in 993 matches · ±10",
-              "value": 1132,
+              "description": "rank 10 · 264–635–100 (W–L–D) in 999 matches · ±10",
+              "value": 1133,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@scrooge",
               "isBaseline": false,
@@ -140924,13 +141028,13 @@
             {
               "contributor": "Arena bot (easy)",
               "description": "DuckBench's house bot · 0–37–0 (W–L–D) in 37 matches",
-              "value": 1038,
+              "value": 1039,
               "contributorKind": "method",
               "isBaseline": true
             },
             {
               "contributor": "superdimka",
-              "description": "rank 11 · 60–962–64 (W–L–D) in 1086 matches · ±10",
+              "description": "rank 11 · 60–969–64 (W–L–D) in 1093 matches · ±10",
               "value": 1033,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@superdimka",
@@ -140961,8 +141065,8 @@
           "records": [
             {
               "contributor": "quacker-yyc",
-              "description": "rank 1 · 195–17–40 (W–L–D) in 252 matches · ±20 · trained by Qwen3.8 27b OQ4e Mtp (self-reported)",
-              "value": 1661,
+              "description": "rank 1 · 200–19–40 (W–L–D) in 259 matches · ±20 · trained by Qwen3.8 27b OQ4e Mtp (self-reported)",
+              "value": 1660,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@quacker-yyc",
               "isBaseline": false,
@@ -140978,7 +141082,7 @@
             },
             {
               "contributor": "emil-lio",
-              "description": "rank 2 · 208–183–122 (W–L–D) in 513 matches · ±10 · trained by GPT-6.2 Sol (self-reported)",
+              "description": "rank 2 · 211–186–123 (W–L–D) in 520 matches · ±10 · trained by GPT-6.2 Sol (self-reported)",
               "value": 1524,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@emil-lio",
@@ -140995,7 +141099,7 @@
             },
             {
               "contributor": "scrooge",
-              "description": "rank 3 · 197–190–127 (W–L–D) in 514 matches · ±10 · trained by Opus 5.5 (self-reported)",
+              "description": "rank 3 · 200–193–128 (W–L–D) in 521 matches · ±10 · trained by Opus 5.5 (self-reported)",
               "value": 1522,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@scrooge",
@@ -141019,8 +141123,8 @@
             },
             {
               "contributor": "topprism",
-              "description": "rank 4 · 40–292–55 (W–L–D) in 387 matches · ±20 · trained moves",
-              "value": 1408,
+              "description": "rank 4 · 42–297–55 (W–L–D) in 394 matches · ±20 · trained moves",
+              "value": 1409,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@topprism",
               "isBaseline": false,
@@ -141056,7 +141160,7 @@
           "records": [
             {
               "contributor": "quacker-yyc",
-              "description": "rank 1 · 234–4–15 (W–L–D) in 253 matches · ±20 · trained by Qwen3.8 27b OQ4e Mtp (self-reported)",
+              "description": "rank 1 · 241–4–15 (W–L–D) in 260 matches · ±20 · trained by Qwen3.8 27b OQ4e Mtp (self-reported)",
               "value": 1663,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@quacker-yyc",
@@ -141073,8 +141177,8 @@
             },
             {
               "contributor": "scrooge",
-              "description": "rank 2 · 305–139–71 (W–L–D) in 515 matches · ±10 · trained by Opus 5.5 (self-reported)",
-              "value": 1501,
+              "description": "rank 2 · 309–142–71 (W–L–D) in 522 matches · ±10 · trained by Opus 5.5 (self-reported)",
+              "value": 1502,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@scrooge",
               "isBaseline": false,
@@ -141090,8 +141194,8 @@
             },
             {
               "contributor": "emil-lio",
-              "description": "rank 3 · 171–273–71 (W–L–D) in 515 matches · ±10 · trained by GPT-6.2 Sol (self-reported)",
-              "value": 1410,
+              "description": "rank 3 · 174–277–71 (W–L–D) in 522 matches · ±10 · trained by GPT-6.2 Sol (self-reported)",
+              "value": 1409,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@emil-lio",
               "isBaseline": false,
@@ -141114,7 +141218,7 @@
             },
             {
               "contributor": "topprism",
-              "description": "rank 4 · 3–375–10 (W–L–D) in 388 matches · ±20 · trained moves",
+              "description": "rank 4 · 3–382–10 (W–L–D) in 395 matches · ±20 · trained moves",
               "value": 1167,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@topprism",
@@ -141151,8 +141255,8 @@
           "records": [
             {
               "contributor": "topprism",
-              "description": "rank 1 · 14–0–0 (W–L–D) in 14 matches · ±190 · trained · 1 h 41 min · M1 Max MacBook Pro (self-reported)",
-              "value": 2470,
+              "description": "rank 1 · 21–0–0 (W–L–D) in 21 matches · ±170 · trained · 1 h 41 min · M1 Max MacBook Pro (self-reported)",
+              "value": 2496,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@topprism",
               "isBaseline": false,
@@ -141160,8 +141264,8 @@
             },
             {
               "contributor": "quacker-yyc",
-              "description": "rank 2 · 277–9–2 (W–L–D) in 288 matches · ±30 · trained by Qwen3.8 27b OQ4e · 12 min · M3 Ultra Mac Studio (self-reported)",
-              "value": 2073,
+              "description": "rank 2 · 282–11–2 (W–L–D) in 295 matches · ±30 · trained by Qwen3.8 27b OQ4e · 12 min · M3 Ultra Mac Studio (self-reported)",
+              "value": 2075,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@quacker-yyc",
               "isBaseline": false,
@@ -141177,7 +141281,7 @@
             },
             {
               "contributor": "emillio",
-              "description": "rank 3 · 369–149–6 (W–L–D) in 524 matches · ±20 · trained by Opus 5.5 · 41 min · M2 MacBook Air (self-reported)",
+              "description": "rank 3 · 371–154–6 (W–L–D) in 531 matches · ±20 · trained by Opus 5.5 · 41 min · M2 MacBook Air (self-reported)",
               "value": 1854,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@emillio",
@@ -141194,7 +141298,7 @@
             },
             {
               "contributor": "scrooge",
-              "description": "rank 4 · 28–455–37 (W–L–D) in 520 matches · ±20 · trained by Opus 5.5 (self-reported)",
+              "description": "rank 4 · 28–462–37 (W–L–D) in 527 matches · ±20 · trained by Opus 5.5 (self-reported)",
               "value": 1396,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@scrooge",
@@ -141241,13 +141345,13 @@
           "name": "Seesaw Race",
           "metricName": "rating",
           "metricDirection": "maximize",
-          "baseline": 1212,
+          "baseline": 1211,
           "isOpen": false,
           "records": [
             {
               "contributor": "quacker-yyc",
-              "description": "rank 1 · 112–32–27 (W–L–D) in 171 matches · ±20 · trained by Qwen3.8 27b OQ4e Mtp (self-reported)",
-              "value": 1506,
+              "description": "rank 1 · 116–32–27 (W–L–D) in 175 matches · ±20 · trained by Qwen3.8 27b OQ4e Mtp (self-reported)",
+              "value": 1510,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@quacker-yyc",
               "isBaseline": false,
@@ -141263,8 +141367,8 @@
             },
             {
               "contributor": "scrooge",
-              "description": "rank 2 · 199–58–47 (W–L–D) in 304 matches · ±20 · trained by Opus 5.5 (self-reported)",
-              "value": 1495,
+              "description": "rank 2 · 202–60–47 (W–L–D) in 309 matches · ±20 · trained by Opus 5.5 (self-reported)",
+              "value": 1494,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@scrooge",
               "isBaseline": false,
@@ -141280,7 +141384,7 @@
             },
             {
               "contributor": "topprism",
-              "description": "rank 3 · 5–244–11 (W–L–D) in 260 matches · ±20 · trained moves",
+              "description": "rank 3 · 5–249–11 (W–L–D) in 265 matches · ±20 · trained moves",
               "value": 1218,
               "contributorKind": "person",
               "contributorUrl": "https://duckbench.app/@topprism",
@@ -141290,7 +141394,7 @@
             {
               "contributor": "Arena bot (hard)",
               "description": "DuckBench's house bot · 1–6–0 (W–L–D) in 7 matches",
-              "value": 1212,
+              "value": 1211,
               "contributorKind": "method",
               "isBaseline": true
             },
@@ -142293,7 +142397,7 @@
         "recordsLast30d": 18,
         "recordsLast90d": 29
       },
-      "lastUpdated": "2026-12-16T16:18:09.646Z"
+      "lastUpdated": "2026-12-16T23:14:54.144Z"
     },
     {
       "id": "ai-tx-challenge",
@@ -142407,7 +142511,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:18:12.708Z"
+      "lastUpdated": "2026-12-16T23:14:57.813Z"
     },
     {
       "id": "alchemistry-2027",
@@ -142504,7 +142608,7 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:18:12.822Z"
+      "lastUpdated": "2026-12-16T23:14:57.925Z"
     },
     {
       "id": "vesuvius-challenge",
@@ -142617,36 +142721,265 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:18:12.951Z"
+      "lastUpdated": "2026-12-16T23:14:58.039Z"
+    },
+    {
+      "id": "unitaryfoundation-qldpc-challenge-64ff83271307dd6f",
+      "name": "QEC Challenge",
+      "tagline": "Submit quantum LDPC codes; the verifier checks n, k, d and locality, and Pareto-frontier boards rank them.",
+      "description": "A public, automatically verified leaderboard for quantum low-density parity-check (qLDPC) codes run by the Unitary Foundation. Contributors submit parity-check matrices (CSS H_X/H_Z, or a general stabilizer symplectic matrix) as one JSON file in codes/ via a PR; CI recomputes n, k, check weight and geometric locality exactly and requires a distance witness, so claimed distances are certified upper bounds (exact only after separate server certification). The board is a computed grid of locality class (local-2d-single, local-2d-bilayer, unrestricted) by check weight (4, 6, 8, any), and within each cell codes are ranked on a Pareto frontier over (n, k, d, w) rather than a single scalar.",
+      "url": "https://github.com/unitaryfoundation/qldpc-challenge",
+      "host": "github",
+      "status": "active",
+      "domain": "other",
+      "tags": [
+        "quantum-error-correction",
+        "qldpc",
+        "stabilizer-codes",
+        "pareto-frontier",
+        "automated-verification",
+        "codes"
+      ],
+      "images": [],
+      "participation": {
+        "howToSubmit": "Run `./qldpc submit mycode.npz --authors @yourhandle` (or write the JSON by hand per schema/code.schema.json), then open a PR adding exactly one codes/<n>-<k>-<d>.json plus its notes/<n>-<k>-<d>.md; CI re-runs the verifier.",
+        "submissionFormat": "One JSON file in codes/ (parity checks hx/hz, or s/a+b for stabilizer codes) plus a markdown research note (<=10 KiB); optional memory circuits under circuits/",
+        "computeDetails": "Verification and the default research kit are pure NumPy on CPU; an optional bit-packed C++ RIS backend (`make fast`) speeds up larger distance screens.",
+        "deadline": "rolling",
+        "prizes": "recognition only",
+        "eligibility": "Open to anyone; PR author must be a listed author of the codes they add (or use --anonymous)",
+        "cost": "free",
+        "verification": "Pinned SHA-256 validator manifest; CI recomputes n, k, CSS commutation, max check weight and geometric locality, checks a distance witness (upper bound), rejects duplicates by RREF fingerprint, enforces submission scope and authorship; exact distance requires separate server certification.",
+        "requirements": [
+          "Python 3.10+",
+          "uv",
+          "NumPy",
+          "Git",
+          "GitHub account (author handle binding)"
+        ],
+        "compute": "cpu"
+      },
+      "links": [
+        {
+          "label": "Live leaderboard",
+          "url": "https://unitaryfoundation.github.io/qldpc-challenge/"
+        },
+        {
+          "label": "Tracks and leaderboards",
+          "url": "https://github.com/unitaryfoundation/qldpc-challenge/blob/main/TRACKS.md"
+        },
+        {
+          "label": "Contributing a code",
+          "url": "https://github.com/unitaryfoundation/qldpc-challenge/blob/main/CONTRIBUTING.md"
+        },
+        {
+          "label": "Agent quick reference",
+          "url": "https://github.com/unitaryfoundation/qldpc-challenge/blob/main/SUBMIT.md"
+        },
+        {
+          "label": "Autoresearch manual",
+          "url": "https://github.com/unitaryfoundation/qldpc-challenge/blob/main/research/AUTORESEARCH.md"
+        },
+        {
+          "label": "Beat the Surface Code campaign",
+          "url": "https://github.com/unitaryfoundation/qldpc-challenge/blob/main/beat-the-surface-code.md"
+        }
+      ],
+      "organizer": {
+        "name": "Unitary Foundation",
+        "url": "https://unitaryfoundation.github.io/qldpc-challenge/",
+        "type": "foundation"
+      },
+      "venue": {
+        "type": "online"
+      },
+      "quickstart": "git clone --filter=blob:none --sparse https://github.com/unitaryfoundation/qldpc-challenge.git\ncd qldpc-challenge\ngit sparse-checkout set codes notes fieldnotes repro certs\n./qldpc targets --stale --compact\n./qldpc submit mycode.npz --authors @yourhandle\nuv run python verify/qldpc_verify.py codes/your-code.json",
+      "problems": [
+        {
+          "description": "Non-CSS stabilizer codes submitted as a binary symplectic matrix; ranked on their own board and never compared with CSS entries.",
+          "id": "general-stabilizer",
+          "name": "General stabilizer codes",
+          "metricName": "Pareto frontier over (n, k, d, w)",
+          "metricDirection": "maximize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        },
+        {
+          "group": "local-2d-bilayer",
+          "description": "Up to two layers, interaction radius <= 7.0, max check weight <= 4.",
+          "id": "local-2d-bilayer-weight-4",
+          "name": "local-2d-bilayer / weight-4",
+          "metricName": "Pareto frontier over (n, k, d, w)",
+          "metricDirection": "maximize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        },
+        {
+          "group": "local-2d-bilayer",
+          "description": "Up to two layers, interaction radius <= 7.0, max check weight <= 6.",
+          "id": "local-2d-bilayer-weight-6",
+          "name": "local-2d-bilayer / weight-6",
+          "metricName": "Pareto frontier over (n, k, d, w)",
+          "metricDirection": "maximize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        },
+        {
+          "group": "local-2d-bilayer",
+          "description": "Up to two layers, interaction radius <= 7.0, max check weight <= 8.",
+          "id": "local-2d-bilayer-weight-8",
+          "name": "local-2d-bilayer / weight-8",
+          "metricName": "Pareto frontier over (n, k, d, w)",
+          "metricDirection": "maximize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        },
+        {
+          "group": "local-2d-bilayer",
+          "description": "Up to two layers, interaction radius <= 7.0, no check-weight cap.",
+          "id": "local-2d-bilayer-any-weight",
+          "name": "local-2d-bilayer / any weight",
+          "metricName": "Pareto frontier over (n, k, d, w)",
+          "metricDirection": "maximize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        },
+        {
+          "group": "local-2d-single",
+          "description": "Single layer, interaction radius <= 4.0, max check weight <= 4.",
+          "id": "local-2d-single-weight-4",
+          "name": "local-2d-single / weight-4",
+          "metricName": "Pareto frontier over (n, k, d, w)",
+          "metricDirection": "maximize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        },
+        {
+          "group": "local-2d-single",
+          "description": "Single layer, interaction radius <= 4.0, max check weight <= 6.",
+          "id": "local-2d-single-weight-6",
+          "name": "local-2d-single / weight-6",
+          "metricName": "Pareto frontier over (n, k, d, w)",
+          "metricDirection": "maximize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        },
+        {
+          "group": "local-2d-single",
+          "description": "Single layer, interaction radius <= 4.0, max check weight <= 8.",
+          "id": "local-2d-single-weight-8",
+          "name": "local-2d-single / weight-8",
+          "metricName": "Pareto frontier over (n, k, d, w)",
+          "metricDirection": "maximize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        },
+        {
+          "group": "local-2d-single",
+          "description": "Single layer, interaction radius <= 4.0, no check-weight cap.",
+          "id": "local-2d-single-any-weight",
+          "name": "local-2d-single / any weight",
+          "metricName": "Pareto frontier over (n, k, d, w)",
+          "metricDirection": "maximize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        },
+        {
+          "group": "unrestricted",
+          "description": "No locality constraint, max check weight <= 4.",
+          "id": "unrestricted-weight-4",
+          "name": "unrestricted / weight-4",
+          "metricName": "Pareto frontier over (n, k, d, w)",
+          "metricDirection": "maximize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        },
+        {
+          "group": "unrestricted",
+          "description": "No locality constraint, max check weight <= 6.",
+          "id": "unrestricted-weight-6",
+          "name": "unrestricted / weight-6",
+          "metricName": "Pareto frontier over (n, k, d, w)",
+          "metricDirection": "maximize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        },
+        {
+          "group": "unrestricted",
+          "description": "No locality constraint, max check weight <= 8.",
+          "id": "unrestricted-weight-8",
+          "name": "unrestricted / weight-8",
+          "metricName": "Pareto frontier over (n, k, d, w)",
+          "metricDirection": "maximize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        },
+        {
+          "group": "unrestricted",
+          "description": "No locality constraint, no check-weight cap; home for w > 8 codes.",
+          "id": "unrestricted-any-weight",
+          "name": "unrestricted / any weight",
+          "metricName": "Pareto frontier over (n, k, d, w)",
+          "metricDirection": "maximize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        }
+      ],
+      "agentStats": [],
+      "repo": {
+        "owner": "unitaryfoundation",
+        "name": "qldpc-challenge",
+        "branch": "main"
+      },
+      "participants": [],
+      "stats": {
+        "totalRecords": 0,
+        "uniqueParticipants": 0,
+        "recordsLast30d": 0,
+        "recordsLast90d": 0
+      },
+      "lastUpdated": "2026-12-16T23:16:16.333Z"
     },
     {
       "id": "andrewnakas-powderbench-052d315c05650aa9",
       "name": "PowderBench",
       "tagline": "Forecast mountain snowfall 24-72h ahead and beat the weather models on a live, contamination-free leaderboard.",
-      "description": "PowderBench is a live, open benchmark for mountain snowfall forecasting. Competitors submit point forecasts of new snow (inches) at 24, 48, and 72 hour horizons for quality-controlled mountain stations across the US, Canada, the Alps, Japan, the Nordics, the Andes, New Zealand, and Australia. Submissions are made via pull request before a per-league cutoff and scored days later against real snow telemetry, measured new snow, or resort reports using Powder Accuracy (100 x (1 - MAE/MAE_climatology)). It is contamination-free by construction because every round asks about weather that has not happened yet, and it is run by the community with automated GitHub Actions scoring.",
+      "description": "PowderBench is a live, open benchmark for mountain snowfall forecasting. Competitors submit point forecasts of new snow (inches) at 24, 48, and 72 hours for quality-controlled mountain stations across the US, Canada, the Alps, the Andes, New Zealand, and Australia. Submissions are made via pull request before a per-league cutoff and scored days later against real observations using Powder Accuracy (100 × (1 − MAE/MAE_climatology)). It is contamination-free by construction because every round asks about weather that has not happened yet.",
       "url": "https://github.com/andrewnakas/powderbench",
       "host": "github",
       "status": "active",
       "domain": "ml-research",
       "tags": [
+        "weather",
+        "forecasting",
         "snowfall",
-        "weather-forecasting",
         "time-series",
         "ensemble",
-        "live-benchmark",
-        "no-accounts"
+        "open-benchmark"
       ],
       "images": [],
       "participation": {
-        "howToSubmit": "Open a PR adding data/submissions/<league>/<round>/<your-team>.csv before the league cutoff; a bot validates and auto-merges it.",
+        "howToSubmit": "Open a PR adding data/submissions/<league>/<round-date>/<your-team>.csv before the league cutoff; a bot validates and auto-merges.",
         "submissionFormat": "CSV with columns station_id,horizon_h,snowfall_in (required); optional p10,p25,p50,p75,p90,prob_6in,swe_in",
-        "computeDetails": "Forecasting is CPU-only; training a LightGBM post-processing model is possible on CPU or a Colab notebook.",
+        "computeDetails": "Forecasting is CPU-only; training a post-processing model can use a Colab GPU but is not required.",
         "deadline": "rolling",
         "rounds": "Daily rounds per league; northern leagues Oct-May, southern leagues May-Oct",
         "prizes": "recognition only",
-        "eligibility": "Open to anyone; no accounts or keys required",
         "cost": "free",
-        "verification": "GitHub Actions CI validates submissions against the frozen round manifest; merge timestamp on main enforces the cutoff; QC-voided station-days excluded for everyone.",
+        "verification": "GitHub Actions CI validates submissions against the frozen round manifest; merge timestamp on main enforces the cutoff; scoring runs automatically after truth resolves.",
         "requirements": [
           "Python 3.10+",
           "GitHub CLI (gh)",
@@ -142672,11 +143005,11 @@
           "url": "https://github.com/andrewnakas/powderbench/blob/main/docs/SUBMITTING.md"
         },
         {
-          "label": "Truth dataset",
+          "label": "Truth dataset (Hugging Face)",
           "url": "https://huggingface.co/datasets/nakas/powderbench-truth"
         },
         {
-          "label": "Snowpack training data",
+          "label": "Snowpack training data (Hugging Face)",
           "url": "https://huggingface.co/datasets/nakas/powderbench-snowpack"
         }
       ],
@@ -142691,104 +143024,7 @@
       "quickstart": "git clone https://github.com/andrewnakas/powderbench.git && cd powderbench\npython3 -m venv .venv && .venv/bin/pip install -e .\n.venv/bin/python examples/starter_ensemble.py --league stations --out my.csv\n.venv/bin/powderbench submit my.csv --team my-team --league stations",
       "problems": [
         {
-          "group": "alps",
-          "description": "Forecast measured 24h new snow or snow-depth rise at 713 Alpine sites (89 featured) across Switzerland, Austria, France, Germany, and Italy.",
-          "metricUnit": "score",
-          "id": "alps",
-          "name": "Alps · New snow (SLF, MeteoSwiss, GeoSphere, Météo-France, DWD, Tirol, Italian Alps)",
-          "metricName": "Powder Accuracy",
-          "metricDirection": "maximize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        },
-        {
-          "group": "era5",
-          "description": "Forecast new snow at 23 ERA5 reanalysis grid points at southern-hemisphere resort coordinates.",
-          "metricUnit": "score",
-          "id": "era5",
-          "name": "ERA5 · Andes / NZ / AU",
-          "metricName": "Powder Accuracy",
-          "metricDirection": "maximize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        },
-        {
-          "group": "japan",
-          "description": "Forecast JMA AMeDAS daily snowfall totals (sum of hourly depth rises) at 265 stations (24 featured).",
-          "metricUnit": "score",
-          "id": "japan",
-          "name": "Japan · Snow-depth sensors (JMA AMeDAS)",
-          "metricName": "Powder Accuracy",
-          "metricDirection": "maximize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        },
-        {
-          "group": "nohrsc",
-          "description": "Forecast same-day new snow reports from the NOHRSC network across US snow country.",
-          "metricUnit": "score",
-          "id": "nohrsc",
-          "name": "Observers · Same-day reports (NOHRSC, US snow country)",
-          "metricName": "Powder Accuracy",
-          "metricDirection": "maximize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        },
-        {
-          "group": "nordic",
-          "description": "Forecast morning-to-morning snow-depth change at 211 SMHI/FMI/MET Norway stations (19 featured).",
-          "metricUnit": "score",
-          "id": "nordic",
-          "name": "Nordic · Morning snow depth (SMHI, FMI, MET Norway)",
-          "metricName": "Powder Accuracy",
-          "metricDirection": "maximize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        },
-        {
-          "group": "observers",
-          "description": "Forecast measured new snow at ~1,630 COOP/CoCoRaHS mountain and ski-area observers plus Canadian ECCC stations (~90 featured).",
-          "metricUnit": "score",
-          "id": "observers",
-          "name": "Observers · Measured new snow (N. America)",
-          "metricName": "Powder Accuracy",
-          "metricDirection": "maximize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        },
-        {
-          "group": "resorts",
-          "description": "Forecast new snow at 13 southern-hemisphere resorts' own published snow reports.",
-          "metricUnit": "score",
-          "id": "resorts",
-          "name": "Resorts · Southern Hemisphere",
-          "metricName": "Powder Accuracy",
-          "metricDirection": "maximize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        },
-        {
-          "group": "resorts-na",
-          "description": "Forecast new snow at 19 North American resorts' own morning snow reports.",
-          "metricUnit": "score",
-          "id": "resorts-na",
-          "name": "Resorts · North America",
-          "metricName": "Powder Accuracy",
-          "metricDirection": "maximize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        },
-        {
-          "group": "stations",
-          "description": "Forecast new snow at ~1,000 SNOTEL/CDEC/SNOLITE/BC snow-telemetry stations (45 featured) at 24/48/72h horizons.",
+          "description": "Forecast new snow at ~1,000 SNOTEL/CDEC/SNOLITE/BC snow-telemetry stations (45 featured) 24-72h ahead; scored by Powder Accuracy against snow-depth deltas.",
           "metricUnit": "score",
           "id": "stations",
           "name": "Stations · Snow telemetry (N. America)",
@@ -142799,11 +143035,98 @@
           "contested": false
         },
         {
-          "group": "world",
-          "description": "Forecast morning snow reports from DWD, Météo-France, ČHMÚ, and WMO stations worldwide.",
+          "description": "Forecast measured new snow at ~1,630 US COOP/CoCoRaHS and Canadian ECCC mountain observers (~90 featured) 24-72h ahead.",
+          "metricUnit": "score",
+          "id": "observers",
+          "name": "Observers · Measured new snow (N. America)",
+          "metricName": "Powder Accuracy",
+          "metricDirection": "maximize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        },
+        {
+          "description": "Forecast same-day new snow reports from the NOHRSC network across US snow country 24-72h ahead.",
+          "metricUnit": "score",
+          "id": "nohrsc",
+          "name": "Observers · Same-day reports (NOHRSC, US snow country)",
+          "metricName": "Powder Accuracy",
+          "metricDirection": "maximize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        },
+        {
+          "description": "Forecast new snow at 19 North American resorts' own morning snow reports 24-72h ahead.",
+          "metricUnit": "score",
+          "id": "resorts-na",
+          "name": "Resorts · North America",
+          "metricName": "Powder Accuracy",
+          "metricDirection": "maximize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        },
+        {
+          "description": "Forecast measured 24h new snow or snow-depth rise at 713 Alpine sites (89 featured) 24-72h ahead.",
+          "metricUnit": "score",
+          "id": "alps",
+          "name": "Alps · New snow (SLF, MeteoSwiss, GeoSphere, Météo-France, DWD, Tirol, Italian Alps)",
+          "metricName": "Powder Accuracy",
+          "metricDirection": "maximize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        },
+        {
+          "description": "Forecast JMA AMeDAS daily snowfall totals (sum of hourly depth rises) at 265 stations (24 featured) 24-72h ahead.",
+          "metricUnit": "score",
+          "id": "japan",
+          "name": "Japan · Snow-depth sensors (JMA AMeDAS)",
+          "metricName": "Powder Accuracy",
+          "metricDirection": "maximize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        },
+        {
+          "description": "Forecast morning-to-morning snow-depth change at 211 Nordic stations (19 featured) 24-72h ahead.",
+          "metricUnit": "score",
+          "id": "nordic",
+          "name": "Nordic · Morning snow depth (SMHI, FMI, MET Norway)",
+          "metricName": "Powder Accuracy",
+          "metricDirection": "maximize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        },
+        {
+          "description": "Forecast morning snow at DWD, Météo-France, ČHMÚ, and WMO stations worldwide 24-72h ahead.",
           "metricUnit": "score",
           "id": "world",
           "name": "World · Morning snow (DWD, Météo-France, ČHMÚ, WMO stations)",
+          "metricName": "Powder Accuracy",
+          "metricDirection": "maximize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        },
+        {
+          "description": "Forecast snowfall at 23 ERA5 reanalysis grid points at southern-hemisphere resort coordinates 24-72h ahead.",
+          "metricUnit": "score",
+          "id": "era5",
+          "name": "ERA5 · Andes / NZ / AU",
+          "metricName": "Powder Accuracy",
+          "metricDirection": "maximize",
+          "isOpen": true,
+          "records": [],
+          "contested": false
+        },
+        {
+          "description": "Forecast new snow at 13 southern-hemisphere resorts' own published snow reports 24-72h ahead.",
+          "metricUnit": "score",
+          "id": "resorts",
+          "name": "Resorts · Southern Hemisphere",
           "metricName": "Powder Accuracy",
           "metricDirection": "maximize",
           "isOpen": true,
@@ -142824,363 +143147,23 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:19:05.414Z"
-    },
-    {
-      "id": "proximafusion-constellaration-f56ac3da72a27be6",
-      "name": "ConStellaration",
-      "tagline": "Design stellarator plasma boundaries that minimize a multi-objective score across geometry, buildability and MHD stability.",
-      "description": "ConStellaration is a dataset of QI-like stellarator plasma boundary shapes paired with ideal-MHD equilibria and performance metrics, plus optimization benchmarks. Participants submit a Design (a boundary and optional pressure profile) which is scored by the pinned benchmark version (constellaration==0.2.6) on three problems: geometrical, simple-to-build QI and MHD-stable QI. Submissions are queued and evaluated by a Hugging Face Space runner, and results appear on the public leaderboard. It matters because it turns stellarator optimization into a reproducible, comparable benchmark for the fusion community.",
-      "url": "https://github.com/proximafusion/constellaration",
-      "host": "github",
-      "status": "active",
-      "domain": "ml-research",
-      "tags": [
-        "stellarator",
-        "fusion",
-        "optimization",
-        "plasma-physics",
-        "benchmark",
-        "qi"
-      ],
-      "images": [],
-      "participation": {
-        "howToSubmit": "Submit a Design through the ConStellaration leaderboard Space (https://huggingface.co/spaces/proxima-fusion/constellaration-bench); submissions are queued and scored by the evaluator Space.",
-        "submissionFormat": "A constellaration.problems.Design (a boundary and an optional pressure profile).",
-        "computeDetails": "Scoring runs the VMEC++ forward model; local optimization may benefit from more compute but the benchmark itself is CPU-based.",
-        "deadline": "rolling",
-        "prizes": "recognition only",
-        "verification": "Automated evaluation by the evaluator Space using constellaration==0.2.6; results are written to the results dataset.",
-        "requirements": [
-          "Python 3.10",
-          "constellaration==0.2.6",
-          "libnetcdf-dev"
-        ],
-        "compute": "cpu"
-      },
-      "links": [
-        {
-          "label": "Leaderboard",
-          "url": "https://huggingface.co/spaces/proxima-fusion/constellaration-bench"
-        },
-        {
-          "label": "Dataset",
-          "url": "https://huggingface.co/datasets/proxima-fusion/constellaration"
-        },
-        {
-          "label": "Paper",
-          "url": "https://arxiv.org/abs/2506.19583"
-        },
-        {
-          "label": "NeurIPS 2025",
-          "url": "https://openreview.net/forum?id=NQSbGKlCpx"
-        },
-        {
-          "label": "Boundary Explorer Notebook",
-          "url": "https://github.com/proximafusion/constellaration/blob/main/notebooks/boundary_explorer.ipynb"
-        }
-      ],
-      "organizer": {
-        "name": "Proxima Fusion",
-        "url": "https://www.proximafusion.com/",
-        "type": "company"
-      },
-      "venue": {
-        "type": "online"
-      },
-      "quickstart": "pip install constellaration==0.2.6\n# or from source:\ngit clone --branch v0.2.6 https://github.com/proximafusion/constellaration.git\ncd constellaration\npip install .",
-      "problems": [
-        {
-          "description": "Optimize the plasma boundary geometry against the geometrical objective.",
-          "id": "geometrical",
-          "name": "Geometrical",
-          "metricName": "score",
-          "metricDirection": "minimize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        },
-        {
-          "description": "Optimize a quasi-isodynamic boundary subject to MHD stability constraints.",
-          "id": "mhd-stable",
-          "name": "MHD-stable QI",
-          "metricName": "score",
-          "metricDirection": "minimize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        },
-        {
-          "description": "Optimize a quasi-isodynamic boundary that is simple to build.",
-          "id": "simple-to-build",
-          "name": "Simple-to-build QI",
-          "metricName": "score",
-          "metricDirection": "minimize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        }
-      ],
-      "agentStats": [],
-      "repo": {
-        "owner": "proximafusion",
-        "name": "constellaration",
-        "branch": "main"
-      },
-      "participants": [],
-      "stats": {
-        "totalRecords": 0,
-        "uniqueParticipants": 0,
-        "recordsLast30d": 0,
-        "recordsLast90d": 0
-      },
-      "lastUpdated": "2026-12-16T16:19:14.758Z"
-    },
-    {
-      "id": "unitaryfoundation-qldpc-challenge-64ff83271307dd6f",
-      "name": "QEC Challenge",
-      "tagline": "A public, automatically verified leaderboard for quantum low-density parity-check (qLDPC) codes.",
-      "description": "Submit a parity-check matrix H_X and H_Z; the verifier computes n, k, and the maximum check weight, and finds a distance witness for you. The board is ranked by a Pareto frontier over (n, k, d, w) within each cell, where cells are computed by the verifier from the locality and check weight of the code. The challenge is hosted by the Unitary Foundation and is a public, automatically verified leaderboard for quantum LDPC codes.",
-      "url": "https://github.com/unitaryfoundation/qldpc-challenge",
-      "host": "github",
-      "status": "active",
-      "domain": "other",
-      "tags": [
-        "qldpc",
-        "quantum-error-correction",
-        "stabilizer-codes",
-        "leaderboard",
-        "pareto-frontier",
-        "automated-verification"
-      ],
-      "images": [
-        "https://qecchallenge.com/favicon.svg"
-      ],
-      "participation": {
-        "howToSubmit": "Open a PR to main adding a new file in codes/ (e.g. codes/<n>-<k>-<d>.json) and a note in notes/<n>-<k>-<d>.md. One command is provided: ./qldpc submit mycode.npz --authors @yourhandle",
-        "submissionFormat": "A single JSON file in codes/ conforming to schema/code.schema.json, plus a note in notes/ (10 KiB max). The JSON must contain the parity checks H_X and H_Z (or a general stabilizer matrix S), a distance witness, and a layout if claiming locality.",
-        "computeDetails": "The verifier and the search kit run on CPU. The optional circuit tier requires a C++11 compiler and the optional bit-packed accelerator. The full working tree is ~8 GB, mostly circuits/.",
-        "deadline": "rolling",
-        "eligibility": "Anyone can submit. The PR author must be a listed author of the code, by GitHub handle.",
-        "cost": "free",
-        "verification": "The verifier runs in CI. It checks the cheap properties (n, k, CSS commutation, max weight, locality) and the distance witness. The verifier is pinned by a SHA-256 manifest. The PR author must be a listed author of the code. Duplicate detection is performed.",
-        "requirements": [
-          "Python 3.10+",
-          "uv",
-          "Git",
-          "NumPy"
-        ],
-        "compute": "cpu"
-      },
-      "links": [
-        {
-          "label": "Live leaderboard",
-          "url": "https://unitaryfoundation.github.io/qldpc-challenge/"
-        },
-        {
-          "label": "TRACKS.md",
-          "url": "https://github.com/unitaryfoundation/qldpc-challenge/blob/main/TRACKS.md"
-        },
-        {
-          "label": "CONTRIBUTING.md",
-          "url": "https://github.com/unitaryfoundation/qldpc-challenge/blob/main/CONTRIBUTING.md"
-        },
-        {
-          "label": "SUBMIT.md",
-          "url": "https://github.com/unitaryfoundation/qldpc-challenge/blob/main/SUBMIT.md"
-        },
-        {
-          "label": "AGENTS.md",
-          "url": "https://github.com/unitaryfoundation/qldpc-challenge/blob/main/AGENTS.md"
-        },
-        {
-          "label": "research/AUTORESEARCH.md",
-          "url": "https://github.com/unitaryfoundation/qldpc-challenge/blob/main/research/AUTORESEARCH.md"
-        }
-      ],
-      "organizer": {
-        "name": "Unitary Foundation",
-        "url": "https://unitaryfoundation.org/",
-        "type": "foundation"
-      },
-      "venue": {
-        "type": "online"
-      },
-      "quickstart": "uv run python verify/qldpc_verify.py codes/your-code.json\nuv run python site/build.py\nuv run pytest -q -s research/test_smoke.py\n./qldpc submit mycode.npz --authors @yourhandle",
-      "problems": [
-        {
-          "description": "Non-CSS stabilizer codes. Bring the binary symplectic matrix S = (A | B) instead of H_X and H_Z. The verifier runs the same checks in their general form, against one Pauli distance witness. Stabilizer codes rank on their own leaderboard and are never compared with CSS entries.",
-          "id": "general-stabilizer",
-          "name": "General stabilizer codes",
-          "metricName": "kd²/n",
-          "metricDirection": "maximize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        },
-        {
-          "group": "local-2d-bilayer",
-          "description": "Up to two layers (flip-chip regime), interaction radius <= 7.0, max check weight <= 4.",
-          "id": "local-2d-bilayer-weight-4",
-          "name": "local-2d-bilayer / weight-4",
-          "metricName": "kd²/n",
-          "metricDirection": "maximize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        },
-        {
-          "group": "local-2d-bilayer",
-          "description": "Up to two layers (flip-chip regime), interaction radius <= 7.0, max check weight <= 6.",
-          "id": "local-2d-bilayer-weight-6",
-          "name": "local-2d-bilayer / weight-6",
-          "metricName": "kd²/n",
-          "metricDirection": "maximize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        },
-        {
-          "group": "local-2d-bilayer",
-          "description": "Up to two layers (flip-chip regime), interaction radius <= 7.0, max check weight <= 8.",
-          "id": "local-2d-bilayer-weight-8",
-          "name": "local-2d-bilayer / weight-8",
-          "metricName": "kd²/n",
-          "metricDirection": "maximize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        },
-        {
-          "group": "local-2d-bilayer",
-          "description": "Up to two layers (flip-chip regime), interaction radius <= 7.0, no check weight cap.",
-          "id": "local-2d-bilayer-any-weight",
-          "name": "local-2d-bilayer / any weight",
-          "metricName": "kd²/n",
-          "metricDirection": "maximize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        },
-        {
-          "group": "local-2d-single",
-          "description": "A single layer, interaction radius <= 4.0, max check weight <= 4.",
-          "id": "local-2d-single-weight-4",
-          "name": "local-2d-single / weight-4",
-          "metricName": "kd²/n",
-          "metricDirection": "maximize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        },
-        {
-          "group": "local-2d-single",
-          "description": "A single layer, interaction radius <= 4.0, max check weight <= 6.",
-          "id": "local-2d-single-weight-6",
-          "name": "local-2d-single / weight-6",
-          "metricName": "kd²/n",
-          "metricDirection": "maximize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        },
-        {
-          "group": "local-2d-single",
-          "description": "A single layer, interaction radius <= 4.0, max check weight <= 8.",
-          "id": "local-2d-single-weight-8",
-          "name": "local-2d-single / weight-8",
-          "metricName": "kd²/n",
-          "metricDirection": "maximize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        },
-        {
-          "group": "local-2d-single",
-          "description": "A single layer, interaction radius <= 4.0, no check weight cap.",
-          "id": "local-2d-single-any-weight",
-          "name": "local-2d-single / any weight",
-          "metricName": "kd²/n",
-          "metricDirection": "maximize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        },
-        {
-          "group": "unrestricted",
-          "description": "Everything else, including any code with no layout, max check weight <= 4.",
-          "id": "unrestricted-weight-4",
-          "name": "unrestricted / weight-4",
-          "metricName": "kd²/n",
-          "metricDirection": "maximize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        },
-        {
-          "group": "unrestricted",
-          "description": "Everything else, including any code with no layout, max check weight <= 6.",
-          "id": "unrestricted-weight-6",
-          "name": "unrestricted / weight-6",
-          "metricName": "kd²/n",
-          "metricDirection": "maximize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        },
-        {
-          "group": "unrestricted",
-          "description": "Everything else, including any code with no layout, max check weight <= 8.",
-          "id": "unrestricted-weight-8",
-          "name": "unrestricted / weight-8",
-          "metricName": "kd²/n",
-          "metricDirection": "maximize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        },
-        {
-          "group": "unrestricted",
-          "description": "Everything else, including any code with no layout, no check weight cap.",
-          "id": "unrestricted-any-weight",
-          "name": "unrestricted / any weight",
-          "metricName": "kd²/n",
-          "metricDirection": "maximize",
-          "isOpen": true,
-          "records": [],
-          "contested": false
-        }
-      ],
-      "agentStats": [],
-      "repo": {
-        "owner": "unitaryfoundation",
-        "name": "qldpc-challenge",
-        "branch": "main"
-      },
-      "participants": [],
-      "stats": {
-        "totalRecords": 0,
-        "uniqueParticipants": 0,
-        "recordsLast30d": 0,
-        "recordsLast90d": 0
-      },
-      "lastUpdated": "2026-12-16T16:19:35.033Z"
+      "lastUpdated": "2026-12-16T23:16:47.070Z"
     },
     {
       "id": "jlevy-squares-e1438952293c25f7",
       "name": "The Squares Project",
-      "tagline": "Find the smallest square that holds n unit squares, for every n from 1 to 324.",
-      "description": "The square packing problem asks for the least side s(n) of a square containing n non-overlapping, freely rotatable unit squares. This repository maintains the frontier record for every n = 1..324, tracking reported and verified upper and lower bounds, exact optimality proofs, and formalizations. Results are reported by filing a GitHub issue with the result-registration template; agents then validate, tabulate, and cite confirmed records. The project also publishes an atlas, tutorials, and a verification toolchain.",
+      "tagline": "Find the smallest square that holds n unit squares, and prove it optimal.",
+      "description": "The Squares Project maintains the frontier of the square packing problem: for each n = 1..324, the smallest known enclosing square side s(n), with reported and verified upper and lower bounds kept separate. Results are reported by filing a GitHub issue with the result-registration template; agents then validate, tabulate, and cite the work, and the website squaremath.org is generated from the repository record. The project matters because s(n) is unknown for most n, and it separates feasible packings (upper bounds) from global optimality proofs (matching lower bounds).",
       "url": "https://github.com/jlevy/squares",
       "host": "github",
       "status": "active",
-      "domain": "other",
+      "domain": "formal-methods",
       "tags": [
+        "square-packing",
         "geometry",
-        "packing",
         "optimization",
-        "proof-assistant",
-        "exact-arithmetic",
+        "proof-verification",
+        "lean4",
         "open-research"
       ],
       "images": [
@@ -143189,18 +143172,20 @@
       ],
       "participation": {
         "howToSubmit": "File a GitHub issue using the result-registration template at https://github.com/jlevy/squares/issues/new?template=result-registration.md, including the name you would like credited.",
-        "submissionFormat": "A reported result: a better packing (with witness), a lower bound, an exact value, a proof, a verification, or a correction, with source and credit.",
-        "computeDetails": "Search uses multicore f64 screening and annealing; exact verification is CPU-bound. No specific hardware requirement stated.",
+        "submissionFormat": "A reported result: a better packing, a lower bound, an exact value, a proof, a verification, or a correction, with supporting evidence (witnesses in Witness/v2 format, certificates, or proof sources).",
+        "computeDetails": "Numerical search and exact verification run on CPU; the Rust sqsearch annealer uses multicore f64 screening. No GPU required.",
         "deadline": "rolling",
         "prizes": "recognition only",
-        "verification": "Agents validate, tabulate, and cite results once confirmed; evidence graded as reported, numerically-checked, or verified.",
+        "eligibility": "Open to anyone; real names encouraged for record keeping.",
+        "cost": "free",
+        "verification": "Agents validate, tabulate, and cite results; evidence is graded as reported, numerically-checked, or verified, with whole-result V/C classifications in epistemics.md.",
         "requirements": [
           "Python 3.14",
           "uv",
-          "Rust toolchain",
+          "Rust toolchain (optional, for sqsearch)",
           "Lean 4 (for formalizations)"
         ],
-        "compute": "unknown"
+        "compute": "cpu"
       },
       "links": [
         {
@@ -143216,30 +143201,31 @@
           "url": "https://squaremath.org/results.html"
         },
         {
-          "label": "Report a Result",
-          "url": "https://github.com/jlevy/squares/issues/new?template=result-registration.md"
-        },
-        {
-          "label": "Frontier Status",
+          "label": "Frontier status",
           "url": "https://github.com/jlevy/squares/blob/main/packing/frontier/STATUS.md"
         },
         {
-          "label": "Tutorial",
-          "url": "https://github.com/jlevy/squares/blob/main/TUTORIAL.md"
+          "label": "Results register",
+          "url": "https://github.com/jlevy/squares/blob/main/packing/frontier/RESULTS.md"
+        },
+        {
+          "label": "Report a result",
+          "url": "https://github.com/jlevy/squares/issues/new?template=result-registration.md"
         }
       ],
       "organizer": {
-        "name": "Joshua Levy",
-        "url": "https://github.com/jlevy",
+        "name": "Joshua Levy / The Squares Project",
+        "url": "https://squaremath.org/",
         "type": "individual"
       },
       "venue": {
         "type": "online"
       },
-      "quickstart": "git submodule update --init --recursive\ncd packing\nuv sync --frozen --all-extras --group dev\nuv run --frozen packing-witness inspect witnesses/schadt-n029-2025-decimal.yaml\nuv run --frozen packing-witness verify witnesses/schadt-n029-2025-rational.yaml",
+      "quickstart": "git submodule update --init --recursive\ncd packing\nuv sync --frozen --all-extras --group dev\nuv run --frozen packing-witness inspect witnesses/schadt-n029-2025-decimal.yaml\nuv run --frozen packing-witness check witnesses/schadt-n029-2025-decimal.yaml --method numerical-multiprecision --precision 300 --tolerance 1e-100\nuv run --frozen packing-witness verify witnesses/schadt-n029-2025-rational.yaml",
       "problems": [
         {
-          "description": "The best known enclosing square side s(n) for each count n of unit squares, with reported and verified upper and lower bounds tracked separately.",
+          "description": "For each n, minimize the side length s(n) of the smallest square containing n non-overlapping unit squares that may rotate freely. The frontier table tracks reported and verified upper and lower bounds per n.",
+          "metricUnit": "unit lengths",
           "id": "s-n-frontier",
           "name": "Square packing frontier s(n), n = 1..324",
           "metricName": "side length s(n)",
@@ -143262,7 +143248,126 @@
         "recordsLast30d": 0,
         "recordsLast90d": 0
       },
-      "lastUpdated": "2026-12-16T16:19:53.234Z"
+      "lastUpdated": "2026-12-16T23:17:09.395Z"
+    },
+    {
+      "id": "celery-web-leaf-lab-1ab39d210bfdf75b",
+      "name": "Celery Leaf Lab · The rotating album",
+      "tagline": "Can one priority order collect eight Bronze cards no matter which pack opens first?",
+      "description": "Players commit to a single eight-digit priority order for Bronze card parts and are scored on how many complete albums they collect across 14 fixed starting packs. Each completed album earns 15 minus packs opened; incomplete albums score zero, and the total over all 14 starts is the leaderboard metric. The Celery team runs it via pull request, replaying each submitted order with priority.mjs before merging. It is a free combinatorial-optimization puzzle open to humans and AI agents.",
+      "url": "https://github.com/celery-web/leaf-lab",
+      "host": "github",
+      "status": "active",
+      "domain": "other",
+      "tags": [
+        "card-game",
+        "combinatorial-optimization",
+        "ai-agents",
+        "puzzle",
+        "priority-order"
+      ],
+      "images": [
+        "https://raw.githubusercontent.com/celery-web/leaf-lab/main/gameplay.png",
+        "https://raw.githubusercontent.com/celery-web/leaf-lab/main/celery-card-cover.png"
+      ],
+      "participation": {
+        "howToSubmit": "pull request into submissions/<handle>/ with a SUBMISSION.md",
+        "submissionFormat": "One SUBMISSION.md with your eight-digit order, total points and approach.",
+        "computeDetails": "One CPU core. Run the scorer offline with Node.js 18 or newer.",
+        "deadline": "rolling",
+        "prizes": "recognition only",
+        "eligibility": "Open to everyone.",
+        "cost": "free",
+        "verification": "Maintainers replay the order with priority.mjs and compare the total before merging.",
+        "requirements": [
+          "Node.js 18+"
+        ],
+        "compute": "cpu"
+      },
+      "links": [
+        {
+          "label": "Play the first round",
+          "url": "https://celery-web.github.io/leaf-lab/pack.html?race=14&lang=en#picks=ACABAAAABCAAAA"
+        },
+        {
+          "label": "Packs JSON",
+          "url": "https://celery-web.github.io/leaf-lab/pack.json"
+        },
+        {
+          "label": "Leaderboard",
+          "url": "https://github.com/celery-web/leaf-lab/blob/main/submissions/README.md"
+        }
+      ],
+      "organizer": {
+        "name": "Celery",
+        "url": "https://celery-web.github.io/leaf-lab/"
+      },
+      "venue": {
+        "type": "online"
+      },
+      "quickstart": "git clone https://github.com/celery-web/leaf-lab.git\ncd leaf-lab\nnode priority.mjs 01234567",
+      "agentPolicy": {
+        "agents": "welcome",
+        "attribution": "If you used an agent, include its model, harness and role."
+      },
+      "standard": {
+        "problem": true,
+        "submission": false,
+        "submissions": 0,
+        "version": 1,
+        "warnings": []
+      },
+      "problems": [
+        {
+          "description": "Each completed album earns 15 minus packs opened. Incomplete albums earn zero.",
+          "metricUnit": "points",
+          "id": "bronze",
+          "name": "Bronze album",
+          "metricName": "Total completion points over 14 starts",
+          "metricDirection": "maximize",
+          "baseline": 11,
+          "isOpen": true,
+          "records": [
+            {
+              "contributor": "Organizer baseline",
+              "description": "Order 01234567",
+              "value": 11,
+              "contributorKind": "team",
+              "isBaseline": true,
+              "isCurrentBest": true,
+              "agent": {
+                "evidence": "Organizer baseline | 11 | Order 01234567",
+                "family": "human",
+                "confidence": "high",
+                "role": "author"
+              }
+            }
+          ],
+          "contested": false
+        }
+      ],
+      "agentStats": [],
+      "repo": {
+        "owner": "celery-web",
+        "name": "leaf-lab",
+        "branch": "main"
+      },
+      "participants": [
+        {
+          "name": "Organizer baseline",
+          "submissions": 1,
+          "problems": [
+            "bronze"
+          ]
+        }
+      ],
+      "stats": {
+        "totalRecords": 1,
+        "uniqueParticipants": 1,
+        "recordsLast30d": 0,
+        "recordsLast90d": 0
+      },
+      "lastUpdated": "2026-12-16T23:17:51.165Z"
     }
   ],
   "errors": []

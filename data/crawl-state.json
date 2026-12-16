@@ -116,11 +116,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-16T16:17:03Z",
+    "pushedAt": "2026-12-16T23:11:30Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-16T16:19:05.414Z",
-    "head": "881b4d7d6746d70f6c5fc16d3f9b620824d8312a",
+    "checkedAt": "2026-12-16T23:16:47.070Z",
+    "head": "5482074408175083d5cc51cedb3e3e1383284573",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -262,6 +262,21 @@
       "code-of-conduct.md",
       "model-output/../target-data/README.md",
       "model-output/../model-metadata/README.md"
+    ]
+  },
+  "celery-web/leaf-lab": {
+    "pushedAt": "2026-12-16T22:41:29Z",
+    "fingerprint": "a0f0ccb7f37eb7e2",
+    "verdict": "competition",
+    "checkedAt": "2026-12-16T23:17:51.165Z",
+    "head": "7a4779450673cc926c2e25e13e91eed4ee4060f1",
+    "sources": [
+      "PROBLEM.md",
+      "README.md",
+      "nohumans/README.md",
+      "submissions/README.md",
+      "submissions/../PROBLEM.md",
+      "submissions/"
     ]
   },
   "changwookjun/nlp-paper": {
@@ -461,7 +476,7 @@
       "FormalConjecturesTest/../CONTRIBUTING.md"
     ],
     "live": true,
-    "liveFailedAt": "2026-12-14T13:55:18.555Z"
+    "liveFailedAt": "2026-12-16T23:14:58.040Z"
   },
   "google-research/weatherbench2": {
     "pushedAt": "2026-11-17T11:47:03Z",
@@ -526,11 +541,11 @@
     "live": true
   },
   "jlevy/squares": {
-    "pushedAt": "2026-12-16T15:58:05Z",
+    "pushedAt": "2026-12-16T23:05:13Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-16T16:19:53.234Z",
-    "head": "ac6d6f60b8adbdc4811131bd31e3035580824ea3",
+    "checkedAt": "2026-12-16T23:17:09.395Z",
+    "head": "3069072ca08c9a226fe7b1d9cc70b6e04719d799",
     "sources": [
       "README.md",
       "packing/frontier/n-011.md",
@@ -1342,11 +1357,11 @@
     "checkedAt": "2026-10-13T23:10:28.396Z"
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-16T16:00:44Z",
+    "pushedAt": "2026-12-16T23:13:54Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-16T16:19:35.033Z",
-    "head": "b16abafbf912ab0aee8975d3dcf693f1b34f195f",
+    "checkedAt": "2026-12-16T23:16:16.333Z",
+    "head": "348f46e24137642f06b5864c6c69f59caa095d3f",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
