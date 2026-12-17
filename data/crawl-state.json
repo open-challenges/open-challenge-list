@@ -116,11 +116,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-17T16:55:29Z",
+    "pushedAt": "2026-12-17T21:07:15Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-17T16:56:02.169Z",
-    "head": "edc179bc5f87638a93f45a35cc18471a81eb5f37",
+    "checkedAt": "2026-12-17T21:10:55.655Z",
+    "head": "d8ad2b5bb39ed20218a95485223aaa4c0b9cc065",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -245,11 +245,11 @@
     "live": true
   },
   "cdcgov/rsv-forecast-hub": {
-    "pushedAt": "2026-12-14T19:00:48Z",
+    "pushedAt": "2026-12-17T14:14:10Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-14T19:43:19.880Z",
-    "head": "f90a7c9b7c7ae6febdc92399d2500f049df51a97",
+    "checkedAt": "2026-12-17T21:11:30.661Z",
+    "head": "0c341b5db6f5a63de5a63b324d7b51f34870cfd2",
     "sources": [
       "README.md",
       "hub-config/README.md",
@@ -263,14 +263,15 @@
       "code-of-conduct.md",
       "model-output/../target-data/README.md",
       "model-output/../model-metadata/README.md"
-    ]
+    ],
+    "live": true
   },
   "celery-web/leaf-lab": {
-    "pushedAt": "2026-12-17T16:39:22Z",
+    "pushedAt": "2026-12-17T20:46:42Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-17T16:56:34.596Z",
-    "head": "e9d3e35f444b1419e49a8b80ebd84a6b0d54636e",
+    "checkedAt": "2026-12-17T21:11:06.830Z",
+    "head": "bd918957f5f603c0f3bc4494590a701c1cf27bfe",
     "sources": [
       "PROBLEM.md",
       "README.md",
@@ -1260,11 +1261,11 @@
     "checkedAt": "2026-11-25T06:16:20.358Z"
   },
   "targed/shape-packing": {
-    "pushedAt": "2026-12-16T01:43:32Z",
+    "pushedAt": "2026-12-17T12:03:32Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-16T05:15:53.975Z",
-    "head": "435dc023c93f483829c2abe6e92c7025ebb7e594",
+    "checkedAt": "2026-12-17T21:11:49.685Z",
+    "head": "38a292d8fade2d03884fe01859b6962109f49711",
     "sources": [
       "PROBLEM.md",
       "submissions/TEMPLATE/SUBMISSION.md",
