@@ -266,14 +266,15 @@
     ]
   },
   "celery-web/leaf-lab": {
-    "pushedAt": "2026-12-17T03:22:23Z",
+    "pushedAt": "2026-12-17T09:23:47Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-17T03:32:55.762Z",
-    "head": "c5527db4edc08c5ce69d373a90d375036ad9c3ea",
+    "checkedAt": "2026-12-17T10:31:24.349Z",
+    "head": "5796ff2a6baaafa1ef2cedd350276b03c09fe952",
     "sources": [
       "PROBLEM.md",
       "README.md",
+      "arcade/README.md",
       "nohumans/README.md",
       "submissions/README.md",
       "submissions/../PROBLEM.md",
@@ -543,11 +544,11 @@
     "live": true
   },
   "jlevy/squares": {
-    "pushedAt": "2026-12-16T23:05:13Z",
+    "pushedAt": "2026-12-17T09:55:00Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-16T23:17:09.395Z",
-    "head": "3069072ca08c9a226fe7b1d9cc70b6e04719d799",
+    "checkedAt": "2026-12-17T10:31:16.565Z",
+    "head": "eda0338ab318fe6ef1603c88d72c86a94972c211",
     "sources": [
       "README.md",
       "packing/frontier/n-011.md",
@@ -640,17 +641,18 @@
     "checkedAt": "2026-11-27T00:26:44.045Z"
   },
   "leansolving/squeezebench": {
-    "pushedAt": "2026-10-22T15:18:02Z",
+    "pushedAt": "2026-12-17T10:29:20Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T05:34:45.412Z",
-    "head": "a485258435ff389675dfcb186e58d143522a1f8c",
+    "checkedAt": "2026-12-17T10:30:36.566Z",
+    "head": "90255bb62dba8978425366eeadb6652abc0c5b66",
     "sources": [
       "README.md",
       "evaluation/README.md",
       "docs/CONTRIBUTING.md",
       "docs/ADDING_A_PROBLEM.md"
-    ]
+    ],
+    "live": true
   },
   "livesplit/livesplit": {
     "pushedAt": "2026-11-17T20:03:27Z",
@@ -1360,11 +1362,11 @@
     "checkedAt": "2026-10-13T23:10:28.396Z"
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-16T23:13:54Z",
+    "pushedAt": "2026-12-17T10:28:59Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-16T23:16:16.333Z",
-    "head": "348f46e24137642f06b5864c6c69f59caa095d3f",
+    "checkedAt": "2026-12-17T10:30:56.938Z",
+    "head": "d72be8ba6a39e136099923aeb9e5a346575d8a55",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
