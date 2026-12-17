@@ -116,11 +116,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-16T23:11:30Z",
+    "pushedAt": "2026-12-17T03:29:12Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-16T23:16:47.070Z",
-    "head": "5482074408175083d5cc51cedb3e3e1383284573",
+    "checkedAt": "2026-12-17T03:31:41.192Z",
+    "head": "37fbb50d01e2e161cc6db975d43a7a9fba4cebc3",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -225,11 +225,11 @@
     ]
   },
   "cdcgov/covid19-forecast-hub": {
-    "pushedAt": "2026-12-14T15:37:18Z",
+    "pushedAt": "2026-12-17T03:06:21Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-14T19:40:25.215Z",
-    "head": "b92121f8973e9246cc4d115d016f0ad43a6bd22a",
+    "checkedAt": "2026-12-17T03:33:19.851Z",
+    "head": "0d710800590884c37aafc13d7f9d686507f2f711",
     "sources": [
       "README.md",
       "hub-config/README.md",
@@ -241,7 +241,8 @@
       "DISCLAIMER.md",
       "code-of-conduct.md",
       "model-output/../model-metadata/README.md"
-    ]
+    ],
+    "live": true
   },
   "cdcgov/rsv-forecast-hub": {
     "pushedAt": "2026-12-14T19:00:48Z",
@@ -265,11 +266,11 @@
     ]
   },
   "celery-web/leaf-lab": {
-    "pushedAt": "2026-12-16T22:41:29Z",
+    "pushedAt": "2026-12-17T03:22:23Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-16T23:17:51.165Z",
-    "head": "7a4779450673cc926c2e25e13e91eed4ee4060f1",
+    "checkedAt": "2026-12-17T03:32:55.762Z",
+    "head": "c5527db4edc08c5ce69d373a90d375036ad9c3ea",
     "sources": [
       "PROBLEM.md",
       "README.md",
@@ -277,7 +278,8 @@
       "submissions/README.md",
       "submissions/../PROBLEM.md",
       "submissions/"
-    ]
+    ],
+    "live": true
   },
   "changwookjun/nlp-paper": {
     "pushedAt": "2026-11-12T05:06:57Z",
@@ -1312,7 +1314,8 @@
     "sources": [
       "README.md"
     ],
-    "live": true
+    "live": true,
+    "liveFailedAt": "2026-12-17T03:30:39.676Z"
   },
   "the-ai-alliance/geo-bench-2-leaderboard": {
     "pushedAt": "2026-12-08T00:33:34Z",
