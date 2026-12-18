@@ -116,11 +116,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-17T21:07:15Z",
+    "pushedAt": "2026-12-18T05:45:04Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-17T21:10:55.655Z",
-    "head": "d8ad2b5bb39ed20218a95485223aaa4c0b9cc065",
+    "checkedAt": "2026-12-18T05:53:46.739Z",
+    "head": "a8b739fdf07fd1381124b9d150ff0875c02b57e5",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -267,11 +267,11 @@
     "live": true
   },
   "celery-web/leaf-lab": {
-    "pushedAt": "2026-12-17T23:50:40Z",
+    "pushedAt": "2026-12-18T04:55:29Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-18T00:31:05.268Z",
-    "head": "44fca42ce4f1be9f54426187a8be254d7baa78f5",
+    "checkedAt": "2026-12-18T05:53:55.590Z",
+    "head": "91dbcc32f661b183dec50f672dc997aaa06fb0f4",
     "sources": [
       "PROBLEM.md",
       "README.md",
@@ -741,11 +741,11 @@
     "checkedAt": "2026-11-25T06:18:36.331Z"
   },
   "missuo/tokens": {
-    "pushedAt": "2026-12-15T10:51:22Z",
+    "pushedAt": "2026-12-15T13:02:02Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-15T11:24:56.592Z",
-    "head": "9146b60dc0384d49796142f1b3d2673ba49569ca",
+    "checkedAt": "2026-12-18T05:55:14.331Z",
+    "head": "3f1f8db1874a9e63355358a831f8b8335e055ec1",
     "sources": [
       "README.md",
       "docs/qoder.md",
@@ -1309,16 +1309,17 @@
     "head": "b24e7f5543f08069fe190e98c5c05b62ca28a074"
   },
   "teorth/optimizationproblems": {
-    "pushedAt": "2026-12-12T18:49:20Z",
+    "pushedAt": "2026-12-17T17:02:34Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-12T18:56:14.781Z",
-    "head": "8ee5e6daf1e95f6d9660814f8ee4f690f720a812",
+    "checkedAt": "2026-12-18T05:55:01.352Z",
+    "head": "965c866653906f1a4bf5373ff30e21528bca0b3c",
     "sources": [
-      "README.md"
+      "README.md",
+      "CONTRIBUTING.md",
+      "progress.md"
     ],
-    "live": true,
-    "liveFailedAt": "2026-12-17T03:30:39.676Z"
+    "live": true
   },
   "the-ai-alliance/geo-bench-2-leaderboard": {
     "pushedAt": "2026-12-08T00:33:34Z",

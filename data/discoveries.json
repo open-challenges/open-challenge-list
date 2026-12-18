@@ -1,17 +1,142 @@
 {
-  "fetchedAt": "2026-12-16T23:17:32.983Z",
+  "fetchedAt": "2026-12-18T05:55:38.238Z",
   "totals": {
-    "results": 2907,
-    "projects": 2164
+    "results": 2914,
+    "projects": 2169
   },
   "days": {
+    "2026-12-18": 7,
     "2026-12-16": 62,
     "2026-12-15": 73,
     "2026-12-14": 81,
-    "2026-12-13": 34
+    "2026-12-13": 27
   },
   "partial": true,
   "items": [
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-18-000007",
+      "version": 1,
+      "title": "A 1.4 n log₂ n Lower Bound for Sorting Networks",
+      "authors": [
+        "Anton Totomanov"
+      ],
+      "date": "2026-12-18",
+      "at": "2026-12-18T05:29:09Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000007&version=1",
+      "repo": "sortforge/sortforge",
+      "subjects": [
+        "cs.CC",
+        "cs.DS",
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-18-000006",
+      "version": 1,
+      "title": "A (4/3 − ε)-approximation for graphic TSP",
+      "authors": [
+        "Rares-Darius Buhai",
+        "David Steurer",
+        "Ola Svensson"
+      ],
+      "date": "2026-12-18",
+      "at": "2026-12-18T04:57:41Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000006&version=1",
+      "repo": "epfl-thl2/graph-tsp-lean",
+      "subjects": [
+        "cs.DS",
+        "cs.DM",
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-18-000005",
+      "version": 1,
+      "title": "Opposite landings of a rotor walk (OEIS A402155)",
+      "authors": [
+        "Yuvan (kahlio76)"
+      ],
+      "date": "2026-12-18",
+      "at": "2026-12-18T04:27:39Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000005&version=1",
+      "repo": "kahlio76/a402155-lean",
+      "subjects": [
+        "math.CO",
+        "math.PR"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-18-000004",
+      "version": 1,
+      "title": "A Card Game That Changes on the Integers: Monotonic Sequence Games on N and Z",
+      "authors": [
+        "Tyler B. Hughes"
+      ],
+      "date": "2026-12-18",
+      "at": "2026-12-18T03:57:11Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000004&version=1",
+      "repo": "mathdiscoveries/run-game-on-the-integers",
+      "subjects": [
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-18-000003",
+      "version": 1,
+      "title": "Sharp size minima for vertex-ununfoldable polyhedra",
+      "authors": [
+        "The-Anh Vu-Le"
+      ],
+      "date": "2026-12-18",
+      "at": "2026-12-18T03:16:41Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000003&version=1",
+      "repo": "vltanh/lean4-ununfoldability",
+      "subjects": [
+        "math.MG",
+        "cs.CG"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-18-000002",
+      "version": 1,
+      "title": "Quantitative Degree Bounds and Exact Moment-SOS Relaxations in Putinar's Positivstellensatz",
+      "authors": [
+        "Yoon-Jong Lee"
+      ],
+      "date": "2026-12-18",
+      "at": "2026-12-18T02:39:49Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000002&version=1",
+      "repo": "kpcpark/putinar-degree-bounds",
+      "subjects": [
+        "math.OC",
+        "math.AG",
+        "math.AC",
+        "cs.SC"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-18-000001",
+      "version": 1,
+      "title": "Exact off-diagonal families and upper bounds for monochromatic non-nested matchings in ordered complete graphs",
+      "authors": [
+        "Lucas Flowers"
+      ],
+      "date": "2026-12-18",
+      "at": "2026-12-18T02:28:07Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000001&version=1",
+      "repo": "lflowers01/non-nested-matching",
+      "subjects": [
+        "math.CO",
+        "cs.LO"
+      ]
+    },
     {
       "source": "palomar",
       "id": "PALOMAR-2026-12-16-000062",
@@ -893,123 +1018,6 @@
       "repo": "sthubbar/goldbach-lean",
       "subjects": [
         "math.NT"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-16-000009",
-      "version": 1,
-      "title": "Size-Ramsey for bounded-degree graphs via containers",
-      "authors": [
-        "Gabriel Dahia"
-      ],
-      "date": "2026-12-16",
-      "at": "2026-12-16T02:45:06Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-16-000009&version=1",
-      "repo": "gdahia/BddDegreeSizeRamseyViaContainers",
-      "subjects": [
-        "math.CO",
-        "math.PR"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-16-000008",
-      "version": 1,
-      "title": "Table-Free Effective Irrationality Measure for Gamma(1/4) (C_7b <= 676,192,086,804,691,384,797)",
-      "authors": [
-        "G. Du"
-      ],
-      "date": "2026-12-16",
-      "at": "2026-12-16T02:16:39Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-16-000008&version=1",
-      "repo": "math-optimization-problems/c7b-gamma-quarter-irrationality-measure",
-      "subjects": [
-        "math.NT"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-16-000007",
-      "version": 1,
-      "title": "Uniform effective height bounds for Thue and Thue–Mahler equations",
-      "authors": [
-        "Sigurd Høystad"
-      ],
-      "date": "2026-12-16",
-      "at": "2026-12-16T01:58:13Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-16-000007&version=1",
-      "repo": "saasom/effective-thue-mahler",
-      "subjects": [
-        "math.NT"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-16-000006",
-      "version": 1,
-      "title": "Tunnell's congruent-number criterion (n ≡ 3 mod 8) and explicit quaternary theta and Gram-count identities at levels 32 and 37",
-      "authors": [
-        "Richard Morley-Smith"
-      ],
-      "date": "2026-12-16",
-      "at": "2026-12-16T01:39:53Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-16-000006&version=1",
-      "repo": "rmorleysmith/morley-smith-formal",
-      "subjects": [
-        "math.NT"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-16-000005",
-      "version": 1,
-      "title": "Effective heights of rational points on superelliptic curves",
-      "authors": [
-        "Sigurd Høystad"
-      ],
-      "date": "2026-12-16",
-      "at": "2026-12-16T01:20:10Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-16-000005&version=1",
-      "repo": "saasom/effective-rational-superelliptic",
-      "subjects": [
-        "math.NT"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-16-000004",
-      "version": 1,
-      "title": "Strict planar Neumann–Dirichlet eigenvalue comparison",
-      "authors": [
-        "Yulong Li",
-        "Quanyu Tang",
-        "Zuoqin Wang",
-        "Haiqi Zhang"
-      ],
-      "date": "2026-12-16",
-      "at": "2026-12-16T01:01:23Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-16-000004&version=1",
-      "repo": "QuanyuTang/planar-neumann-dirichlet-comparison-palomar",
-      "subjects": [
-        "math.SP",
-        "math.AP"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-16-000003",
-      "version": 1,
-      "title": "Dense graphs with every edge in a triangle need no large book (Erdős Problem 80, part i)",
-      "authors": [
-        "nyapicom"
-      ],
-      "date": "2026-12-16",
-      "at": "2026-12-16T00:53:18Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-16-000003&version=1",
-      "repo": "nyapicom/erdos80-books",
-      "subjects": [
-        "math.CO"
       ]
     }
   ]
