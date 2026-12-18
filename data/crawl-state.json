@@ -116,11 +116,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-18T17:51:22Z",
+    "pushedAt": "2026-12-18T21:51:18Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-18T17:54:01.392Z",
-    "head": "caaacece2790ab91009e8285d77f91ade685a09d",
+    "checkedAt": "2026-12-18T21:54:13.743Z",
+    "head": "876fa7d9252d97caada5700e3b8cfd7315e0e8c2",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -267,11 +267,11 @@
     "live": true
   },
   "celery-web/leaf-lab": {
-    "pushedAt": "2026-12-18T17:44:30Z",
+    "pushedAt": "2026-12-18T20:03:14Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-18T17:54:10.471Z",
-    "head": "c785f0570e670fcd485ca7ed2d57915ebe4c5afc",
+    "checkedAt": "2026-12-18T21:54:43.595Z",
+    "head": "24a49f28081e3f3617d6c4a401006b8af8853d50",
     "sources": [
       "PROBLEM.md",
       "README.md",
@@ -775,11 +775,11 @@
     ]
   },
   "molly554/whiteboard-ai-tutor": {
-    "pushedAt": "2026-12-17T09:22:00Z",
+    "pushedAt": "2026-12-18T06:19:54Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-18T00:31:24.737Z",
-    "head": "58cc4f84f55a3037127dde55168923f8a6c124f5",
+    "checkedAt": "2026-12-18T21:55:02.625Z",
+    "head": "93357a43eba30127d250da009bd9b8d5b3da56e0",
     "sources": [
       "README.md",
       "results/leaderboard.json",
@@ -1367,11 +1367,11 @@
     "checkedAt": "2026-10-13T23:10:28.396Z"
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-18T17:52:15Z",
+    "pushedAt": "2026-12-18T21:47:04Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-18T17:53:42.591Z",
-    "head": "c4d3df79c334ddb0360b8636e8777ad2b5ed357e",
+    "checkedAt": "2026-12-18T21:54:34.248Z",
+    "head": "e9a603a7995cdc7791e7bf036df334d2025b6fac",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
