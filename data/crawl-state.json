@@ -267,11 +267,11 @@
     "live": true
   },
   "celery-web/leaf-lab": {
-    "pushedAt": "2026-12-17T20:46:42Z",
+    "pushedAt": "2026-12-17T23:50:40Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-17T21:11:06.830Z",
-    "head": "bd918957f5f603c0f3bc4494590a701c1cf27bfe",
+    "checkedAt": "2026-12-18T00:31:05.268Z",
+    "head": "44fca42ce4f1be9f54426187a8be254d7baa78f5",
     "sources": [
       "PROBLEM.md",
       "README.md",
@@ -468,11 +468,11 @@
     ]
   },
   "google-deepmind/formal-conjectures": {
-    "pushedAt": "2026-12-11T08:16:37Z",
+    "pushedAt": "2026-12-18T00:04:19Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-11T09:44:53.794Z",
-    "head": "8a06ed29dd6e7e7fb7e17b28fbd1227607839f42",
+    "checkedAt": "2026-12-18T00:30:56.117Z",
+    "head": "747e8ae5135dcbcf00a1092f13b6eceac30f0358",
     "sources": [
       "README.md",
       "FormalConjecturesTest/README.md",
@@ -480,8 +480,7 @@
       "CONTRIBUTING.md",
       "FormalConjecturesTest/../CONTRIBUTING.md"
     ],
-    "live": true,
-    "liveFailedAt": "2026-12-16T23:14:58.040Z"
+    "live": true
   },
   "google-research/weatherbench2": {
     "pushedAt": "2026-11-17T11:47:03Z",
@@ -776,11 +775,11 @@
     ]
   },
   "molly554/whiteboard-ai-tutor": {
-    "pushedAt": "2026-12-16T02:50:08Z",
+    "pushedAt": "2026-12-17T09:22:00Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-16T05:15:34.215Z",
-    "head": "b719191b905bcec6887003f11e9a18e489cdf37a",
+    "checkedAt": "2026-12-18T00:31:24.737Z",
+    "head": "58cc4f84f55a3037127dde55168923f8a6c124f5",
     "sources": [
       "README.md",
       "results/leaderboard.json",
@@ -1409,11 +1408,11 @@
     ]
   },
   "wendystar0628/ai-all-round-bench": {
-    "pushedAt": "2026-12-12T18:48:36Z",
+    "pushedAt": "2026-12-15T17:56:02Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-14T19:35:56.565Z",
-    "head": "b8cc8992d56be24970c0c6211eefebf72ca52fa8",
+    "checkedAt": "2026-12-18T00:31:35.523Z",
+    "head": "e2f3cb2e677a5c66e74746cc469ef95a9f23cdd8",
     "sources": [
       "README.md",
       "archives/README.md",
@@ -1435,7 +1434,8 @@
       "topics/审美全能/题面/MV设计/ヒバナ-Reloaded-MV.md",
       "topics/审美全能/题面/卡通渲染/秋庭观星画室.md",
       "topics/审美全能/题面/白模渲染/玻璃温室与花艺工作室.md"
-    ]
+    ],
+    "live": true
   },
   "wonguo199-stack/one-does-not-simply-speedrun": {
     "pushedAt": "2026-10-26T06:25:36Z",
