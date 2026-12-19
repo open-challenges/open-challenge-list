@@ -116,11 +116,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-19T13:08:09Z",
+    "pushedAt": "2026-12-19T17:36:09Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-19T13:10:04.899Z",
-    "head": "ab4eba37f63de93673f54943cee403e016dff2a3",
+    "checkedAt": "2026-12-19T17:36:43.022Z",
+    "head": "982fe10d412e007356236ea276fd3b3b73186bcf",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -1322,7 +1322,8 @@
       "CONTRIBUTING.md",
       "progress.md"
     ],
-    "live": true
+    "live": true,
+    "liveFailedAt": "2026-12-19T17:35:48.279Z"
   },
   "the-ai-alliance/geo-bench-2-leaderboard": {
     "pushedAt": "2026-12-08T00:33:34Z",
@@ -1367,11 +1368,11 @@
     "checkedAt": "2026-10-13T23:10:28.396Z"
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-18T21:47:04Z",
+    "pushedAt": "2026-12-19T17:36:07Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-18T21:54:34.248Z",
-    "head": "e9a603a7995cdc7791e7bf036df334d2025b6fac",
+    "checkedAt": "2026-12-19T17:37:06.390Z",
+    "head": "97961c2ea5c1a3aa514268bb541b89c67b4b5f08",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
@@ -1412,11 +1413,11 @@
     ]
   },
   "wendystar0628/ai-all-round-bench": {
-    "pushedAt": "2026-12-19T12:26:10Z",
+    "pushedAt": "2026-12-19T17:11:38Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-19T13:10:29.121Z",
-    "head": "7ff032880e4d184c3d0956a92fd78fba5331213b",
+    "checkedAt": "2026-12-19T17:37:34.538Z",
+    "head": "89747af688befc3d9988ed67a0f1104c3c054656",
     "sources": [
       "README.md",
       "archives/README.md",
