@@ -116,11 +116,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-19T01:13:42Z",
+    "pushedAt": "2026-12-19T06:47:47Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-19T01:14:07.292Z",
-    "head": "73fdcf93b7111e5e5630ac9cf128e25868267ffa",
+    "checkedAt": "2026-12-19T06:56:40.204Z",
+    "head": "3d4388e9e587b03ab912931523d11eafbd421ca6",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -267,11 +267,11 @@
     "live": true
   },
   "celery-web/leaf-lab": {
-    "pushedAt": "2026-12-18T23:53:22Z",
+    "pushedAt": "2026-12-19T06:49:55Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-19T01:14:41.751Z",
-    "head": "d3353a691180b0f5535369c83fef44d7c68eea04",
+    "checkedAt": "2026-12-19T06:56:17.868Z",
+    "head": "6a8bfcdb5f2835e8262a0c7a690ea754aca1bbfc",
     "sources": [
       "PROBLEM.md",
       "README.md",
@@ -1029,7 +1029,7 @@
       "results/019dd98c-29c2-7621-98a6-bd6622066879.json",
       "results/"
     ],
-    "liveFailedAt": "2026-12-07T02:52:33.432Z"
+    "liveFailedAt": "2026-12-19T06:55:31.960Z"
   },
   "realchendahuang/before-you-install-t3code": {
     "pushedAt": "2026-11-26T15:08:47Z",
