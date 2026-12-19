@@ -116,11 +116,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-19T06:47:47Z",
+    "pushedAt": "2026-12-19T13:08:09Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-19T06:56:40.204Z",
-    "head": "3d4388e9e587b03ab912931523d11eafbd421ca6",
+    "checkedAt": "2026-12-19T13:10:04.899Z",
+    "head": "ab4eba37f63de93673f54943cee403e016dff2a3",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -267,11 +267,11 @@
     "live": true
   },
   "celery-web/leaf-lab": {
-    "pushedAt": "2026-12-19T06:49:55Z",
+    "pushedAt": "2026-12-19T12:57:38Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-19T06:56:17.868Z",
-    "head": "6a8bfcdb5f2835e8262a0c7a690ea754aca1bbfc",
+    "checkedAt": "2026-12-19T13:10:14.817Z",
+    "head": "11b02b8b77d064ab7d2fd980a9b3642531261769",
     "sources": [
       "PROBLEM.md",
       "README.md",
@@ -1312,18 +1312,17 @@
     "head": "b24e7f5543f08069fe190e98c5c05b62ca28a074"
   },
   "teorth/optimizationproblems": {
-    "pushedAt": "2026-12-17T17:02:34Z",
+    "pushedAt": "2026-12-19T08:59:29Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-18T05:55:01.352Z",
-    "head": "965c866653906f1a4bf5373ff30e21528bca0b3c",
+    "checkedAt": "2026-12-19T13:11:57.659Z",
+    "head": "c2dbddbb0063264b9627b0eaa1279f9ca756af75",
     "sources": [
       "README.md",
       "CONTRIBUTING.md",
       "progress.md"
     ],
-    "live": true,
-    "liveFailedAt": "2026-12-18T12:32:27.181Z"
+    "live": true
   },
   "the-ai-alliance/geo-bench-2-leaderboard": {
     "pushedAt": "2026-12-08T00:33:34Z",
@@ -1413,11 +1412,11 @@
     ]
   },
   "wendystar0628/ai-all-round-bench": {
-    "pushedAt": "2026-12-19T00:46:59Z",
+    "pushedAt": "2026-12-19T12:26:10Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-19T01:14:17.502Z",
-    "head": "4731f58f5000a560d8c518aa84dc560a389ec08b",
+    "checkedAt": "2026-12-19T13:10:29.121Z",
+    "head": "7ff032880e4d184c3d0956a92fd78fba5331213b",
     "sources": [
       "README.md",
       "archives/README.md",
