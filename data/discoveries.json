@@ -1,16 +1,49 @@
 {
-  "fetchedAt": "2026-12-18T21:55:27.015Z",
+  "fetchedAt": "2026-12-19T01:15:05.056Z",
   "totals": {
-    "results": 3084,
-    "projects": 2310
+    "results": 3086,
+    "projects": 2312
   },
   "days": {
-    "2026-12-18": 177,
+    "2026-12-18": 179,
     "2026-12-16": 62,
-    "2026-12-15": 11
+    "2026-12-15": 9
   },
   "partial": true,
   "items": [
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-18-000179",
+      "version": 1,
+      "title": "The maximum size of a binary constant-weight code A(39,12,7)",
+      "authors": [
+        "tonerio"
+      ],
+      "date": "2026-12-18",
+      "at": "2026-12-18T22:02:28Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000179&version=1",
+      "repo": "tonerio/brouwer_a_39_12_7",
+      "subjects": [
+        "math.CO",
+        "cs.IT"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-18-000178",
+      "version": 1,
+      "title": "A Lean Proof of the Brocard–Ramanujan Conjecture (Erdős #398)",
+      "authors": [
+        "Florent Tariolle"
+      ],
+      "date": "2026-12-18",
+      "at": "2026-12-18T21:13:51Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000178&version=1",
+      "repo": "Tariolle/brocard-ramanujan",
+      "subjects": [
+        "math.NT"
+      ]
+    },
     {
       "source": "palomar",
       "id": "PALOMAR-2026-12-18-000177",
@@ -984,40 +1017,6 @@
       "repo": "mandolin/mandolin-maths-four-cubes-minimum-lean",
       "subjects": [
         "math.NT"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-18-000119",
-      "version": 1,
-      "title": "One squared distance in the planar three-body problem has minimum polynomial differential order seven",
-      "authors": [
-        "Amos Poznanski"
-      ],
-      "date": "2026-12-18",
-      "at": "2026-12-18T14:54:31Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000119&version=1",
-      "repo": "atp89/planar-three-body-order",
-      "subjects": [
-        "math.DS"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-18-000118",
-      "version": 1,
-      "title": "Negative correlation at large fugacity in random spanning forests",
-      "authors": [
-        "Igor Kortchemski"
-      ],
-      "date": "2026-12-18",
-      "at": "2026-12-18T14:51:05Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000118&version=1",
-      "repo": "igor-kortchemski/large-fugacity-spanning-forests",
-      "subjects": [
-        "math.PR",
-        "math.CO",
-        "math.MP"
       ]
     }
   ]
