@@ -116,11 +116,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-20T02:19:41Z",
+    "pushedAt": "2026-12-20T08:40:05Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-20T02:21:12.202Z",
-    "head": "3b416751a4df43a8debc77e7cffd8ed8aa921462",
+    "checkedAt": "2026-12-20T08:44:44.744Z",
+    "head": "316c83c4cf5f82653eac96c96b870651887c5960",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -267,11 +267,11 @@
     "live": true
   },
   "celery-web/leaf-lab": {
-    "pushedAt": "2026-12-19T20:13:45Z",
+    "pushedAt": "2026-12-20T07:30:59Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-19T20:31:42.470Z",
-    "head": "48ce9928611f2f4d15cc5f955629a1a3fb36c021",
+    "checkedAt": "2026-12-20T08:44:53.484Z",
+    "head": "c7af4946d3598548c80d238324de7618df0a5eb4",
     "sources": [
       "PROBLEM.md",
       "README.md",
@@ -545,11 +545,11 @@
     "live": true
   },
   "jlevy/squares": {
-    "pushedAt": "2026-12-20T02:10:38Z",
+    "pushedAt": "2026-12-20T05:24:36Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-20T02:21:56.666Z",
-    "head": "51ab45e72af67cc88b85da5bea14b40d97bb3244",
+    "checkedAt": "2026-12-20T08:45:08.520Z",
+    "head": "4f4819354ee1e03fd9ff04993d6ac1384550f954",
     "sources": [
       "README.md",
       "packing/frontier/n-011.md",
@@ -1367,11 +1367,11 @@
     "checkedAt": "2026-10-13T23:10:28.396Z"
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-20T02:18:15Z",
+    "pushedAt": "2026-12-20T08:40:47Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-20T02:21:40.226Z",
-    "head": "af05a4a4aba9dcc8058a74ea6361fec870376820",
+    "checkedAt": "2026-12-20T08:44:26.109Z",
+    "head": "63a26a3d1a03bce31aa54e7cdfb36a30f5f53052",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
