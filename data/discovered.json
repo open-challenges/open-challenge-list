@@ -1351,5 +1351,18 @@
     "defaultBranch": "main",
     "pushedAt": "2026-12-16T22:41:29Z",
     "priority": true
+  },
+  {
+    "owner": "TS00",
+    "name": "proofyard",
+    "url": "https://github.com/TS00/proofyard",
+    "description": "Proofyard: agent-native verified systems code challenges with signed, recomputable receipts",
+    "stars": 0,
+    "topics": [
+      "open-challenge-list"
+    ],
+    "defaultBranch": "main",
+    "pushedAt": "2026-12-20T16:38:46Z",
+    "priority": true
   }
 ]

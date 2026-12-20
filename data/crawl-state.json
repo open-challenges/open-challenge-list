@@ -116,11 +116,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-20T15:01:34Z",
+    "pushedAt": "2026-12-20T19:32:27Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-20T15:15:24.016Z",
-    "head": "49e221792637c413e399588c4253943d8ae7bcd8",
+    "checkedAt": "2026-12-20T19:35:43.348Z",
+    "head": "1cec7ec82f37fe05c681fbd73198ad4e1aced19d",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -1312,18 +1312,17 @@
     "head": "b24e7f5543f08069fe190e98c5c05b62ca28a074"
   },
   "teorth/optimizationproblems": {
-    "pushedAt": "2026-12-19T08:59:29Z",
+    "pushedAt": "2026-12-20T09:08:46Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-19T13:11:57.659Z",
-    "head": "c2dbddbb0063264b9627b0eaa1279f9ca756af75",
+    "checkedAt": "2026-12-20T19:37:41.139Z",
+    "head": "e6b350fc6c071aba2dac7634c6885232d4726c52",
     "sources": [
       "README.md",
       "CONTRIBUTING.md",
       "progress.md"
     ],
-    "live": true,
-    "liveFailedAt": "2026-12-19T17:35:48.279Z"
+    "live": true
   },
   "the-ai-alliance/geo-bench-2-leaderboard": {
     "pushedAt": "2026-12-08T00:33:34Z",
@@ -1367,12 +1366,28 @@
     "verdict": "competition",
     "checkedAt": "2026-10-13T23:10:28.396Z"
   },
-  "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-20T15:12:52Z",
+  "ts00/proofyard": {
+    "pushedAt": "2026-12-20T16:38:46Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-20T15:14:57.753Z",
-    "head": "1184956a8fb27accb29288046b4ba785e949a7a7",
+    "checkedAt": "2026-12-20T19:38:23.399Z",
+    "head": "482602848cf6c03b2bd16155b9084042736b46ae",
+    "sources": [
+      "PROBLEM.md",
+      "README.md",
+      "challenges/CE-001-ringbuf-repair/PROBLEM.md",
+      "challenges/CE-002-varint-verus/PROBLEM.md",
+      "challenges/CE-003-der-tlv-cbmc/PROBLEM.md",
+      "packages/receipts/README.md",
+      "SECURITY.md"
+    ]
+  },
+  "unitaryfoundation/qldpc-challenge": {
+    "pushedAt": "2026-12-20T19:26:29Z",
+    "fingerprint": "a0f0ccb7f37eb7e2",
+    "verdict": "competition",
+    "checkedAt": "2026-12-20T19:36:06.907Z",
+    "head": "da2e3d702336bda839d9ad5f11d8d8805d1fdd8b",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
