@@ -116,11 +116,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-20T19:32:27Z",
+    "pushedAt": "2026-12-20T22:45:05Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-20T19:35:43.348Z",
-    "head": "1cec7ec82f37fe05c681fbd73198ad4e1aced19d",
+    "checkedAt": "2026-12-20T22:47:38.216Z",
+    "head": "090528d108b44ee029638612fa8820cc801f0b0f",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -469,16 +469,18 @@
     ]
   },
   "google-deepmind/formal-conjectures": {
-    "pushedAt": "2026-12-19T23:58:36Z",
+    "pushedAt": "2026-12-20T21:56:57Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-20T02:22:13.192Z",
-    "head": "70ff9daba9339d32f1b828ba453acad1ed4defbb",
+    "checkedAt": "2026-12-20T22:48:15.603Z",
+    "head": "daa7111b30e488af33b96f5d0b11922a2a83d446",
     "sources": [
       "README.md",
+      "FormalConjecturesFrontier/README.md",
       "FormalConjecturesTest/README.md",
       "site/README.md",
       "CONTRIBUTING.md",
+      "FormalConjecturesFrontier/../CONTRIBUTING.md",
       "FormalConjecturesTest/../CONTRIBUTING.md"
     ],
     "live": true
@@ -546,11 +548,11 @@
     "live": true
   },
   "jlevy/squares": {
-    "pushedAt": "2026-12-20T05:24:36Z",
+    "pushedAt": "2026-12-20T21:54:08Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-20T08:45:08.520Z",
-    "head": "4f4819354ee1e03fd9ff04993d6ac1384550f954",
+    "checkedAt": "2026-12-20T22:48:34.067Z",
+    "head": "fdcc7b045173dffbbe23d4d90b982fef694d23ca",
     "sources": [
       "README.md",
       "packing/frontier/n-011.md",
@@ -1383,11 +1385,11 @@
     ]
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-20T19:26:29Z",
+    "pushedAt": "2026-12-20T21:59:38Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-20T19:36:06.907Z",
-    "head": "da2e3d702336bda839d9ad5f11d8d8805d1fdd8b",
+    "checkedAt": "2026-12-20T22:47:59.008Z",
+    "head": "769050d77ea704f792ceb70b56a138c9e9f4bed7",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
