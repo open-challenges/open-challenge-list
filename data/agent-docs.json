@@ -68,6 +68,12 @@
         "url": "https://raw.githubusercontent.com/leansolving/SqueezeBench/HEAD/AGENTS.md"
       }
     ],
+    "lmdk321321-gpt-rankings-4c3a96b13dc84b62": [
+      {
+        "label": "llms.txt",
+        "url": "https://raw.githubusercontent.com/lmdk321321/GPT-Rankings/HEAD/llms.txt"
+      }
+    ],
     "ndif-team-looped-lens-challenge-760f0dba003c4c92": [
       {
         "label": "AGENTS.md",

@@ -116,11 +116,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-21T10:35:08Z",
+    "pushedAt": "2026-12-21T18:50:02Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-21T10:58:09.740Z",
-    "head": "8a41ae96577b67ab40ebfeaa61163f909f234c07",
+    "checkedAt": "2026-12-21T18:53:44.276Z",
+    "head": "5ebb3454b8f33f34a2dcb52992f13308d0c8626f",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -136,7 +136,8 @@
       "docs/SOURCES.md",
       "docs/SUBMITTING.md",
       "data/"
-    ]
+    ],
+    "live": true
   },
   "arcelewyn/discord": {
     "pushedAt": "2025-12-02T08:21:37Z",
@@ -510,24 +511,34 @@
     "checkedAt": "2026-10-13T23:17:25.948Z"
   },
   "ibm/assetopsbench": {
-    "pushedAt": "2026-12-20T08:31:00Z",
+    "pushedAt": "2026-12-21T18:29:28Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-21T10:49:47.387Z",
-    "head": "b63a5bc2bd426aedfb0b5e2fd8da6dd0327b2108",
+    "checkedAt": "2026-12-21T18:54:19.976Z",
+    "head": "bcf7bbd951dcf45ceb93e49696c0d69561932ed0",
     "sources": [
       "README.md",
+      "docs/README.md",
       "METRICS.md",
       "RESEARCH_USE.md",
+      "docs/mcp-servers.md",
+      "docs/harbor-runtime.md",
       "INSTRUCTIONS.md",
+      "agents/stirrup_agent/README.md",
       "docs/university-projects.md",
       "CITATION_AUDIT.md",
-      "docs/static-json-evaluation.md",
       "COVERAGE_AND_EVENTS.md",
+      "CONTRIBUTING.md",
       "docs/guideline/utterance_design_guideline.md",
       "docs/guideline/ground_truth_design_guideline.md",
-      "docs/external-industrial-datasets.md"
-    ]
+      "docs/external-industrial-datasets.md",
+      "docs/../agents/stirrup_agent/README.md",
+      "docs/../CONTRIBUTING.md",
+      "docs/../SECRET_SCANNING_SETUP.md",
+      "docs/acknowledgments.md",
+      "docs/../README.md"
+    ],
+    "live": true
   },
   "identitynulll/ascension": {
     "pushedAt": "2026-05-26T09:27:32Z",
@@ -1324,7 +1335,8 @@
       "README.md",
       "CONTRIBUTING.md",
       "progress.md"
-    ]
+    ],
+    "liveFailedAt": "2026-12-21T18:52:46.303Z"
   },
   "the-ai-alliance/geo-bench-2-leaderboard": {
     "pushedAt": "2026-12-08T00:33:34Z",
@@ -1403,7 +1415,8 @@
       "research/AUTORESEARCH.md",
       "beat-the-surface-code.md",
       "notes/TEMPLATE.md"
-    ]
+    ],
+    "liveFailedAt": "2026-12-21T18:52:46.303Z"
   },
   "vchitect/vbench": {
     "pushedAt": "2026-08-21T15:28:08Z",
