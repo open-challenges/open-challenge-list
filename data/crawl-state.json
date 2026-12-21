@@ -116,11 +116,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-20T22:45:05Z",
+    "pushedAt": "2026-12-21T01:59:18Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-20T22:47:38.216Z",
-    "head": "090528d108b44ee029638612fa8820cc801f0b0f",
+    "checkedAt": "2026-12-21T02:00:23.062Z",
+    "head": "bfaf6c5906c238a253549dd735349b51539ffbad",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -548,11 +548,11 @@
     "live": true
   },
   "jlevy/squares": {
-    "pushedAt": "2026-12-20T21:54:08Z",
+    "pushedAt": "2026-12-20T23:37:09Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-20T22:48:34.067Z",
-    "head": "fdcc7b045173dffbbe23d4d90b982fef694d23ca",
+    "checkedAt": "2026-12-21T02:00:54.793Z",
+    "head": "08087d53720f8e91101497bdc3f36a83ca5ba06f",
     "sources": [
       "README.md",
       "packing/frontier/n-011.md",
@@ -1059,11 +1059,11 @@
     "checkedAt": "2026-10-19T09:13:56.124Z"
   },
   "rtl-ai/silicon-arena": {
-    "pushedAt": "2026-12-13T23:04:54Z",
+    "pushedAt": "2026-12-21T00:53:50Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-13T23:44:56.490Z",
-    "head": "e85728d094403b9fabe4521c3c735b6cb2540727",
+    "checkedAt": "2026-12-21T02:00:37.589Z",
+    "head": "b7aeded1096affae2a80a20cc4c310c08d62864c",
     "sources": [
       "PROBLEM.md",
       "submissions/ahmad-fp-booth-floor/SUBMISSION.md",
@@ -1314,11 +1314,11 @@
     "head": "b24e7f5543f08069fe190e98c5c05b62ca28a074"
   },
   "teorth/optimizationproblems": {
-    "pushedAt": "2026-12-20T09:08:46Z",
+    "pushedAt": "2026-12-20T21:36:06Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-20T19:37:41.139Z",
-    "head": "e6b350fc6c071aba2dac7634c6885232d4726c52",
+    "checkedAt": "2026-12-21T02:02:01.231Z",
+    "head": "17acb035c4fe21598e2c83649810c93ddb005643",
     "sources": [
       "README.md",
       "CONTRIBUTING.md",
