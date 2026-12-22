@@ -116,11 +116,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-22T01:17:03Z",
+    "pushedAt": "2026-12-22T07:52:51Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-22T01:21:27.626Z",
-    "head": "031e995a34f248ad2576ba10973213262b192f2d",
+    "checkedAt": "2026-12-22T07:56:55.914Z",
+    "head": "9f920312426616491f038e5edf6d84fa940341dd",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -1045,7 +1045,7 @@
       "results/019dd98c-29c2-7621-98a6-bd6622066879.json",
       "results/"
     ],
-    "liveFailedAt": "2026-12-20T15:13:38.651Z"
+    "liveFailedAt": "2026-12-22T07:56:13.777Z"
   },
   "realchendahuang/before-you-install-t3code": {
     "pushedAt": "2026-11-26T15:08:47Z",
@@ -1223,7 +1223,8 @@
       "assets/intro_v1.md",
       "docs/faq.md",
       "docs/CONTRIBUTING.md"
-    ]
+    ],
+    "liveFailedAt": "2026-12-22T07:56:13.777Z"
   },
   "sunblaze-ucb/cybergym": {
     "pushedAt": "2026-08-28T04:34:55Z",
