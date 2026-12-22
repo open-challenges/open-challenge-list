@@ -1382,5 +1382,29 @@
     ],
     "defaultBranch": "main",
     "pushedAt": "2026-12-21T10:35:08Z"
+  },
+  {
+    "owner": "satisfyinglycute",
+    "name": "solve-overnight",
+    "url": "https://github.com/satisfyinglycute/solve-overnight",
+    "description": "Give your AI agent five minutes to tackle a maths problem. Verify public results, replay the 26-circle challenge and try tonight’s task.",
+    "stars": 0,
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "circle-packing",
+      "citizen-science",
+      "codex",
+      "computational-geometry",
+      "math",
+      "mcp-server",
+      "open-challenge-list",
+      "open-science",
+      "optimization",
+      "reproducible-research"
+    ],
+    "defaultBranch": "main",
+    "pushedAt": "2026-12-22T21:23:37Z",
+    "priority": true
   }
 ]

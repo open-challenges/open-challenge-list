@@ -116,11 +116,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-22T15:47:28Z",
+    "pushedAt": "2026-12-22T21:24:59Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-22T15:50:09.078Z",
-    "head": "cf6afa7a96c03fe3040121c351e35956d430bae1",
+    "checkedAt": "2026-12-22T21:26:32.702Z",
+    "head": "4388f48180fda92170711be524007f6cc0be5fb6",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -539,7 +539,8 @@
       "docs/acknowledgments.md",
       "docs/../README.md"
     ],
-    "live": true
+    "live": true,
+    "liveFailedAt": "2026-12-22T21:25:34.322Z"
   },
   "identitynulll/ascension": {
     "pushedAt": "2026-05-26T09:27:32Z",
@@ -548,14 +549,15 @@
     "checkedAt": "2026-11-26T05:37:31.090Z"
   },
   "janosh/matbench-discovery": {
-    "pushedAt": "2026-12-20T15:37:27Z",
+    "pushedAt": "2026-12-22T20:43:52Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-21T10:54:45.583Z",
-    "head": "1f25494788859291a5e6b071c9a2e1aa8b3607cf",
+    "checkedAt": "2026-12-22T21:27:03.127Z",
+    "head": "d48ce0c6d3d7512a7c980f0590a2347431aa9704",
     "sources": [
       "readme.md"
-    ]
+    ],
+    "live": true
   },
   "jlevy/squares": {
     "pushedAt": "2026-12-20T23:37:09Z",
@@ -1191,6 +1193,24 @@
       "records/"
     ]
   },
+  "satisfyinglycute/solve-overnight": {
+    "pushedAt": "2026-12-22T21:23:37Z",
+    "fingerprint": "a0f0ccb7f37eb7e2",
+    "verdict": "competition",
+    "checkedAt": "2026-12-22T21:28:03.040Z",
+    "head": "a2b5f4982c90ddd84ae60dc59a56a9edac7bb164",
+    "sources": [
+      "PROBLEM.md",
+      "submissions/solve-overnight/SUBMISSION.md",
+      "README.md",
+      "bench/README.md",
+      "network/README.md",
+      "space/README.md",
+      "SKILL.md",
+      "CONTRIBUTING.md",
+      "submissions/"
+    ]
+  },
   "scrollprize/villa": {
     "pushedAt": "2026-12-21T10:40:30Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
@@ -1401,11 +1421,11 @@
     "live": true
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-21T10:47:42Z",
+    "pushedAt": "2026-12-22T21:12:40Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-21T10:56:05.235Z",
-    "head": "05ed9c9c4d667bd57af01b07ebb839a55eb9a66e",
+    "checkedAt": "2026-12-22T21:26:50.459Z",
+    "head": "d4e112c54b0f1a8f03a2e97379d2d6dc757bac1d",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
@@ -1419,7 +1439,7 @@
       "beat-the-surface-code.md",
       "notes/TEMPLATE.md"
     ],
-    "liveFailedAt": "2026-12-21T18:52:46.303Z"
+    "live": true
   },
   "vchitect/vbench": {
     "pushedAt": "2026-08-21T15:28:08Z",
