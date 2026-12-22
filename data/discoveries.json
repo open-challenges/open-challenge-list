@@ -1,15 +1,597 @@
 {
-  "fetchedAt": "2026-12-21T18:56:01.998Z",
+  "fetchedAt": "2026-12-22T01:22:32.444Z",
   "totals": {
-    "results": 3697,
-    "projects": 2796
+    "results": 3732,
+    "projects": 2823
   },
   "days": {
-    "2026-12-21": 100,
-    "2026-12-20": 150
+    "2026-12-21": 135,
+    "2026-12-20": 115
   },
   "partial": true,
   "items": [
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000135",
+      "version": 1,
+      "title": "Containers for sumsets",
+      "authors": [
+        "Gabriel Dahia"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T23:33:30Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000135&version=1",
+      "repo": "gdahia/ContainersForSumsets",
+      "subjects": [
+        "math.CO",
+        "math.NT"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000134",
+      "version": 1,
+      "title": "A counterexample to the Scholz conjecture on addition chains",
+      "authors": [
+        "Alex Gu"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T23:29:18Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000134&version=1",
+      "repo": "fireflyprotector/scholz-conjecture-lean",
+      "subjects": [
+        "math.NT",
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000133",
+      "version": 1,
+      "title": "The number of lead reversals in Litt’s game is unbounded, even for one fixed three-letter law",
+      "authors": [
+        "Tomasz Hoogendijk"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T22:58:29Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000133&version=1",
+      "repo": "TomaszHoogendijk/palomar-proofs",
+      "subjects": [
+        "math.PR",
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000132",
+      "version": 1,
+      "title": "Ulam's Seed Prime-Closure Base, CRT Reduction, and Conditional Closure (Erdős Problem #471)",
+      "authors": [
+        "Nicolas Fernando Martini"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T22:37:02Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000132&version=1",
+      "repo": "rolottr/erdos-471-ulam-seed",
+      "subjects": [
+        "math.NT"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000131",
+      "version": 1,
+      "title": "Comparative Expectations (Pedersen, Studia Logica 2014) in Lean 4",
+      "authors": [
+        "Lars Warren Ericson"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T22:33:19Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000131&version=1",
+      "repo": "catskillsresearch/pedersen-2014",
+      "subjects": [
+        "math.LO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000130",
+      "version": 1,
+      "title": "Three-wise intersection in the Boolean cube",
+      "authors": [
+        "wispiANt"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T22:05:03Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000130&version=1",
+      "repo": "wispiANt/lean-proofs",
+      "subjects": [
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000129",
+      "version": 1,
+      "title": "A counterexample to Tokushige’s unequal-bias conjecture",
+      "authors": [
+        "wispiANt"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T22:01:23Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000129&version=1",
+      "repo": "wispiANt/lean-proofs",
+      "subjects": [
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000128",
+      "version": 1,
+      "title": "Sharp history windows for optimal play and valuation in chess",
+      "authors": [
+        "Bo Cowgill"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T21:01:52Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000128&version=1",
+      "repo": "bocowgill/chess-history",
+      "subjects": [
+        "math.CO",
+        "cs.GT"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000127",
+      "version": 1,
+      "title": "Positive square energy above the unicyclic threshold",
+      "authors": [
+        "Obinna Okechukwu"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T20:51:45Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000127&version=1",
+      "repo": "obinnaokechukwu/math-results",
+      "subjects": [
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000126",
+      "version": 1,
+      "title": "Spatial Memory and Global Attraction in Complex-Balanced Reaction Networks with Immobile Species",
+      "authors": [
+        "Michael Mislan"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T20:47:26Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000126&version=1",
+      "repo": "lixiviant-ai/palomar-spatial-memory",
+      "subjects": [
+        "math.AP",
+        "math.DS",
+        "q-bio.MN"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000125",
+      "version": 1,
+      "title": "Every orientation can be forced at the minimum Wiener index",
+      "authors": [
+        "Obinna Okechukwu"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T20:43:19Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000125&version=1",
+      "repo": "obinnaokechukwu/math-results",
+      "subjects": [
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000124",
+      "version": 1,
+      "title": "Runs of central binomial coefficients with the same prime divisors (Erdős 730)",
+      "authors": [
+        "Rahil Banthia"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T20:39:18Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000124&version=1",
+      "repo": "anotb/central-binomial-runs",
+      "subjects": [
+        "math.NT"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000123",
+      "version": 1,
+      "title": "A square-root bound for the kneading determinants of unimodal maps, with its threshold to sixteen digits",
+      "authors": [
+        "Alexandra Zhuravlyova"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T20:31:00Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000123&version=1",
+      "repo": "couldbeme/teapot-theorem-lean",
+      "subjects": [
+        "math.DS",
+        "math.CV"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000122",
+      "version": 1,
+      "title": "Sharp Nonlinear Bohr-Favard Inequality and Spectral Subspace Perturbation Bounds",
+      "authors": [
+        "budleigh"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T20:01:15Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000122&version=1",
+      "repo": "budleigh/qmath",
+      "subjects": [
+        "math.FA",
+        "math.CA",
+        "math.SP",
+        "math.NA"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000121",
+      "version": 1,
+      "title": "Improved zero-error bounds for the binary adder channel",
+      "authors": [
+        "Obinna Okechukwu"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T19:39:44Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000121&version=1",
+      "repo": "obinnaokechukwu/math-results",
+      "subjects": [
+        "cs.IT",
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000120",
+      "version": 1,
+      "title": "Counterexamples to two uniform star bounds",
+      "authors": [
+        "wispiANt"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T19:22:04Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000120&version=1",
+      "repo": "wispiANt/lean-proofs",
+      "subjects": [
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000119",
+      "version": 1,
+      "title": "Parsons' theorems on the Ramsey numbers R(C4, K_{1,n}) (Erdős Problem 552)",
+      "authors": [
+        "Tuna Ovul"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T19:01:11Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000119&version=1",
+      "repo": "tunaovul/erdos552-parsons-palomar",
+      "subjects": [
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000118",
+      "version": 1,
+      "title": "Unitary perfect numbers with v₂(n) ≤ 6 (Erdős Problem 1052, variant)",
+      "authors": [
+        "Tuna Ovul"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T18:57:46Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000118&version=1",
+      "repo": "tunaovul/erdos1052-unitary-perfect-v2-palomar",
+      "subjects": [
+        "math.NT"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000117",
+      "version": 1,
+      "title": "Simply generated non-crossing partitions",
+      "authors": [
+        "Igor Kortchemski"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T18:54:01Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000117&version=1",
+      "repo": "igor-kortchemski/simply-generated-noncrossing-partitions",
+      "subjects": [
+        "math.PR",
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000116",
+      "version": 1,
+      "title": "Exact mortality at half rank",
+      "authors": [
+        "egilburg"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T18:50:32Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000116&version=1",
+      "repo": "egilburg/aimath",
+      "subjects": [
+        "math.RA",
+        "math.CO",
+        "cs.FL"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000115",
+      "version": 1,
+      "title": "Fixed-parameter reciprocal-supremum lower bound for the He-Tang trigonometric series (C_51a_v2)",
+      "authors": [
+        "Nakul Tiruviluamala"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T18:46:55Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000115&version=1",
+      "repo": "theslyprofessor/palomar-c-51a-v2",
+      "subjects": [
+        "math.CA"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000114",
+      "version": 1,
+      "title": "Sharp ternary imbalance threshold and sparse universal realization",
+      "authors": [
+        "Tae Coshida"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T18:42:42Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000114&version=1",
+      "repo": "taecoshida/line-sum-palomar",
+      "subjects": [
+        "math.CO",
+        "math.OC"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000113",
+      "version": 1,
+      "title": "Blocking sets inside random subsets of projective planes and designs",
+      "authors": [
+        "David Rundus"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T18:23:54Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000113&version=1",
+      "repo": "rundvd/random-blocking-sets",
+      "subjects": [
+        "math.CO",
+        "math.PR"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000112",
+      "version": 1,
+      "title": "Finiteness and positive natural density for three consecutive odd-power residues (Erdős Problem #436, Part (ii))",
+      "authors": [
+        "Alexander J. D. Russell"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T18:16:43Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000112&version=1",
+      "repo": "AlexxRussell/erdos-436-parts-ii-palomar",
+      "subjects": [
+        "math.NT"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000111",
+      "version": 1,
+      "title": "A skew-symmetric quaternary conference matrix of order 98",
+      "authors": [
+        "Ho Kim"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T18:13:44Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000111&version=1",
+      "repo": "skyho0526/skew-quaternary-conference-matrix-98",
+      "subjects": [
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000110",
+      "version": 1,
+      "title": "Existence of a skew-type orthogonal design OD(196; 1, 1, 194)",
+      "authors": [
+        "Ho Kim"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T18:09:52Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000110&version=1",
+      "repo": "skyho0526/skew-orthogonal-design-od196",
+      "subjects": [
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000109",
+      "version": 1,
+      "title": "Disproof of the three-family cycle double cover claim for infinite plane graphs",
+      "authors": [
+        "Ho Kim"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T18:06:45Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000109&version=1",
+      "repo": "skyho0526/cycle-double-cover-three-families-disproof",
+      "subjects": [
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000108",
+      "version": 1,
+      "title": "Disproof of algebraic representability of the doubled spike in other positive characteristics",
+      "authors": [
+        "Ho Kim"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T18:03:56Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000108&version=1",
+      "repo": "skyho0526/doubled-spike-representability-disproof",
+      "subjects": [
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000107",
+      "version": 1,
+      "title": "Refutation of the proposed square-colouring bound for graphs excluding a balanced complete bipartite minor",
+      "authors": [
+        "Ho Kim"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T18:00:31Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000107&version=1",
+      "repo": "skyho0526/square-colouring-minor-free-refutation",
+      "subjects": [
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000106",
+      "version": 1,
+      "title": "Deciding bounded-distance propagation in a sandpile wave",
+      "authors": [
+        "Ho Kim"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T17:57:11Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000106&version=1",
+      "repo": "skyho0526/sandpile-wave-bounded-propagation",
+      "subjects": [
+        "cs.CC",
+        "math.DS",
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000105",
+      "version": 1,
+      "title": "Rigidity of the bounded truth-table degrees",
+      "authors": [
+        "Bjørn Kjos-Hanssen"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T17:47:10Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000105&version=1",
+      "repo": "bjoernkjoshanssen/btt-degrees",
+      "subjects": [
+        "math.LO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000104",
+      "version": 1,
+      "title": "Gauss Factorial Generalization of Brocard–Ramanujan (Kihel–Luca Equation (10) and Odd Double Factorials)",
+      "authors": [
+        "Florent Tariolle"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T17:43:29Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000104&version=1",
+      "repo": "Tariolle/kihel-luca",
+      "subjects": [
+        "math.NT",
+        "cs.LO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000103",
+      "version": 1,
+      "title": "Unsymmetrized 9-Bit Degree-4 Missing-Pair Extremality, C_19 Krawtchouk Classification, and Packed-Limb Integer Farkas Engine for C_37a",
+      "authors": [
+        "Reid Ryo Kawane"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T17:40:27Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000103&version=1",
+      "repo": "mrsoarer-rgb/c37a-palomar-lean4",
+      "subjects": [
+        "math.CO",
+        "cs.LO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000102",
+      "version": 1,
+      "title": "Sharp observation exponents for bounded signed Dold sequences",
+      "authors": [
+        "Cassandra Gustafson"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T17:35:35Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000102&version=1",
+      "repo": "SalienceCassandra/palomar-dold",
+      "subjects": [
+        "math.NT",
+        "math.CO"
+      ]
+    },
+    {
+      "source": "palomar",
+      "id": "PALOMAR-2026-12-21-000101",
+      "version": 1,
+      "title": "Adaptive dyadic certification of gamma flips",
+      "authors": [
+        "David Tarkenton"
+      ],
+      "date": "2026-12-21",
+      "at": "2026-12-21T17:31:31Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000101&version=1",
+      "repo": "dtarkent2-sys/adaptive-dyadic-gamma-flips",
+      "subjects": [
+        "math.CA",
+        "math.NA"
+      ]
+    },
     {
       "source": "palomar",
       "id": "PALOMAR-2026-12-21-000100",
@@ -425,589 +1007,6 @@
       "at": "2026-12-21T12:33:07Z",
       "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000076&version=1",
       "repo": "DICTOR-Master/held-by-shape-lean",
-      "subjects": [
-        "math.MG"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000075",
-      "version": 1,
-      "title": "Erdős Problem #161 & The Hypergraph Nikiforov Conjecture: Unconditional Resolution, Sparse-Projection Blow-Ups, Jump Classification, and the Erdős #564 Bridge",
-      "authors": [
-        "Aleksei Voskresenskii"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T12:01:59Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000075&version=1",
-      "repo": "patators-commits/erdos-161-nikiforov-unconditional",
-      "subjects": [
-        "math.CO",
-        "cs.LO"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000074",
-      "version": 1,
-      "title": "Every 7-connected line graph is Hamiltonian (Zhan)",
-      "authors": [
-        "Gonzalo Olivares Velázquez"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T11:58:10Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000074&version=1",
-      "repo": "GurdjieffTrader/lean-aportes",
-      "subjects": [
-        "math.CO"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000073",
-      "version": 1,
-      "title": "Boundary insensitivity, logarithmic-time quantum thermalization, tensor-power L² LSI, and first-transport frames for the Gaussian CKG sampler",
-      "authors": [
-        "Dave Goel"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T11:54:44Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000073&version=1",
-      "repo": "david44hello/paper_boundary-insensitivity-quantum-thermalization",
-      "subjects": [
-        "quant-ph",
-        "math-ph",
-        "cond-mat.stat-mech"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000072",
-      "version": 1,
-      "title": "Disproof of Erdős Problem 62 (Large-Girth Variant, Erdős 1987): Aleph-1 chromatic graphs omitting large-girth 4-chromatic subgraphs",
-      "authors": [
-        "Scott Brown"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T11:51:11Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000072&version=1",
-      "repo": "Presencis-com/erdos-62-large-girth-disproof",
-      "subjects": [
-        "math.CO",
-        "math.LO"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000071",
-      "version": 1,
-      "title": "An improved lower bound on the size of sorting networks",
-      "authors": [
-        "Takuya Akiba"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T11:48:44Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000071&version=1",
-      "repo": "iwiwi/algorithm-proofs",
-      "subjects": [
-        "cs.DS",
-        "math.CO"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000070",
-      "version": 1,
-      "title": "Proof of Erdős Problem 895 (Hindman Variant, Hajnal 1995): Independent finite-sum sets in triangle-free graphs",
-      "authors": [
-        "Scott Brown"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T11:45:12Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000070&version=1",
-      "repo": "Presencis-com/erdos-895-hindman-proof",
-      "subjects": [
-        "math.CO"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000069",
-      "version": 1,
-      "title": "Proof of arXiv:2608.27697 Conjecture 12: Infinitely many sporadic integers with no triangular-number D(n) pair",
-      "authors": [
-        "Scott Brown"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T11:41:10Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000069&version=1",
-      "repo": "Presencis-com/arxiv-2608-27697-proof",
-      "subjects": [
-        "math.NT"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000068",
-      "version": 1,
-      "title": "Lean 4 disproof of Chan-Liang Chung's odd-integer central binomial GCD conjecture (arXiv:2612.11603)",
-      "authors": [
-        "Scott Brown"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T11:38:02Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000068&version=1",
-      "repo": "Presencis-com/central-binomial-gcd-disproof",
-      "subjects": [
-        "math.NT"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000067",
-      "version": 1,
-      "title": "Proof of arXiv:2605.14229 Problem 7: Linear multiplicity rulers attain the greedy gap lower bound",
-      "authors": [
-        "Scott Brown"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T11:34:47Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000067&version=1",
-      "repo": "Presencis-com/arxiv-2605-14229-proof",
-      "subjects": [
-        "math.CO",
-        "math.NT"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000066",
-      "version": 1,
-      "title": "Machine-Checked Existence Proofs of Pure AME(15, 8) and AME(17, 8) Quantum States (Open Quantum Problem 35)",
-      "authors": [
-        "Scott Brown"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T11:30:47Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000066&version=1",
-      "repo": "Presencis-com/ame-15-8-and-17-8-proof",
-      "subjects": [
-        "quant-ph",
-        "math.CO"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000065",
-      "version": 1,
-      "title": "Lonely runner conjecture: unconditional pure-kernel proofs up to ten runners",
-      "authors": [
-        "David H. Silver"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T10:50:08Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000065&version=1",
-      "repo": "silverdavi/lonely-runner-ten-palomar",
-      "subjects": [
-        "math.NT",
-        "math.CO"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000064",
-      "version": 1,
-      "title": "A sign-switched Mann–Mandelbrot family: exact homogeneity, non-conjugacy and exact real bounded sets",
-      "authors": [
-        "Alexandra Zhuravlyova"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T10:22:50Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000064&version=1",
-      "repo": "couldbeme/mann-mandelbrot-lean",
-      "subjects": [
-        "math.DS"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000063",
-      "version": 1,
-      "title": "Common divisors of three deleted repunits",
-      "authors": [
-        "Ranbaixin"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T10:15:18Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000063&version=1",
-      "repo": "Ranbaixin/palomar-deleted-repunits",
-      "subjects": [
-        "math.NT"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000062",
-      "version": 1,
-      "title": "Second place and sharp gaps for the triplet Sombor index",
-      "authors": [
-        "Volodymyr Osmuk"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T10:00:54Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000062&version=1",
-      "repo": "volodimier/triplet-sombor-runner-up",
-      "subjects": [
-        "math.CO"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000061",
-      "version": 1,
-      "title": "A Rectangle-Free Five-Colouring of the 18 × 31 Grid",
-      "authors": [
-        "Jason Davies"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T09:50:23Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000061&version=1",
-      "repo": "jasondavies/rectangle-free-18x31",
-      "subjects": [
-        "math.CO"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000060",
-      "version": 1,
-      "title": "Conditional Cap-15 and Cap-16 Clique-Transversal Bounds for K₄-Free Graphs (Erdős Problem #151)",
-      "authors": [
-        "Nicolas Fernando Martini"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T09:07:48Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000060&version=1",
-      "repo": "rolottr/erdos-151-clique-transversals-cap16",
-      "subjects": [
-        "math.CO"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000059",
-      "version": 1,
-      "title": "Quantum correlations with 3 settings and 3 outcomes are not semialgebraic (Open Quantum Problem 34)",
-      "authors": [
-        "Zayn Blore"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T08:48:08Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000059&version=1",
-      "repo": "zblore/oqp34-lean",
-      "subjects": [
-        "quant-ph",
-        "math.OA"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000058",
-      "version": 1,
-      "title": "RankGuard: Bit-Budget Rank Soundness and Depth-Collapse Barriers for Quantized Modular Linear Algebra",
-      "authors": [
-        "Ian W. Smith"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T08:45:00Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000058&version=1",
-      "repo": "smithian/rankguard",
-      "subjects": [
-        "math.NA",
-        "cs.CR",
-        "cs.CC",
-        "cs.LG"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000057",
-      "version": 1,
-      "title": "Rotating cuts and a conditional lower bound for the length of Collatz cycles",
-      "authors": [
-        "P. Levchenko"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T08:12:23Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000057&version=1",
-      "repo": "pml777/collatz-cycle-bound-lean",
-      "subjects": [
-        "math.NT",
-        "math.DS"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000056",
-      "version": 1,
-      "title": "Condorcet Extensions and Reinforcement with Four or More Candidates",
-      "authors": [
-        "0xAttrition"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T07:59:59Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000056&version=1",
-      "repo": "0xAttrition/reinforcement-five-voters",
-      "subjects": [
-        "cs.GT",
-        "econ.TH"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000055",
-      "version": 1,
-      "title": "Goldbach numbers in sparse sequences: Theorem 1 on the exceptional set",
-      "authors": [
-        "Steve Hubbard"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T07:56:54Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000055&version=1",
-      "repo": "sthubbar/goldbach-lean",
-      "subjects": [
-        "math.NT"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000054",
-      "version": 1,
-      "title": "A Lower Bound for R_5(K_{2,3})",
-      "authors": [
-        "0xAttrition"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T07:52:06Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000054&version=1",
-      "repo": "0xAttrition/ramsey-r5-k23",
-      "subjects": [
-        "math.CO"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000053",
-      "version": 1,
-      "title": "The Strong Fermat conjecture for every prime greater than three",
-      "authors": [
-        "Grzegorz Roguski"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T07:40:22Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000053&version=1",
-      "repo": "gdroguski/strong-fermat",
-      "subjects": [
-        "math.NT",
-        "math.AG"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000052",
-      "version": 1,
-      "title": "Global uniqueness for the weighted p-Calderón problem in Lean 4",
-      "authors": [
-        "Matthew J. Colbrook"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T07:30:46Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000052&version=1",
-      "repo": "MColbrook/weighted-p-calderon-lean",
-      "subjects": [
-        "math.AP"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000051",
-      "version": 1,
-      "title": "Three simplifications in the Alpöge–Claude argument for Dirichlet GRH",
-      "authors": [
-        "twinheterodox"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T07:21:37Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000051&version=1",
-      "repo": "twinheterodox/riemann-hypothesis",
-      "subjects": [
-        "math.NT"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000050",
-      "version": 1,
-      "title": "Boxes with cyclic tiling groups have one layer or size 2 × 2 × 4",
-      "authors": [
-        "twinheterodox"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T07:18:05Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000050&version=1",
-      "repo": "twinheterodox/combinatorics-and-probability",
-      "subjects": [
-        "math.CO"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000049",
-      "version": 1,
-      "title": "Irrational values of Dirichlet series with periodic coefficients",
-      "authors": [
-        "twinheterodox"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T07:15:07Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000049&version=1",
-      "repo": "twinheterodox/dirichlet-series",
-      "subjects": [
-        "math.NT"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000048",
-      "version": 1,
-      "title": "Prime Lambert sums at powers of one base",
-      "authors": [
-        "twinheterodox"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T07:11:53Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000048&version=1",
-      "repo": "twinheterodox/lambert-series-and-recurrences",
-      "subjects": [
-        "math.NT"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000047",
-      "version": 1,
-      "title": "A characterization of Babai invariant groups",
-      "authors": [
-        "Adam Henriksson"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T07:04:28Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000047&version=1",
-      "repo": "ad-he-nx/babai-invariant-groups-lean",
-      "subjects": [
-        "math.GR",
-        "math.CO",
-        "math.RT"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000046",
-      "version": 1,
-      "title": "audited-persuasive-calibration",
-      "authors": [
-        "Yoon-Jong Lee"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T07:00:33Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000046&version=1",
-      "repo": "kpcpark/audited-persuasive-calibration",
-      "subjects": [
-        "cs.GT",
-        "cs.LG",
-        "cs.CC",
-        "econ.TH"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000045",
-      "version": 1,
-      "title": "coloring-channel-capacity",
-      "authors": [
-        "Yoon-Jong Lee"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T06:56:30Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000045&version=1",
-      "repo": "kpcpark/coloring-channel-capacity",
-      "subjects": [
-        "cs.IT",
-        "math.CO",
-        "cs.DM"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000044",
-      "version": 1,
-      "title": "A counterexample to Conjecture 1.4 on random majority tournaments",
-      "authors": [
-        "Han Wu"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T06:43:12Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000044&version=1",
-      "repo": "mimaowang/random-majority-tournaments",
-      "subjects": [
-        "math.CO",
-        "math.PR"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000043",
-      "version": 1,
-      "title": "Bilinear recovery rates and separation of Gram extensions",
-      "authors": [
-        "Burc Gokden"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T06:28:47Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000043&version=1",
-      "repo": "burcgokden/PLDR-LLM-Tensor-Geometry",
-      "subjects": [
-        "math.RA"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000042",
-      "version": 1,
-      "title": "Large degenerate induced subgraphs in sparse graphs",
-      "authors": [
-        "sehoon-prolly"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T06:23:45Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000042&version=1",
-      "repo": "sehoon-prolly/clow-kim-stacho-lean",
-      "subjects": [
-        "math.CO"
-      ]
-    },
-    {
-      "source": "palomar",
-      "id": "PALOMAR-2026-12-21-000041",
-      "version": 1,
-      "title": "Reading the Voids, Theorem 1: the OG and the cut OG have nonzero Dehn invariants",
-      "authors": [
-        "DICTO"
-      ],
-      "date": "2026-12-21",
-      "at": "2026-12-21T06:19:59Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-21-000041&version=1",
-      "repo": "DICTOR-Master/reading-the-voids-lean",
       "subjects": [
         "math.MG"
       ]

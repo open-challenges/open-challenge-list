@@ -116,11 +116,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-21T18:50:02Z",
+    "pushedAt": "2026-12-22T01:17:03Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-21T18:53:44.276Z",
-    "head": "5ebb3454b8f33f34a2dcb52992f13308d0c8626f",
+    "checkedAt": "2026-12-22T01:21:27.626Z",
+    "head": "031e995a34f248ad2576ba10973213262b192f2d",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -417,11 +417,11 @@
     ]
   },
   "ecro/embedeval": {
-    "pushedAt": "2026-12-11T10:06:00Z",
+    "pushedAt": "2026-12-22T00:09:14Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-14T19:42:35.033Z",
-    "head": "d375efe69b76f7bbd928ec2e06314e6fb60a1c95",
+    "checkedAt": "2026-12-22T01:21:54.346Z",
+    "head": "c9e4ecd149cb2c881adb2b1567236381c4fc81ed",
     "sources": [
       "README.md",
       "space/README.md",
@@ -446,7 +446,8 @@
       "docs/CONTRIBUTING.md",
       "docs/HILOOP-HANDOFF.md",
       "results/"
-    ]
+    ],
+    "live": true
   },
   "eeshan-vaghjiani/spendly": {
     "pushedAt": "2026-11-17T13:56:02Z",
@@ -1381,11 +1382,11 @@
     "checkedAt": "2026-10-13T23:10:28.396Z"
   },
   "ts00/proofyard": {
-    "pushedAt": "2026-12-20T20:26:26Z",
+    "pushedAt": "2026-12-21T14:10:36Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-21T08:49:10.887Z",
-    "head": "587db56e3943d9438a1688b5ddbe4e2fcd4a8e69",
+    "checkedAt": "2026-12-22T01:22:06.436Z",
+    "head": "6f0d6ec4603bbd8c63c5b683229f7d018d0961da",
     "sources": [
       "PROBLEM.md",
       "README.md",
@@ -1443,11 +1444,11 @@
     ]
   },
   "wendystar0628/ai-all-round-bench": {
-    "pushedAt": "2026-12-19T17:11:38Z",
+    "pushedAt": "2026-12-22T01:04:01Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-19T17:37:34.538Z",
-    "head": "89747af688befc3d9988ed67a0f1104c3c054656",
+    "checkedAt": "2026-12-22T01:21:36.844Z",
+    "head": "2dd61f4598a07bbea2a83bc7f7ab0f60b3b7acb6",
     "sources": [
       "README.md",
       "archives/README.md",
