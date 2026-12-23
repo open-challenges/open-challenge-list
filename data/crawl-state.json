@@ -116,11 +116,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-23T01:42:02Z",
+    "pushedAt": "2026-12-23T08:42:54Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-23T01:45:11.864Z",
-    "head": "1f9e46f858ef6537991d38d539bb541b3f49fea0",
+    "checkedAt": "2026-12-23T08:43:35.124Z",
+    "head": "a6340ca48e21e934eb9c4e13747a207450f04cc2",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -472,11 +472,11 @@
     ]
   },
   "google-deepmind/formal-conjectures": {
-    "pushedAt": "2026-12-21T10:40:16Z",
+    "pushedAt": "2026-12-23T08:38:01Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-21T10:50:27.660Z",
-    "head": "280e5a84ca27025aa43f8cc96d3ff972b7f4a3d6",
+    "checkedAt": "2026-12-23T08:44:14.009Z",
+    "head": "32365805eca6bea4a0d985ee16b065fe60eb5d6e",
     "sources": [
       "README.md",
       "FormalConjecturesFrontier/README.md",
@@ -485,7 +485,8 @@
       "CONTRIBUTING.md",
       "FormalConjecturesFrontier/../CONTRIBUTING.md",
       "FormalConjecturesTest/../CONTRIBUTING.md"
-    ]
+    ],
+    "live": true
   },
   "google-research/weatherbench2": {
     "pushedAt": "2026-11-17T11:47:03Z",
@@ -1422,11 +1423,11 @@
     "live": true
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-23T01:43:01Z",
+    "pushedAt": "2026-12-23T08:40:09Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-23T01:44:50.653Z",
-    "head": "05de485d0755fe29abf4a0079b3fed053bcb5240",
+    "checkedAt": "2026-12-23T08:43:58.026Z",
+    "head": "2d1f9c3a3ee1976ef32be376ca2e2092540d81ac",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
@@ -1467,11 +1468,11 @@
     ]
   },
   "wendystar0628/ai-all-round-bench": {
-    "pushedAt": "2026-12-22T17:11:50Z",
+    "pushedAt": "2026-12-23T07:58:47Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-23T01:45:43.896Z",
-    "head": "77f0315e89535c2416559132444c9a2b9475d900",
+    "checkedAt": "2026-12-23T08:44:26.775Z",
+    "head": "194b06e7af043feaa6c0701f8fe878a8974c183b",
     "sources": [
       "README.md",
       "archives/README.md",
