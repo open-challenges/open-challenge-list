@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T16:33:21.603Z",
+  "fetchedAt": "2026-12-23T21:34:40.275Z",
   "totals": {
     "results": 4099,
     "projects": 3113
@@ -951,14 +951,14 @@
     {
       "source": "palomar",
       "id": "PALOMAR-2026-12-23-000101",
-      "version": 1,
+      "version": 2,
       "title": "Replica symmetry breaking and temperature chaos for Gaussian Kac spin glasses",
       "authors": [
         "Dave Goel"
       ],
       "date": "2026-12-23",
-      "at": "2026-12-23T08:01:04Z",
-      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000101&version=1",
+      "at": "2026-12-23T19:27:39Z",
+      "url": "https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000101&version=2",
       "repo": "david44hello/paper_kac-spin-glass-frsb",
       "subjects": [
         "math.PR",

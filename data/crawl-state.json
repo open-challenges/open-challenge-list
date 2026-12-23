@@ -84,11 +84,11 @@
     ]
   },
   "alan-turing-institute/ravensport-competition": {
-    "pushedAt": "2026-11-14T12:38:10Z",
+    "pushedAt": "2026-12-23T21:06:48Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T18:03:07.182Z",
-    "head": "e5ceba0ca35c5b7487639d5f3961f9d49fde9488",
+    "checkedAt": "2026-12-23T21:34:15.471Z",
+    "head": "a01ee325317e1695cefbd0c24f3c910a74c7fcc2",
     "sources": [
       "README.md",
       "narrative.md",
@@ -101,7 +101,8 @@
       "specs/host_specs/siem/siem.md",
       "docs/testbed.md",
       "TERMS.md"
-    ]
+    ],
+    "live": true
   },
   "alankaspersky/kaspersky-inventions-for-tanki-online": {
     "pushedAt": "2026-11-01T16:17:10Z",
@@ -116,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-23T16:27:57Z",
+    "pushedAt": "2026-12-23T21:31:32Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-23T16:31:55.215Z",
-    "head": "46dc44361ac9c7dece8660de9661fefc84ea32c9",
+    "checkedAt": "2026-12-23T21:33:44.156Z",
+    "head": "1e5841c7caae899f017f334f9094cf13ff0dc6ee",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -562,11 +563,11 @@
     "live": true
   },
   "jlevy/squares": {
-    "pushedAt": "2026-12-23T16:27:12Z",
+    "pushedAt": "2026-12-23T21:30:29Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-23T16:32:18.253Z",
-    "head": "2d55be2db7ced48af719815b766f010a7387ca92",
+    "checkedAt": "2026-12-23T21:34:05.127Z",
+    "head": "396ac234f6d6a6a1849eff4190fb88e8d6e11fd8",
     "sources": [
       "README.md",
       "packing/frontier/n-011.md",
@@ -1414,11 +1415,11 @@
     "live": true
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-23T16:17:20Z",
+    "pushedAt": "2026-12-23T21:32:04Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-23T16:32:45.470Z",
-    "head": "62518e8521920e07ffacc2fd536c7e7075b4b98f",
+    "checkedAt": "2026-12-23T21:33:19.523Z",
+    "head": "ec29faf7b85facaaa67b49b53ce780d466ee1182",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
