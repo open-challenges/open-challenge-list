@@ -116,11 +116,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-22T21:24:59Z",
+    "pushedAt": "2026-12-23T01:42:02Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-22T21:26:32.702Z",
-    "head": "4388f48180fda92170711be524007f6cc0be5fb6",
+    "checkedAt": "2026-12-23T01:45:11.864Z",
+    "head": "1f9e46f858ef6537991d38d539bb541b3f49fea0",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -250,11 +250,11 @@
     ]
   },
   "cdcgov/rsv-forecast-hub": {
-    "pushedAt": "2026-12-18T02:25:41Z",
+    "pushedAt": "2026-12-22T21:36:56Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-21T10:57:29.620Z",
-    "head": "215f798285a6c50455eb777523182c713c7561a5",
+    "checkedAt": "2026-12-23T01:45:32.213Z",
+    "head": "c42cf33d479b55b3987f14f15cf3592dee355dd1",
     "sources": [
       "README.md",
       "hub-config/README.md",
@@ -268,7 +268,8 @@
       "code-of-conduct.md",
       "model-output/../target-data/README.md",
       "model-output/../model-metadata/README.md"
-    ]
+    ],
+    "live": true
   },
   "celery-web/leaf-lab": {
     "pushedAt": "2026-12-21T02:03:34Z",
@@ -1421,11 +1422,11 @@
     "live": true
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-22T21:12:40Z",
+    "pushedAt": "2026-12-23T01:43:01Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-22T21:26:50.459Z",
-    "head": "d4e112c54b0f1a8f03a2e97379d2d6dc757bac1d",
+    "checkedAt": "2026-12-23T01:44:50.653Z",
+    "head": "05de485d0755fe29abf4a0079b3fed053bcb5240",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
@@ -1466,11 +1467,11 @@
     ]
   },
   "wendystar0628/ai-all-round-bench": {
-    "pushedAt": "2026-12-22T01:04:01Z",
+    "pushedAt": "2026-12-22T17:11:50Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-22T01:21:36.844Z",
-    "head": "2dd61f4598a07bbea2a83bc7f7ab0f60b3b7acb6",
+    "checkedAt": "2026-12-23T01:45:43.896Z",
+    "head": "77f0315e89535c2416559132444c9a2b9475d900",
     "sources": [
       "README.md",
       "archives/README.md",
@@ -1490,8 +1491,8 @@
       "topics/十项全能/题面/系统架构与实现/操作系统嵌套.md",
       "topics/十项全能/README.md",
       "topics/审美全能/题面/MV设计/ヒバナ-Reloaded-MV.md",
-      "topics/审美全能/题面/卡通渲染/秋庭观星画室.md",
-      "topics/审美全能/题面/白模渲染/玻璃温室与花艺工作室.md"
+      "topics/审美全能/题面/MV设计/ヒバナ-Reloaded-MV（半曲版）.md",
+      "topics/审美全能/题面/卡通渲染/秋庭观星画室.md"
     ],
     "live": true
   },
