@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-24T08:39:56Z",
+    "pushedAt": "2026-12-24T14:44:06Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-24T08:45:45.454Z",
-    "head": "f43a7df4d01cfab59ce3e8df0e96a9d0068da1b9",
+    "checkedAt": "2026-12-24T16:26:46.130Z",
+    "head": "bed320e089d6155ca4e3e0c8bdeb26dee2c53fb0",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -233,11 +233,11 @@
     ]
   },
   "cdcgov/covid19-forecast-hub": {
-    "pushedAt": "2026-12-18T02:25:46Z",
+    "pushedAt": "2026-12-24T14:43:36Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-21T10:56:26.683Z",
-    "head": "61dc7dc7440fa6dd4e3cdf04420cdd975f55e035",
+    "checkedAt": "2026-12-24T16:27:05.279Z",
+    "head": "66b04e0701891b7e43f35d25dee4c49a436dc93e",
     "sources": [
       "README.md",
       "hub-config/README.md",
@@ -249,7 +249,8 @@
       "DISCLAIMER.md",
       "code-of-conduct.md",
       "model-output/../model-metadata/README.md"
-    ]
+    ],
+    "live": true
   },
   "cdcgov/rsv-forecast-hub": {
     "pushedAt": "2026-12-22T21:36:56Z",
@@ -563,11 +564,11 @@
     "live": true
   },
   "jlevy/squares": {
-    "pushedAt": "2026-12-24T01:32:22Z",
+    "pushedAt": "2026-12-24T14:16:36Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-24T01:53:08.045Z",
-    "head": "85f32eaf164510364c219c0e0661ccc358a1b1f7",
+    "checkedAt": "2026-12-24T16:27:23.445Z",
+    "head": "198425a41db18c886ec4af3e7826256a7cece072",
     "sources": [
       "README.md",
       "packing/frontier/n-011.md",
@@ -586,7 +587,7 @@
       "defects.md",
       "packing/campaign/ledger.md",
       "packing/campaign/agenda-map.md",
-      "packing/atlas/rendering/README.md"
+      "docs/project/research/research-2026-10-01-s-n-program-chronicle.md"
     ],
     "live": true
   },
@@ -1415,11 +1416,11 @@
     "live": true
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-24T08:33:22Z",
+    "pushedAt": "2026-12-24T16:21:05Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-24T08:46:12.825Z",
-    "head": "43b39c4508c3a8a7f89cbbf1180752187be90f43",
+    "checkedAt": "2026-12-24T16:26:25.644Z",
+    "head": "57a4c00a44d12bae4d01f3f7444b75434fb87817",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
