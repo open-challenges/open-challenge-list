@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-24T01:50:04Z",
+    "pushedAt": "2026-12-24T08:39:56Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-24T01:51:53.863Z",
-    "head": "505dcdd68471f8b5dad5a99f8394aaf8d3d61c64",
+    "checkedAt": "2026-12-24T08:45:45.454Z",
+    "head": "f43a7df4d01cfab59ce3e8df0e96a9d0068da1b9",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -516,35 +516,34 @@
     "checkedAt": "2026-10-13T23:17:25.948Z"
   },
   "ibm/assetopsbench": {
-    "pushedAt": "2026-12-21T18:29:28Z",
+    "pushedAt": "2026-12-24T07:28:28Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-21T18:54:19.976Z",
-    "head": "bcf7bbd951dcf45ceb93e49696c0d69561932ed0",
+    "checkedAt": "2026-12-24T08:46:37.006Z",
+    "head": "0b73f2ec39731d33e78cf61139af5dc46b5afc85",
     "sources": [
       "README.md",
       "docs/README.md",
-      "METRICS.md",
-      "RESEARCH_USE.md",
-      "docs/mcp-servers.md",
+      "docs/research-and-community.md",
       "docs/harbor-runtime.md",
-      "INSTRUCTIONS.md",
       "agents/stirrup_agent/README.md",
-      "docs/university-projects.md",
-      "CITATION_AUDIT.md",
-      "COVERAGE_AND_EVENTS.md",
       "CONTRIBUTING.md",
-      "docs/guideline/utterance_design_guideline.md",
-      "docs/guideline/ground_truth_design_guideline.md",
-      "docs/external-industrial-datasets.md",
+      "docs/mcp-servers.md",
+      "docs/university-projects.md",
+      "docs/public-tasks.md",
+      "docs/public-coverage.md",
       "docs/../agents/stirrup_agent/README.md",
       "docs/../CONTRIBUTING.md",
-      "docs/../SECRET_SCANNING_SETUP.md",
+      "docs/secret-scanning.md",
       "docs/acknowledgments.md",
-      "docs/../README.md"
+      "docs/../README.md",
+      "docs/public-resources/research-use.md",
+      "docs/public-resources/coverage-and-events.md",
+      "docs/public-resources/metrics.md",
+      "docs/public-resources/citation-audit.md",
+      "docs/public-resources/resource-catalog.md"
     ],
-    "live": true,
-    "liveFailedAt": "2026-12-22T21:25:34.322Z"
+    "live": true
   },
   "identitynulll/ascension": {
     "pushedAt": "2026-05-26T09:27:32Z",
@@ -1344,17 +1343,17 @@
     "head": "b24e7f5543f08069fe190e98c5c05b62ca28a074"
   },
   "teorth/optimizationproblems": {
-    "pushedAt": "2026-12-21T09:09:34Z",
+    "pushedAt": "2026-12-24T04:17:55Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-21T10:52:42.729Z",
-    "head": "5196f84308a2b310d3465a5ce19979576fbfdc22",
+    "checkedAt": "2026-12-24T08:48:06.406Z",
+    "head": "144a5078a8fff38638d0b29a8eb978769314a5c5",
     "sources": [
       "README.md",
       "CONTRIBUTING.md",
       "progress.md"
     ],
-    "liveFailedAt": "2026-12-21T18:52:46.303Z"
+    "live": true
   },
   "the-ai-alliance/geo-bench-2-leaderboard": {
     "pushedAt": "2026-12-08T00:33:34Z",
@@ -1416,11 +1415,11 @@
     "live": true
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-24T01:48:49Z",
+    "pushedAt": "2026-12-24T08:33:22Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-24T01:52:14.921Z",
-    "head": "1223800ace855fa4748deae0dbd93ca8c3aa312b",
+    "checkedAt": "2026-12-24T08:46:12.825Z",
+    "head": "43b39c4508c3a8a7f89cbbf1180752187be90f43",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
