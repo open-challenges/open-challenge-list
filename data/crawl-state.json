@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-25T01:44:42Z",
+    "pushedAt": "2026-12-25T08:46:08Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-25T01:46:04.335Z",
-    "head": "316c758f173b017d911380f11b0d1f86b72d384d",
+    "checkedAt": "2026-12-25T08:57:04.465Z",
+    "head": "b81ce8448660034dc9a5c9c0d56b02965a33f2e7",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -1303,11 +1303,11 @@
     "checkedAt": "2026-11-25T06:16:20.358Z"
   },
   "targed/shape-packing": {
-    "pushedAt": "2026-12-20T11:22:55Z",
+    "pushedAt": "2026-12-25T07:20:21Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-21T10:48:40.913Z",
-    "head": "e5d0d2c6c1e5c7d2b966c9d19807f98926cf2121",
+    "checkedAt": "2026-12-25T08:57:23.206Z",
+    "head": "741acb00a97ef4cac6e00e4275e905692b815569",
     "sources": [
       "PROBLEM.md",
       "submissions/TEMPLATE/SUBMISSION.md",
@@ -1330,7 +1330,8 @@
       "docs/06_project_history.md",
       "submissions/",
       "data/"
-    ]
+    ],
+    "live": true
   },
   "tatsu-lab/alpaca_eval": {
     "pushedAt": "2025-08-09T07:23:36Z",
@@ -1424,11 +1425,11 @@
     "live": true
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-25T01:09:58Z",
+    "pushedAt": "2026-12-25T08:55:39Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-25T01:46:22.423Z",
-    "head": "b68c47f7ba33111e3c441e7713575aa761b13add",
+    "checkedAt": "2026-12-25T08:56:42.599Z",
+    "head": "17cc78bf8452ebd1cfd525d512d97d285a6d55b5",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
@@ -1469,11 +1470,11 @@
     ]
   },
   "wendystar0628/ai-all-round-bench": {
-    "pushedAt": "2026-12-23T07:58:47Z",
+    "pushedAt": "2026-12-24T00:04:48Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-23T08:44:26.775Z",
-    "head": "194b06e7af043feaa6c0701f8fe878a8974c183b",
+    "checkedAt": "2026-12-25T08:57:31.582Z",
+    "head": "c083134787cb132a1cf887357833838cd430ae6f",
     "sources": [
       "README.md",
       "archives/README.md",
