@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-25T15:22:29Z",
+    "pushedAt": "2026-12-25T21:21:10Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-25T16:31:50.233Z",
-    "head": "22a9d941610371cbb9bfbd2619883c85bfb0283a",
+    "checkedAt": "2026-12-25T21:34:51.803Z",
+    "head": "7e49216cb5c8c3e6ef0a8e2b8acd23000e9ae99d",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -566,11 +566,11 @@
     "live": true
   },
   "jlevy/squares": {
-    "pushedAt": "2026-12-25T16:17:46Z",
+    "pushedAt": "2026-12-25T21:26:48Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-25T16:31:12.075Z",
-    "head": "f259be8078f4c3bd0d1c2128ec93dbbf298de63a",
+    "checkedAt": "2026-12-25T21:34:34.507Z",
+    "head": "cc75b654831d1e3a5bcef39f2f0e419ab4c0141b",
     "sources": [
       "README.md",
       "packing/frontier/n-011.md",
@@ -756,11 +756,11 @@
     "checkedAt": "2026-11-25T06:18:36.331Z"
   },
   "missuo/tokens": {
-    "pushedAt": "2026-12-22T15:45:12Z",
+    "pushedAt": "2026-12-23T04:52:13Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-22T15:50:20.011Z",
-    "head": "ec4e87bda0e79302ce4681a6a0d27a9ddfb3a1da",
+    "checkedAt": "2026-12-25T21:35:00.798Z",
+    "head": "e8b2c0aeb449d39f9619fabe87fe888d5fef0ab9",
     "sources": [
       "README.md",
       "docs/qoder.md",
@@ -1027,11 +1027,11 @@
     ]
   },
   "rdi-foundation/terminal-bench-leaderboard": {
-    "pushedAt": "2026-07-21T03:13:20Z",
+    "pushedAt": "2026-11-29T03:02:12Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T19:52:50.621Z",
-    "head": "1fd4b9639a32247382c40b97cb6ae7ef520b3772",
+    "checkedAt": "2026-12-25T21:35:10.065Z",
+    "head": "144cfdd217866f916239b0954be29d5038108c0c",
     "sources": [
       "README.md",
       "results/019d76c7-6d7e-7bc3-aa66-0e1d80fc0067.json",
@@ -1043,7 +1043,7 @@
       "results/019dd98c-29c2-7621-98a6-bd6622066879.json",
       "results/"
     ],
-    "liveFailedAt": "2026-12-22T07:56:13.777Z"
+    "live": true
   },
   "realchendahuang/before-you-install-t3code": {
     "pushedAt": "2026-11-26T15:08:47Z",
