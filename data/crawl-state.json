@@ -117,18 +117,25 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-26T19:40:31Z",
+    "pushedAt": "2026-12-26T21:57:00Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-26T19:42:23.363Z",
-    "head": "d253bfba9f039fe817a6c6951cf1259601d48b1c",
+    "checkedAt": "2026-12-26T23:02:05.212Z",
+    "head": "410d8cb4eefbe1004f1ec9f3595d9ba39c057c10",
     "sources": [
       "README.md",
+      "data/leagues.yaml",
       "data/outage_2026-12.csv",
+      "data/sources.yaml",
       "data/stations.yaml",
+      "data/teams.yaml",
+      "data/gates/README.md",
       "data/skiareas/README.md",
+      "docs/METHODOLOGY.md",
       "docs/DATA.md",
+      "docs/RULES.md",
       "docs/RESORTS.md",
+      "docs/SOURCES.md",
       "docs/SUBMITTING.md",
       "data/"
     ],
@@ -1296,11 +1303,11 @@
     "checkedAt": "2026-11-25T06:16:20.358Z"
   },
   "targed/shape-packing": {
-    "pushedAt": "2026-12-26T07:45:21Z",
+    "pushedAt": "2026-12-26T21:48:27Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-26T08:34:51.079Z",
-    "head": "2086cae52082d596762ff1a7a41a41641211e67e",
+    "checkedAt": "2026-12-26T23:02:26.297Z",
+    "head": "6809abcb376684f3f3d5d4f770a2bb29d250f79d",
     "sources": [
       "PROBLEM.md",
       "submissions/TEMPLATE/SUBMISSION.md",
@@ -1357,7 +1364,7 @@
       "progress.md"
     ],
     "live": true,
-    "liveFailedAt": "2026-12-25T01:45:11.050Z"
+    "liveFailedAt": "2026-12-26T23:00:50.177Z"
   },
   "the-ai-alliance/geo-bench-2-leaderboard": {
     "pushedAt": "2026-12-08T00:33:34Z",
@@ -1419,17 +1426,21 @@
     "live": true
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-26T19:40:35Z",
+    "pushedAt": "2026-12-26T22:56:47Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-26T19:41:58.105Z",
-    "head": "e852b2cffda44f7a621c460efb53b15e1ab9472a",
+    "checkedAt": "2026-12-26T23:01:46.622Z",
+    "head": "9020bc60c0546c90f33310358e27bdca404a2fe3",
     "sources": [
       "README.md",
+      "fieldnotes/README.md",
       "notes/README.md",
+      "research/README.md",
       "TRACKS.md",
       "AGENTS.md",
       "CONTRIBUTING.md",
+      "SUBMIT.md",
+      "research/AUTORESEARCH.md",
       "beat-the-surface-code.md",
       "notes/TEMPLATE.md"
     ],
