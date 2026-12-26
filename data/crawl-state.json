@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-26T01:20:17Z",
+    "pushedAt": "2026-12-26T08:32:04Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-26T01:44:33.731Z",
-    "head": "dd8ddc0222148a65a0e88c6532c156e452a18489",
+    "checkedAt": "2026-12-26T08:34:08.688Z",
+    "head": "f243d5a7ed666a26be2c3f11a9dd18260a664308",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -766,7 +766,8 @@
       "docs/qoder.md",
       "docs/cloud-sessions.md"
     ],
-    "live": true
+    "live": true,
+    "liveFailedAt": "2026-12-26T08:33:17.697Z"
   },
   "mlgroupjlu/llm-eval-survey": {
     "pushedAt": "2026-09-13T02:09:22Z",
@@ -1304,17 +1305,18 @@
     "checkedAt": "2026-11-25T06:16:20.358Z"
   },
   "targed/shape-packing": {
-    "pushedAt": "2026-12-25T07:20:21Z",
+    "pushedAt": "2026-12-26T07:45:21Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-25T08:57:23.206Z",
-    "head": "741acb00a97ef4cac6e00e4275e905692b815569",
+    "checkedAt": "2026-12-26T08:34:51.079Z",
+    "head": "2086cae52082d596762ff1a7a41a41641211e67e",
     "sources": [
       "PROBLEM.md",
       "submissions/TEMPLATE/SUBMISSION.md",
       "submissions/lyjlcbhtq_95_CIRCLE_in_QUADRANT/SUBMISSION.md",
       "submissions/lyjlcbhtq_98_3_in_RHOMBUS/SUBMISSION.md",
       "submissions/xgbtxy_15_7_in_4/SUBMISSION.md",
+      "submissions/yevmarusenko_75_RHOMBUS_in_6/SUBMISSION.md",
       "README.md",
       "docs/README.md",
       "notes/README.md",
@@ -1426,11 +1428,11 @@
     "live": true
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-25T16:17:13Z",
+    "pushedAt": "2026-12-26T08:29:04Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-25T16:31:30.331Z",
-    "head": "d548e4ba29a3e89efca565388db7544410842e0a",
+    "checkedAt": "2026-12-26T08:34:26.989Z",
+    "head": "3db8241912de9c7b5f008e819c5d1868960c946b",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
