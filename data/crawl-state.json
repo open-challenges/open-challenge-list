@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-25T21:21:10Z",
+    "pushedAt": "2026-12-26T01:20:17Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-25T21:34:51.803Z",
-    "head": "7e49216cb5c8c3e6ef0a8e2b8acd23000e9ae99d",
+    "checkedAt": "2026-12-26T01:44:33.731Z",
+    "head": "dd8ddc0222148a65a0e88c6532c156e452a18489",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -566,11 +566,11 @@
     "live": true
   },
   "jlevy/squares": {
-    "pushedAt": "2026-12-25T21:26:48Z",
+    "pushedAt": "2026-12-26T01:41:36Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-25T21:34:34.507Z",
-    "head": "cc75b654831d1e3a5bcef39f2f0e419ab4c0141b",
+    "checkedAt": "2026-12-26T01:44:13.137Z",
+    "head": "9c71cc828fd5f99d9ea640a929d1014f751386d7",
     "sources": [
       "README.md",
       "packing/frontier/n-011.md",
