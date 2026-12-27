@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-27T14:12:35Z",
+    "pushedAt": "2026-12-27T20:40:04Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-27T16:37:56.312Z",
-    "head": "487147d0cf844a3b2e383292fe9143aa4bde2bd1",
+    "checkedAt": "2026-12-27T21:00:17.064Z",
+    "head": "57191cc7b8996ee5130ef78125eaa46ff0c286bf",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -565,11 +565,11 @@
     "live": true
   },
   "jlevy/squares": {
-    "pushedAt": "2026-12-27T16:33:53Z",
+    "pushedAt": "2026-12-27T20:59:21Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-27T16:37:40.830Z",
-    "head": "738ae7d8c2f76f80a6a0262894e20b0dc7218073",
+    "checkedAt": "2026-12-27T20:59:57.971Z",
+    "head": "b8aec25803ee988232491bdb1c0112dade2635f2",
     "sources": [
       "README.md",
       "packing/frontier/n-011.md",
@@ -1076,11 +1076,11 @@
     "checkedAt": "2026-10-19T09:13:56.124Z"
   },
   "rtl-ai/silicon-arena": {
-    "pushedAt": "2026-12-27T08:26:32Z",
+    "pushedAt": "2026-12-27T20:35:05Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-27T09:26:03.240Z",
-    "head": "33e26667652dc4afc1deede1229502a982d687d6",
+    "checkedAt": "2026-12-27T21:00:39.124Z",
+    "head": "ac2429a6d75638fc0be3910860d97e690f2020a5",
     "sources": [
       "PROBLEM.md",
       "submissions/ahmad-fp-booth-floor/SUBMISSION.md",
@@ -1099,6 +1099,7 @@
       "LEADERBOARD.md",
       "mcp_bundle/README.md",
       "mcp_server/README.md",
+      "tile/README.md",
       "research/inference-002.md",
       "CONTRIBUTING.md",
       "research/challenge-contract.md",
@@ -1106,6 +1107,8 @@
       "submissions/lyjlcbhtq-firn-compass/../lyjlcbhtq-firn-dot8/SUBMISSION.md",
       "submissions/rtl-ai-baseline/../../research/challenge-contract.md",
       "integrations/rtl_dot8/README.md",
+      "research/tile-001.md",
+      "tile/BOARD.md",
       "research/roadmap.md",
       "research/measurement.md",
       "research/manufacturing.md",
@@ -1115,8 +1118,6 @@
       "skills/rtl-optimizer/SKILL.md",
       "skills/rtl-formal-verification/SKILL.md",
       "skills/asic-cost-estimator/SKILL.md",
-      "skills/ai-accelerator-research/SKILL.md",
-      "research/discovery.md",
       "submissions/"
     ],
     "live": true
@@ -1478,11 +1479,11 @@
     ]
   },
   "wendystar0628/ai-all-round-bench": {
-    "pushedAt": "2026-12-26T14:23:33Z",
+    "pushedAt": "2026-12-26T15:18:01Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-26T15:16:11.975Z",
-    "head": "26a72c4a3a875b97559dafba38a8bf7db23c0a1a",
+    "checkedAt": "2026-12-27T21:00:52.198Z",
+    "head": "29ff04e7c65e7e1a59ee73bf96d3dcbe69d784d7",
     "sources": [
       "README.md",
       "archives/README.md",
