@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-27T08:42:24Z",
+    "pushedAt": "2026-12-27T14:12:35Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-27T09:25:42.474Z",
-    "head": "04209668956ac161dcc2c59ef061dc7b99b556ff",
+    "checkedAt": "2026-12-27T16:37:56.312Z",
+    "head": "487147d0cf844a3b2e383292fe9143aa4bde2bd1",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -565,11 +565,11 @@
     "live": true
   },
   "jlevy/squares": {
-    "pushedAt": "2026-12-26T18:55:54Z",
+    "pushedAt": "2026-12-27T16:33:53Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-26T19:42:44.166Z",
-    "head": "8df48af792d2f0117776513e3a7d5136853d36e7",
+    "checkedAt": "2026-12-27T16:37:40.830Z",
+    "head": "738ae7d8c2f76f80a6a0262894e20b0dc7218073",
     "sources": [
       "README.md",
       "packing/frontier/n-011.md",
@@ -790,28 +790,31 @@
     ]
   },
   "molly554/whiteboard-ai-tutor": {
-    "pushedAt": "2026-12-27T09:20:17Z",
+    "pushedAt": "2026-12-27T13:29:01Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-27T09:25:05.145Z",
-    "head": "d9f3c7c81197f839a4dd2e8780c0ca1fade81a1c",
+    "checkedAt": "2026-12-27T16:38:19.093Z",
+    "head": "83f04ef80870121a9383944bbf28a5bacb05e195",
     "sources": [
       "README.md",
       "results/leaderboard.json",
       "results/summary.json",
       "results/summary.md",
+      "results/astra/README.md",
       "README.zh-CN.md",
+      "protocol/PROTOCOL.en.md",
       "docs/DRAWING.md",
       "protocol/DRAWING-TUTOR.md",
       "protocol/PROTOCOL.md",
-      "protocol/PROTOCOL.en.md",
-      "docs/METHOD.md",
-      "docs/REPORT.md",
-      "docs/REPORT.zh-CN.md",
       "docs/INTERACTIVE.md",
+      "docs/REPORT.md",
+      "docs/METHOD.md",
+      "docs/REPORT.zh-CN.md",
       "CHANGELOG.md",
       "ROADMAP.md",
       "CONTRIBUTING.md",
+      "results/astra/../../protocol/PROTOCOL.md",
+      "results/astra/../../protocol/PROTOCOL-v1.1-widgets.md",
       "results/"
     ],
     "live": true
@@ -1430,11 +1433,11 @@
     "live": true
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-27T02:14:04Z",
+    "pushedAt": "2026-12-27T12:54:50Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-27T02:30:49.600Z",
-    "head": "24d5e62fef98472441953b22b749d11ab505e72b",
+    "checkedAt": "2026-12-27T16:38:39.807Z",
+    "head": "9a89fa19101f89b813f153e024405e6ad23de6e9",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
