@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-26T21:57:00Z",
+    "pushedAt": "2026-12-27T02:29:45Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-26T23:02:05.212Z",
-    "head": "410d8cb4eefbe1004f1ec9f3595d9ba39c057c10",
+    "checkedAt": "2026-12-27T02:30:31.049Z",
+    "head": "ebf05f00cd41bbe65da9080ddd024b8866ebec6d",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -420,7 +420,8 @@
       "docs/ranks.md",
       "docs/additions.md"
     ],
-    "live": true
+    "live": true,
+    "liveFailedAt": "2026-12-27T02:29:36.854Z"
   },
   "ecro/embedeval": {
     "pushedAt": "2026-12-22T00:09:14Z",
@@ -1303,11 +1304,11 @@
     "checkedAt": "2026-11-25T06:16:20.358Z"
   },
   "targed/shape-packing": {
-    "pushedAt": "2026-12-26T21:48:27Z",
+    "pushedAt": "2026-12-27T01:27:49Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-26T23:02:26.297Z",
-    "head": "6809abcb376684f3f3d5d4f770a2bb29d250f79d",
+    "checkedAt": "2026-12-27T02:31:08.603Z",
+    "head": "4879b67e4c3be99d3fd89bc4c445e6ba186a54ad",
     "sources": [
       "PROBLEM.md",
       "submissions/TEMPLATE/SUBMISSION.md",
@@ -1321,12 +1322,13 @@
       "data/priority_queue.json",
       "docs/02_research_and_geometry.md",
       "CONTRIBUTING.md",
+      "docs/08_distributed_system.md",
+      "AGENTS.md",
       "docs/01_system_architecture.md",
       "docs/03_benchmarks_and_ranking.md",
       "docs/04_hpc_and_cluster_execution.md",
       "docs/05_debugging_and_testing.md",
       "docs/07_cli_and_commands.md",
-      "docs/08_distributed_system.md",
       "docs/security/shape-packing-threat-model.md",
       "docs/06_project_history.md",
       "submissions/",
@@ -1426,11 +1428,11 @@
     "live": true
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-26T22:56:47Z",
+    "pushedAt": "2026-12-27T02:14:04Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-26T23:01:46.622Z",
-    "head": "9020bc60c0546c90f33310358e27bdca404a2fe3",
+    "checkedAt": "2026-12-27T02:30:49.600Z",
+    "head": "24d5e62fef98472441953b22b749d11ab505e72b",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
