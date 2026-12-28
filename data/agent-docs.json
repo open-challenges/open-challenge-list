@@ -46,10 +46,22 @@
         "url": "https://raw.githubusercontent.com/Ecro/embedeval/HEAD/CLAUDE.md"
       }
     ],
+    "equational-theories-lean-stage2": [
+      {
+        "label": "llms.txt (site)",
+        "url": "https://competition.sair.foundation/llms.txt"
+      }
+    ],
     "google-deepmind-formal-conjectures-26b7f8cc558bf9b7": [
       {
         "label": "AGENTS.md",
         "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/HEAD/AGENTS.md"
+      }
+    ],
+    "hassanmunif-witsenhausen-leaderboard-20b0a80e03c5e29c": [
+      {
+        "label": "llms.txt (site)",
+        "url": "https://witsenhausen.org/llms.txt"
       }
     ],
     "jlevy-squares-e1438952293c25f7": [

@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-28T11:45:21Z",
+    "pushedAt": "2026-12-28T18:14:13Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-28T12:00:46.110Z",
-    "head": "101a89ffb58af475679f4351173b1db66efa85e8",
+    "checkedAt": "2026-12-28T18:56:27.290Z",
+    "head": "9abe24e829519ac67a6b94aa0f77a72cbc844e83",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -138,7 +138,8 @@
       "docs/SOURCES.md",
       "docs/SUBMITTING.md",
       "data/"
-    ]
+    ],
+    "live": true
   },
   "arcelewyn/discord": {
     "pushedAt": "2025-12-02T08:21:37Z",
@@ -1392,11 +1393,11 @@
     "head": "b24e7f5543f08069fe190e98c5c05b62ca28a074"
   },
   "teorth/optimizationproblems": {
-    "pushedAt": "2026-12-27T20:49:37Z",
+    "pushedAt": "2026-12-28T09:12:50Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-28T01:00:31.647Z",
-    "head": "cf8f9a10cc317af6b0da7387edc5b7a068c6388b",
+    "checkedAt": "2026-12-28T18:58:17.101Z",
+    "head": "0a990b535e383cc3220d76bac04589ca287f1093",
     "sources": [
       "README.md",
       "CONTRIBUTING.md",
