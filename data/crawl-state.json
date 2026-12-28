@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-28T00:57:09Z",
+    "pushedAt": "2026-12-28T07:50:03Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-28T00:58:53.580Z",
-    "head": "587936c221c86a438053ee4e04ff9b6241838a05",
+    "checkedAt": "2026-12-28T08:00:44.410Z",
+    "head": "efda386287df64e6748587320a60acf794dcf943",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -408,11 +408,11 @@
     "checkedAt": "2026-12-21T10:57:01.730Z"
   },
   "dronperminov/fastmatrixmultiplication": {
-    "pushedAt": "2026-12-23T20:16:32Z",
+    "pushedAt": "2026-12-26T15:54:03Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-25T16:32:08.272Z",
-    "head": "441aea55ff2aad364cc2cee7e0d1d77012af6bd6",
+    "checkedAt": "2026-12-28T08:02:46.445Z",
+    "head": "acc86862eef69fc63df4fdbf93be3dc3d5bf0b0c",
     "sources": [
       "README.md",
       "CHANGELOG.md",
@@ -420,8 +420,7 @@
       "docs/ranks.md",
       "docs/additions.md"
     ],
-    "live": true,
-    "liveFailedAt": "2026-12-27T02:29:36.854Z"
+    "live": true
   },
   "ecro/embedeval": {
     "pushedAt": "2026-12-22T00:09:14Z",
@@ -565,11 +564,11 @@
     "live": true
   },
   "jlevy/squares": {
-    "pushedAt": "2026-12-28T00:26:00Z",
+    "pushedAt": "2026-12-28T06:57:18Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-28T00:59:12.445Z",
-    "head": "cd7d18918c877cb7a30e1f86de7d469c5cbd3515",
+    "checkedAt": "2026-12-28T08:01:07.320Z",
+    "head": "ac303ae4aff3e0636fd167351096d3ccdecbae0a",
     "sources": [
       "README.md",
       "packing/frontier/n-011.md",
@@ -1533,13 +1532,14 @@
     "checkedAt": "2026-11-26T05:21:19.874Z"
   },
   "zhaoyiyidan/modded-nanogpt-npu": {
-    "pushedAt": "2026-12-12T12:44:30Z",
+    "pushedAt": "2026-12-28T06:10:33Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-14T19:44:21.379Z",
-    "head": "c0b19218f6cea1b179a82985f3a91f608e4d69a0",
+    "checkedAt": "2026-12-28T08:02:30.561Z",
+    "head": "5f125f0e4a9c229d4abde81c9efde78c7fd0948f",
     "sources": [
       "README.md"
-    ]
+    ],
+    "live": true
   }
 }
