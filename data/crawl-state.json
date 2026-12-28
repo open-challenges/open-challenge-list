@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-27T20:40:04Z",
+    "pushedAt": "2026-12-28T00:57:09Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-27T21:00:17.064Z",
-    "head": "57191cc7b8996ee5130ef78125eaa46ff0c286bf",
+    "checkedAt": "2026-12-28T00:58:53.580Z",
+    "head": "587936c221c86a438053ee4e04ff9b6241838a05",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -565,11 +565,11 @@
     "live": true
   },
   "jlevy/squares": {
-    "pushedAt": "2026-12-27T20:59:21Z",
+    "pushedAt": "2026-12-28T00:26:00Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-27T20:59:57.971Z",
-    "head": "b8aec25803ee988232491bdb1c0112dade2635f2",
+    "checkedAt": "2026-12-28T00:59:12.445Z",
+    "head": "cd7d18918c877cb7a30e1f86de7d469c5cbd3515",
     "sources": [
       "README.md",
       "packing/frontier/n-011.md",
@@ -1254,7 +1254,8 @@
       "starRUA/eval_files/robot_tasks/README.md",
       "starRUA/eval_files/general_capabilities/README.md"
     ],
-    "live": true
+    "live": true,
+    "liveFailedAt": "2026-12-28T00:57:59.082Z"
   },
   "sunblaze-ucb/cybergym": {
     "pushedAt": "2026-08-28T04:34:55Z",
@@ -1361,18 +1362,17 @@
     "head": "b24e7f5543f08069fe190e98c5c05b62ca28a074"
   },
   "teorth/optimizationproblems": {
-    "pushedAt": "2026-12-24T04:17:55Z",
+    "pushedAt": "2026-12-27T20:49:37Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-24T08:48:06.406Z",
-    "head": "144a5078a8fff38638d0b29a8eb978769314a5c5",
+    "checkedAt": "2026-12-28T01:00:31.647Z",
+    "head": "cf8f9a10cc317af6b0da7387edc5b7a068c6388b",
     "sources": [
       "README.md",
       "CONTRIBUTING.md",
       "progress.md"
     ],
-    "live": true,
-    "liveFailedAt": "2026-12-26T23:00:50.177Z"
+    "live": true
   },
   "the-ai-alliance/geo-bench-2-leaderboard": {
     "pushedAt": "2026-12-08T00:33:34Z",
