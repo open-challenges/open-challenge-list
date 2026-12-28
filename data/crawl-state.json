@@ -30,7 +30,7 @@
     "pushedAt": "2026-06-08T19:34:24Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T05:35:36.471Z",
+    "checkedAt": "2026-12-28T11:59:36.435Z",
     "head": "9408b67e55455b0393f008b1fc2aca7d0904155b",
     "sources": [
       "README.md",
@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-28T07:50:03Z",
+    "pushedAt": "2026-12-28T11:45:21Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-28T08:00:44.410Z",
-    "head": "efda386287df64e6748587320a60acf794dcf943",
+    "checkedAt": "2026-12-28T12:00:46.110Z",
+    "head": "101a89ffb58af475679f4351173b1db66efa85e8",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -138,8 +138,7 @@
       "docs/SOURCES.md",
       "docs/SUBMITTING.md",
       "data/"
-    ],
-    "live": true
+    ]
   },
   "arcelewyn/discord": {
     "pushedAt": "2025-12-02T08:21:37Z",
@@ -180,11 +179,11 @@
     ]
   },
   "bichengwang/rl-pricing": {
-    "pushedAt": "2026-12-24T17:32:30Z",
+    "pushedAt": "2026-12-25T04:18:29Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-24T21:30:52.158Z",
-    "head": "f1e5050c904a36029f4e0c1f9e01b1ef125c0461",
+    "checkedAt": "2026-12-28T11:54:55.845Z",
+    "head": "b4b46af3e539a4a615d8d94b4ded3e9c618b1671",
     "sources": [
       "README.md",
       ".plan/README.md",
@@ -214,15 +213,14 @@
       ".plan/v2.md",
       ".plan/paper-v2.md",
       "leaderboard/"
-    ],
-    "live": true
+    ]
   },
   "cdcepi/flusight-forecast-hub": {
-    "pushedAt": "2026-12-18T20:06:28Z",
+    "pushedAt": "2026-12-27T15:21:24Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-21T10:55:35.880Z",
-    "head": "6218ff52b7a0cb607d20fdc3ec0f04eb7c6df98b",
+    "checkedAt": "2026-12-28T11:57:10.446Z",
+    "head": "6757d7b6ea547088133c1ee5708bcd7cc43d29d0",
     "sources": [
       "README.md",
       "auxiliary-data/README.md",
@@ -234,11 +232,11 @@
     ]
   },
   "cdcgov/covid19-forecast-hub": {
-    "pushedAt": "2026-12-24T14:43:36Z",
+    "pushedAt": "2026-12-28T09:52:46Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-24T16:27:05.279Z",
-    "head": "66b04e0701891b7e43f35d25dee4c49a436dc93e",
+    "checkedAt": "2026-12-28T11:58:04.331Z",
+    "head": "fb959be71aeab540954b1a39375b7af6bc1df7b4",
     "sources": [
       "README.md",
       "hub-config/README.md",
@@ -250,15 +248,14 @@
       "DISCLAIMER.md",
       "code-of-conduct.md",
       "model-output/../model-metadata/README.md"
-    ],
-    "live": true
+    ]
   },
   "cdcgov/rsv-forecast-hub": {
-    "pushedAt": "2026-12-22T21:36:56Z",
+    "pushedAt": "2026-12-26T23:35:39Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-23T01:45:32.213Z",
-    "head": "c42cf33d479b55b3987f14f15cf3592dee355dd1",
+    "checkedAt": "2026-12-28T11:59:03.288Z",
+    "head": "427718cdec88441324c00c08f72a02294d263e2d",
     "sources": [
       "README.md",
       "hub-config/README.md",
@@ -272,15 +269,14 @@
       "code-of-conduct.md",
       "model-output/../target-data/README.md",
       "model-output/../model-metadata/README.md"
-    ],
-    "live": true
+    ]
   },
   "celery-web/leaf-lab": {
-    "pushedAt": "2026-12-21T02:03:34Z",
+    "pushedAt": "2026-12-24T04:12:47Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-21T10:48:51.069Z",
-    "head": "19fc20eabede192eade2775d7fb0d573597e59dc",
+    "checkedAt": "2026-12-28T11:47:55.594Z",
+    "head": "7caf7e291c590dfd702faf025ea3a898c600970d",
     "sources": [
       "PROBLEM.md",
       "README.md",
@@ -299,16 +295,16 @@
     "checkedAt": "2026-11-26T05:21:16.449Z"
   },
   "cjmellor/level-up": {
-    "pushedAt": "2026-12-14T16:12:02Z",
+    "pushedAt": "2026-12-21T16:11:59Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "none",
-    "checkedAt": "2026-12-14T19:34:58.850Z"
+    "checkedAt": "2026-12-28T11:51:12.188Z"
   },
   "cloud-cv/evalai": {
-    "pushedAt": "2026-12-21T09:10:19Z",
+    "pushedAt": "2026-12-27T20:06:57Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "none",
-    "checkedAt": "2026-12-21T10:50:07.326Z"
+    "checkedAt": "2026-12-28T11:49:19.558Z"
   },
   "cporter202/scraping-apis-for-devs": {
     "pushedAt": "2026-10-20T04:13:01Z",
@@ -320,7 +316,7 @@
     "pushedAt": "2026-11-29T06:37:06Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-29T11:10:59.300Z",
+    "checkedAt": "2026-12-28T11:55:31.365Z",
     "head": "80ed882d2a2352529f5be06672459cedf856c1eb",
     "sources": [
       "README.md",
@@ -343,8 +339,7 @@
       "docs/research/community-family588-review.md",
       "docs/research/community-family533-review.md",
       "docs/research/community-pr531-review.md"
-    ],
-    "live": true
+    ]
   },
   "cybertronai/sutro-problems": {
     "pushedAt": "2026-12-14T05:17:24Z",
@@ -465,7 +460,7 @@
     "pushedAt": "2026-10-15T04:07:55Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T05:24:22.413Z",
+    "checkedAt": "2026-12-28T11:54:26.463Z",
     "head": "609a664e81f46e03731600bd7bd9f1b7a61257c5",
     "sources": [
       "README.md",
@@ -477,11 +472,11 @@
     ]
   },
   "google-deepmind/formal-conjectures": {
-    "pushedAt": "2026-12-23T08:38:01Z",
+    "pushedAt": "2026-12-28T01:01:23Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-23T08:44:14.009Z",
-    "head": "32365805eca6bea4a0d985ee16b065fe60eb5d6e",
+    "checkedAt": "2026-12-28T11:50:45.642Z",
+    "head": "017f9f77ee753c7a00de0171c9f73a19832b4e89",
     "sources": [
       "README.md",
       "FormalConjecturesFrontier/README.md",
@@ -490,8 +485,7 @@
       "CONTRIBUTING.md",
       "FormalConjecturesFrontier/../CONTRIBUTING.md",
       "FormalConjecturesTest/../CONTRIBUTING.md"
-    ],
-    "live": true
+    ]
   },
   "google-research/weatherbench2": {
     "pushedAt": "2026-11-17T11:47:03Z",
@@ -510,6 +504,24 @@
       "inference-engine-codegolf/README.md",
       "rust-compiler-speedup/README.md",
       "wasm-render/README.md"
+    ]
+  },
+  "hassanmunif/witsenhausen-leaderboard": {
+    "pushedAt": "2026-12-27T02:51:10Z",
+    "fingerprint": "a0f0ccb7f37eb7e2",
+    "verdict": "competition",
+    "checkedAt": "2026-12-28T11:59:51.632Z",
+    "head": "a097895bb8e5f53a2ee3accabd3a810fcb40389b",
+    "sources": [
+      "README.md",
+      "data/bounds.json",
+      "data/bounds_literature.json",
+      "data/literature.json",
+      "data/news.json",
+      "data/settings.json",
+      "data/site.json",
+      "data/theory.json",
+      "data/"
     ]
   },
   "hschindele/gmaapp": {
@@ -601,7 +613,7 @@
     "pushedAt": "2026-09-28T21:46:14Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T05:15:28.038Z",
+    "checkedAt": "2026-12-28T11:48:46.682Z",
     "head": "4ea6b937337a4889b8cfe3f38a93d120048d8f71",
     "sources": [
       "README.md",
@@ -624,7 +636,7 @@
     "pushedAt": "2026-11-22T15:44:31Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T05:35:26.915Z",
+    "checkedAt": "2026-12-28T11:59:13.746Z",
     "head": "e1c88a2826c860b20d38bd34688ccd312790b6e6",
     "sources": [
       "README.md",
@@ -632,11 +644,11 @@
     ]
   },
   "layr-labs/ecdsafail-challenge": {
-    "pushedAt": "2026-12-21T01:52:43Z",
+    "pushedAt": "2026-12-28T07:56:35Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-21T10:55:07.205Z",
-    "head": "1d3bf2b69ff92dc75cfe005d8c16931391915668",
+    "checkedAt": "2026-12-28T11:56:48.384Z",
+    "head": "a9e814a216f4c1683667354e23712a5cf8ed4fbc",
     "sources": [
       "README.md",
       "results.tsv"
@@ -690,7 +702,7 @@
     "pushedAt": "2024-08-23T20:09:41Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T05:26:37.783Z",
+    "checkedAt": "2026-12-28T11:56:13.276Z",
     "head": "1c71762818d7002ef0e6d6eb09733a4b5e1dbf66",
     "sources": [
       "README.md"
@@ -706,7 +718,7 @@
     "pushedAt": "2026-08-18T13:42:00Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T05:37:00.493Z",
+    "checkedAt": "2026-12-28T12:00:22.206Z",
     "head": "7fc74529926e8d7c71996154323441f719051931",
     "sources": [
       "README.md",
@@ -739,7 +751,7 @@
     "pushedAt": "2026-10-14T05:05:20Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T05:31:46.870Z",
+    "checkedAt": "2026-12-28T11:56:27.968Z",
     "head": "f71232985b8a2edd2e2b57cc751f679c2f2b51b7",
     "sources": [
       "README.md",
@@ -754,18 +766,16 @@
     "checkedAt": "2026-11-25T06:18:36.331Z"
   },
   "missuo/tokens": {
-    "pushedAt": "2026-12-23T04:52:13Z",
+    "pushedAt": "2026-12-26T08:47:04Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-25T21:35:00.798Z",
-    "head": "e8b2c0aeb449d39f9619fabe87fe888d5fef0ab9",
+    "checkedAt": "2026-12-28T11:51:30.159Z",
+    "head": "e414d5708b85e8b0a4d5c1bc35e80184569d4e71",
     "sources": [
       "README.md",
       "docs/qoder.md",
       "docs/cloud-sessions.md"
-    ],
-    "live": true,
-    "liveFailedAt": "2026-12-26T08:33:17.697Z"
+    ]
   },
   "mlgroupjlu/llm-eval-survey": {
     "pushedAt": "2026-09-13T02:09:22Z",
@@ -774,11 +784,11 @@
     "checkedAt": "2026-10-13T23:04:09.588Z"
   },
   "model-checking/verify-rust-std": {
-    "pushedAt": "2026-12-20T22:44:53Z",
+    "pushedAt": "2026-12-24T02:24:09Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-21T10:53:30.319Z",
-    "head": "3211836afd7bc9c047ce2a4e3461de6b1ebb42cd",
+    "checkedAt": "2026-12-28T11:53:49.318Z",
+    "head": "583ec8f9c7766fcd435cc62d2a89f1fb235d1afe",
     "sources": [
       "README.md",
       "kmir-proofs/README.md",
@@ -841,7 +851,7 @@
     "pushedAt": "2026-11-27T00:14:18Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-27T00:18:59.182Z",
+    "checkedAt": "2026-12-28T11:48:15.826Z",
     "head": "b050fa3b6ff3bdec897d8fd737be4a2798bf7951",
     "sources": [
       "PROBLEM.md",
@@ -892,7 +902,7 @@
     "pushedAt": "2026-11-30T06:31:05Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-30T10:35:58.027Z",
+    "checkedAt": "2026-12-28T11:47:43.345Z",
     "head": "c656ca4f9822647a857d2c0da521c7db1cc58787",
     "sources": [
       "PROBLEM.md",
@@ -901,14 +911,13 @@
       "README.md",
       "AGENTS.md",
       "submissions/"
-    ],
-    "live": true
+    ]
   },
   "openai/mle-bench": {
-    "pushedAt": "2026-12-09T12:26:56Z",
+    "pushedAt": "2026-12-22T19:22:42Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-09T12:42:42.952Z",
+    "checkedAt": "2026-12-28T11:49:57.894Z",
     "head": "3f3a50b15ed3a7362562dd3153bae373dde8f4d5",
     "sources": [
       "README.md",
@@ -917,8 +926,7 @@
       "extras/README.md",
       "runs/README.md",
       "experiments/familiarity/README.md"
-    ],
-    "live": true
+    ]
   },
   "opengenerativeai/llm-colosseum": {
     "pushedAt": "2025-03-21T10:35:26Z",
@@ -970,10 +978,10 @@
     ]
   },
   "proximafusion/constellaration": {
-    "pushedAt": "2026-12-18T14:39:38Z",
+    "pushedAt": "2026-12-28T07:01:13Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-18T17:54:21.947Z",
+    "checkedAt": "2026-12-28T11:57:20.367Z",
     "head": "8c54bed69fea58b135209cf92111d0c3b197c120",
     "sources": [
       "README.md",
@@ -982,8 +990,7 @@
       "leaderboard/space.evaluator.md",
       "leaderboard/space.leaderboard.md",
       "leaderboard/"
-    ],
-    "live": true
+    ]
   },
   "qlabs-eng/noise": {
     "pushedAt": "2026-12-17T16:38:04Z",
@@ -1017,7 +1024,7 @@
     "pushedAt": "2026-11-21T06:42:46Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T05:37:43.964Z",
+    "checkedAt": "2026-12-28T12:01:00.900Z",
     "head": "f75201ee7b3ba3779d6266772e3021a4a2b50050",
     "sources": [
       "README.md",
@@ -1060,6 +1067,32 @@
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "none",
     "checkedAt": "2026-11-30T14:01:12.093Z"
+  },
+  "realmatthewhsu/folkbench-mcp": {
+    "pushedAt": "2026-12-25T05:43:35Z",
+    "fingerprint": "a0f0ccb7f37eb7e2",
+    "verdict": "competition",
+    "checkedAt": "2026-12-28T11:51:40.354Z",
+    "head": "ed15bfe7dbaeee8b1f576722da1f8f4b3668073e",
+    "sources": [
+      "README.md",
+      "docs/ai-api-relays.md",
+      "README.en.md",
+      "README.zh-Hant.md",
+      "README.es.md",
+      "README.de.md",
+      "README.pt.md",
+      "README.fr.md",
+      "README.ru.md",
+      "README.ja.md",
+      "README.ko.md",
+      "README.id.md",
+      "README.vi.md",
+      "docs/clients.md",
+      "skills/folkbench-daily/SKILL.md",
+      "skills/folkbench-compare/SKILL.md",
+      "skills/folkbench-research/SKILL.md"
+    ]
   },
   "recursive-org/first-steps-toward-automated-ai-research": {
     "pushedAt": "2026-06-11T07:57:36Z",
@@ -1131,7 +1164,7 @@
     "pushedAt": "2026-08-27T18:30:50Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T05:32:04.805Z",
+    "checkedAt": "2026-12-28T11:58:13.469Z",
     "head": "817a4653bf762584931d49c6714c9fcfab7df66a",
     "sources": [
       "README.md",
@@ -1146,7 +1179,7 @@
     "pushedAt": "2026-09-17T15:14:22Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T18:33:17.138Z",
+    "checkedAt": "2026-12-28T11:58:32.962Z",
     "head": "940f0a2ead23ef70ab1387edabb347e629111edd",
     "sources": [
       "README.md",
@@ -1195,11 +1228,11 @@
     "live": true
   },
   "satisfyinglycute/solve-overnight": {
-    "pushedAt": "2026-12-23T14:46:18Z",
+    "pushedAt": "2026-12-24T00:10:36Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-23T16:32:56.085Z",
-    "head": "3e4e86d6cf427992ac2b83bd1d4c1e5d8f80bbab",
+    "checkedAt": "2026-12-28T11:48:03.486Z",
+    "head": "7d793c3084d9ca0fcac3cd9ecd22a28d4acf167d",
     "sources": [
       "PROBLEM.md",
       "submissions/solve-overnight/SUBMISSION.md",
@@ -1211,14 +1244,13 @@
       "SKILL.md",
       "CONTRIBUTING.md",
       "submissions/"
-    ],
-    "live": true
+    ]
   },
   "scrollprize/villa": {
-    "pushedAt": "2026-12-21T10:40:30Z",
+    "pushedAt": "2026-12-28T11:08:07Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "none",
-    "checkedAt": "2026-12-21T10:53:03.849Z"
+    "checkedAt": "2026-12-28T11:53:24.892Z"
   },
   "seblague/chess-challenge": {
     "pushedAt": "2024-05-23T05:47:00Z",
@@ -1260,7 +1292,7 @@
     "pushedAt": "2026-08-28T04:34:55Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T05:20:51.619Z",
+    "checkedAt": "2026-12-28T11:50:51.863Z",
     "head": "c6fe2027d39471375920b92cf1025e23a99ffda5",
     "sources": [
       "README.md",
@@ -1278,7 +1310,7 @@
     "pushedAt": "2026-08-25T11:47:44Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T05:21:04.535Z",
+    "checkedAt": "2026-12-28T11:51:03.170Z",
     "head": "c4b8395854fe0752eef435b44f140366efd44d8e",
     "sources": [
       "README.md",
@@ -1310,11 +1342,11 @@
     "checkedAt": "2026-11-25T06:16:20.358Z"
   },
   "targed/shape-packing": {
-    "pushedAt": "2026-12-27T09:19:49Z",
+    "pushedAt": "2026-12-27T12:19:56Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-27T09:25:23.837Z",
-    "head": "14c6b2595fc91622dae37840fa1adf6a3858906c",
+    "checkedAt": "2026-12-28T11:47:28.956Z",
+    "head": "6c8171dab3b3457109f1a9b4f2f8acdc8e213ee7",
     "sources": [
       "PROBLEM.md",
       "submissions/TEMPLATE/SUBMISSION.md",
@@ -1339,14 +1371,13 @@
       "docs/06_project_history.md",
       "submissions/",
       "data/"
-    ],
-    "live": true
+    ]
   },
   "tatsu-lab/alpaca_eval": {
     "pushedAt": "2025-08-09T07:23:36Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T05:17:53.136Z",
+    "checkedAt": "2026-12-28T11:49:35.326Z",
     "head": "cd543a149df89434d8a54582c0151c0b945c3d20",
     "sources": [
       "README.md",
@@ -1374,11 +1405,11 @@
     "live": true
   },
   "the-ai-alliance/geo-bench-2-leaderboard": {
-    "pushedAt": "2026-12-08T00:33:34Z",
+    "pushedAt": "2026-12-24T01:45:26Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-14T19:43:32.882Z",
-    "head": "4455b464dcce2b887bb7caec6c2c2d36df0cdae1",
+    "checkedAt": "2026-12-28T12:00:00.008Z",
+    "head": "2fd647c76fb2c16f7ca58920729ff9e0610f3d0b",
     "sources": [
       "README.md"
     ]
@@ -1387,7 +1418,7 @@
     "pushedAt": "2024-02-01T21:24:47Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T05:19:30.220Z",
+    "checkedAt": "2026-12-28T11:50:26.575Z",
     "head": "281f47424d58844b167ccbe41d9829c1f77689f8",
     "sources": [
       "README.md",
@@ -1404,10 +1435,10 @@
     "checkedAt": "2026-10-13T23:04:39.593Z"
   },
   "tony-montemuro/smb-website": {
-    "pushedAt": "2026-08-19T23:24:41Z",
+    "pushedAt": "2026-12-22T02:56:43Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "none",
-    "checkedAt": "2026-11-26T05:35:52.246Z"
+    "checkedAt": "2026-12-28T12:00:11.212Z"
   },
   "trishullab/putnambench": {
     "pushedAt": "2026-10-07T13:06:18Z",
@@ -1433,11 +1464,11 @@
     "live": true
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-27T12:54:50Z",
+    "pushedAt": "2026-12-28T11:45:46Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-27T16:38:39.807Z",
-    "head": "9a89fa19101f89b813f153e024405e6ad23de6e9",
+    "checkedAt": "2026-12-28T11:57:41.663Z",
+    "head": "c3d6ccb7c11a64effc9adc8386c11a10fad9f713",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
@@ -1450,8 +1481,7 @@
       "research/AUTORESEARCH.md",
       "beat-the-surface-code.md",
       "notes/TEMPLATE.md"
-    ],
-    "live": true
+    ]
   },
   "vchitect/vbench": {
     "pushedAt": "2026-08-21T15:28:08Z",
@@ -1469,7 +1499,7 @@
     "pushedAt": "2024-08-11T20:53:38Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-11-26T05:22:28.008Z",
+    "checkedAt": "2026-12-28T11:53:07.626Z",
     "head": "b2c0d46c2971dcbfe71e26087b6d231998bb91c2",
     "sources": [
       "README.md",
