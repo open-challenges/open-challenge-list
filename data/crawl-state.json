@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-28T18:14:13Z",
+    "pushedAt": "2026-12-29T01:27:03Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-28T18:56:27.290Z",
-    "head": "9abe24e829519ac67a6b94aa0f77a72cbc844e83",
+    "checkedAt": "2026-12-29T02:22:42.540Z",
+    "head": "1468b53daa0b5bc84c3f2d2c7de204708bde46f3",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -180,11 +180,11 @@
     ]
   },
   "bichengwang/rl-pricing": {
-    "pushedAt": "2026-12-25T04:18:29Z",
+    "pushedAt": "2026-12-29T02:17:39Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-28T11:54:55.845Z",
-    "head": "b4b46af3e539a4a615d8d94b4ded3e9c618b1671",
+    "checkedAt": "2026-12-29T02:22:19.747Z",
+    "head": "2e07aa7e401456d4d6bb3034de52c0dcba4dda05",
     "sources": [
       "README.md",
       ".plan/README.md",
@@ -214,7 +214,8 @@
       ".plan/v2.md",
       ".plan/paper-v2.md",
       "leaderboard/"
-    ]
+    ],
+    "live": true
   },
   "cdcepi/flusight-forecast-hub": {
     "pushedAt": "2026-12-27T15:21:24Z",
@@ -233,11 +234,11 @@
     ]
   },
   "cdcgov/covid19-forecast-hub": {
-    "pushedAt": "2026-12-28T09:52:46Z",
+    "pushedAt": "2026-12-29T01:25:50Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-28T11:58:04.331Z",
-    "head": "fb959be71aeab540954b1a39375b7af6bc1df7b4",
+    "checkedAt": "2026-12-29T02:23:03.229Z",
+    "head": "647465fcdd8de708d3842bff4393cd581db9679a",
     "sources": [
       "README.md",
       "hub-config/README.md",
@@ -249,14 +250,15 @@
       "DISCLAIMER.md",
       "code-of-conduct.md",
       "model-output/../model-metadata/README.md"
-    ]
+    ],
+    "live": true
   },
   "cdcgov/rsv-forecast-hub": {
-    "pushedAt": "2026-12-26T23:35:39Z",
+    "pushedAt": "2026-12-29T01:22:49Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-28T11:59:03.288Z",
-    "head": "427718cdec88441324c00c08f72a02294d263e2d",
+    "checkedAt": "2026-12-29T02:23:23.589Z",
+    "head": "6abd2e43452e43fdd3fd51f8c396cb0dea9c26a8",
     "sources": [
       "README.md",
       "hub-config/README.md",
@@ -270,7 +272,8 @@
       "code-of-conduct.md",
       "model-output/../target-data/README.md",
       "model-output/../model-metadata/README.md"
-    ]
+    ],
+    "live": true
   },
   "celery-web/leaf-lab": {
     "pushedAt": "2026-12-24T04:12:47Z",
