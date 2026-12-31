@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-31T13:18:54Z",
+    "pushedAt": "2026-12-31T21:34:14Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-31T15:44:15.933Z",
-    "head": "46038b1eab76501c9565c4fedf0c171d01ea4923",
+    "checkedAt": "2026-12-31T21:52:00.331Z",
+    "head": "219dfec280d56765f6582dcb66d67d2114fe5875",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -582,11 +582,11 @@
     "live": true
   },
   "jlevy/squares": {
-    "pushedAt": "2026-12-30T11:46:31Z",
+    "pushedAt": "2026-12-31T19:50:16Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-30T11:48:00.450Z",
-    "head": "6f197db66b5a4a1fd10d672e0c3de64f280dc1d1",
+    "checkedAt": "2026-12-31T21:52:15.593Z",
+    "head": "2df43bf2a52335c9b52d4f938abaf8bf3a1bd448",
     "sources": [
       "README.md",
       "packing/frontier/n-011.md",
@@ -1398,11 +1398,11 @@
     "head": "b24e7f5543f08069fe190e98c5c05b62ca28a074"
   },
   "teorth/optimizationproblems": {
-    "pushedAt": "2026-12-30T16:30:14Z",
+    "pushedAt": "2026-12-31T17:15:46Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-30T19:28:49.940Z",
-    "head": "fb28f7ffa7eb629918cc98826977ccc184fffd47",
+    "checkedAt": "2026-12-31T21:53:50.013Z",
+    "head": "7ae97081fe22dddf0032de7b07a399c08e6e44ae",
     "sources": [
       "README.md",
       "CONTRIBUTING.md",
@@ -1515,11 +1515,11 @@
     ]
   },
   "wendystar0628/ai-all-round-bench": {
-    "pushedAt": "2026-12-31T15:14:53Z",
+    "pushedAt": "2026-12-31T19:35:12Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-31T15:43:59.771Z",
-    "head": "cf6644858e3f1d4a631a3c22bd5886bbd307824d",
+    "checkedAt": "2026-12-31T21:52:24.061Z",
+    "head": "868b0acf22de649107511aa4087a06fd2ef87ba5",
     "sources": [
       "README.md",
       "archives/README.md",
