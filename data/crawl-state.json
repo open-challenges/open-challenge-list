@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-30T19:25:57Z",
+    "pushedAt": "2026-12-30T21:54:25Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-30T19:27:27.039Z",
-    "head": "f9899485b5bdb45facf120fce58cea586edaa5a2",
+    "checkedAt": "2026-12-31T00:40:46.989Z",
+    "head": "a246fb0bd9a9f893222b027eb00dcbb344fb92f0",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -407,11 +407,11 @@
     "checkedAt": "2026-12-21T10:57:01.730Z"
   },
   "dronperminov/fastmatrixmultiplication": {
-    "pushedAt": "2026-12-29T17:35:38Z",
+    "pushedAt": "2026-12-30T11:22:02Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-29T17:57:55.624Z",
-    "head": "b057f88cf010e80ec2b81e48de3d39a96c2f856f",
+    "checkedAt": "2026-12-31T00:41:01.933Z",
+    "head": "0c8ebc335fdf9a01a11aa85d78f226d7652d98f2",
     "sources": [
       "README.md",
       "CHANGELOG.md",
@@ -419,8 +419,7 @@
       "docs/ranks.md",
       "docs/additions.md"
     ],
-    "live": true,
-    "liveFailedAt": "2026-12-29T23:29:06.440Z"
+    "live": true
   },
   "ecro/embedeval": {
     "pushedAt": "2026-12-22T00:09:14Z",
@@ -537,11 +536,11 @@
     "checkedAt": "2026-10-13T23:17:25.948Z"
   },
   "ibm/assetopsbench": {
-    "pushedAt": "2026-12-24T07:28:28Z",
+    "pushedAt": "2026-12-30T04:39:45Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-24T08:46:37.006Z",
-    "head": "0b73f2ec39731d33e78cf61139af5dc46b5afc85",
+    "checkedAt": "2026-12-31T00:41:19.217Z",
+    "head": "7edfb0dafb33526c6b6c2531e4c419abb7dd32e8",
     "sources": [
       "README.md",
       "docs/README.md",
@@ -553,6 +552,7 @@
       "docs/university-projects.md",
       "docs/public-tasks.md",
       "docs/public-coverage.md",
+      "docs/mcp-tool.md",
       "docs/../agents/stirrup_agent/README.md",
       "docs/../CONTRIBUTING.md",
       "docs/secret-scanning.md",
@@ -561,8 +561,7 @@
       "docs/public-resources/research-use.md",
       "docs/public-resources/coverage-and-events.md",
       "docs/public-resources/metrics.md",
-      "docs/public-resources/citation-audit.md",
-      "docs/public-resources/resource-catalog.md"
+      "docs/public-resources/citation-audit.md"
     ],
     "live": true
   },
@@ -1470,11 +1469,11 @@
     "live": true
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2026-12-30T11:42:02Z",
+    "pushedAt": "2026-12-31T00:38:24Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-30T11:48:24.075Z",
-    "head": "8ee86ec68fa3d8978afd11361f02f74481d87839",
+    "checkedAt": "2026-12-31T00:40:28.195Z",
+    "head": "96c32be611a4ade7ce812aaf3c544dbfdc434854",
     "sources": [
       "README.md",
       "fieldnotes/README.md",

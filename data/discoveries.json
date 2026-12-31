@@ -1,14 +1,12 @@
 {
-  "fetchedAt": "2026-12-25T21:35:33.171Z",
+  "fetchedAt": "2026-12-31T00:41:41.925Z",
   "totals": {
     "results": 4677,
     "projects": 3496
   },
   "days": {
-    "2026-12-25": 244,
-    "2026-12-24": 6
+    "2026-12-25": 244
   },
-  "partial": true,
   "items": [
     {
       "source": "palomar",
