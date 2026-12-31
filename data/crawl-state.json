@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2026-12-30T21:54:25Z",
+    "pushedAt": "2026-12-31T07:18:02Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-31T00:40:46.989Z",
-    "head": "a246fb0bd9a9f893222b027eb00dcbb344fb92f0",
+    "checkedAt": "2026-12-31T07:20:45.757Z",
+    "head": "e35fe91404019f5fe81eeb9b4cb0a54b520baf1a",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -490,7 +490,7 @@
       "FormalConjecturesFrontier/../CONTRIBUTING.md",
       "FormalConjecturesTest/../CONTRIBUTING.md"
     ],
-    "liveFailedAt": "2026-12-30T03:43:30.131Z"
+    "liveFailedAt": "2026-12-31T07:19:48.893Z"
   },
   "google-research/weatherbench2": {
     "pushedAt": "2026-11-17T11:47:03Z",
@@ -512,11 +512,11 @@
     ]
   },
   "hassanmunif/witsenhausen-leaderboard": {
-    "pushedAt": "2026-12-27T02:51:10Z",
+    "pushedAt": "2026-12-31T02:40:32Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-28T11:59:51.632Z",
-    "head": "a097895bb8e5f53a2ee3accabd3a810fcb40389b",
+    "checkedAt": "2026-12-31T07:21:55.509Z",
+    "head": "ebb0a2c13dda8b9b991674454265143c78fec741",
     "sources": [
       "README.md",
       "data/bounds.json",
@@ -527,7 +527,8 @@
       "data/site.json",
       "data/theory.json",
       "data/"
-    ]
+    ],
+    "live": true
   },
   "hschindele/gmaapp": {
     "pushedAt": "2023-01-13T01:29:46Z",
@@ -1568,11 +1569,11 @@
     "checkedAt": "2026-11-26T05:21:19.874Z"
   },
   "zhaoyiyidan/modded-nanogpt-npu": {
-    "pushedAt": "2026-12-28T06:10:33Z",
+    "pushedAt": "2026-12-31T05:12:16Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-28T08:02:30.561Z",
-    "head": "5f125f0e4a9c229d4abde81c9efde78c7fd0948f",
+    "checkedAt": "2026-12-31T07:21:41.117Z",
+    "head": "e365ceffc2606bc4864e5483a0d5102906ea6935",
     "sources": [
       "README.md"
     ],
