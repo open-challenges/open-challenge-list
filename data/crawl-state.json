@@ -117,11 +117,11 @@
     "checkedAt": "2026-10-13T23:18:30.958Z"
   },
   "andrewnakas/powderbench": {
-    "pushedAt": "2027-01-01T02:37:31Z",
+    "pushedAt": "2027-01-01T09:24:33Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2027-01-01T02:41:50.070Z",
-    "head": "6bbe634ca5cab3c553fb03453f93cf6141f7092a",
+    "checkedAt": "2027-01-01T10:15:01.490Z",
+    "head": "9f5beb6eb46b14c16878648e96cf935a547b61f4",
     "sources": [
       "README.md",
       "data/leagues.yaml",
@@ -772,16 +772,17 @@
     "checkedAt": "2026-11-25T06:18:36.331Z"
   },
   "missuo/tokens": {
-    "pushedAt": "2026-12-26T08:47:04Z",
+    "pushedAt": "2027-01-01T06:13:53Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2026-12-28T11:51:30.159Z",
-    "head": "e414d5708b85e8b0a4d5c1bc35e80184569d4e71",
+    "checkedAt": "2027-01-01T10:15:47.363Z",
+    "head": "18f8e22560d24bb6e0cd5fe6f5c19fb00f110693",
     "sources": [
       "README.md",
       "docs/qoder.md",
       "docs/cloud-sessions.md"
-    ]
+    ],
+    "live": true
   },
   "mlgroupjlu/llm-eval-survey": {
     "pushedAt": "2026-09-13T02:09:22Z",
@@ -1409,7 +1410,8 @@
       "CONTRIBUTING.md",
       "progress.md"
     ],
-    "live": true
+    "live": true,
+    "liveFailedAt": "2027-01-01T10:13:53.025Z"
   },
   "the-ai-alliance/geo-bench-2-leaderboard": {
     "pushedAt": "2026-12-24T01:45:26Z",
@@ -1471,11 +1473,11 @@
     "live": true
   },
   "unitaryfoundation/qldpc-challenge": {
-    "pushedAt": "2027-01-01T01:25:43Z",
+    "pushedAt": "2027-01-01T10:00:07Z",
     "fingerprint": "a0f0ccb7f37eb7e2",
     "verdict": "competition",
-    "checkedAt": "2027-01-01T02:42:11.200Z",
-    "head": "6a83f63dc88f6d9041fc7766a2978ed6dd68bbea",
+    "checkedAt": "2027-01-01T10:14:46.598Z",
+    "head": "8f2814b2ecd85ef2c43d568245a844bfc1ce3970",
     "sources": [
       "README.md",
       "fieldnotes/README.md",
